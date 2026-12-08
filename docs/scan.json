@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T04:58:27+05:30",
-  "session": "2026-12-04",
+  "generated_at": "2026-12-09T03:09:40+05:30",
+  "session": "2026-12-07",
   "config": {
     "daily_gain_pct": 3.0,
     "streak_days": 3,
@@ -12,227 +12,824 @@
     "max_lag_days": 5
   },
   "market": {
-    "median_day_pct": -0.37,
-    "median_streak_pct": -1.11,
-    "breadth_pct": 38.5,
+    "median_day_pct": 0.19,
+    "median_streak_pct": 0.11,
+    "breadth_pct": 54.3,
     "names": 499
   },
   "sectors": [
     {
+      "industry": "Information Technology",
+      "median_day_pct": 4.32,
+      "median_streak_pct": 5.41,
+      "breadth_pct": 88.0,
+      "members": 25,
+      "reliable": true
+    },
+    {
       "industry": "Fast Moving Consumer Goods",
-      "median_day_pct": 0.56,
-      "median_streak_pct": -0.87,
+      "median_day_pct": 0.75,
+      "median_streak_pct": 1.26,
       "breadth_pct": 71.4,
       "members": 28,
       "reliable": true
     },
     {
+      "industry": "Healthcare",
+      "median_day_pct": 0.75,
+      "median_streak_pct": 2.86,
+      "breadth_pct": 70.5,
+      "members": 44,
+      "reliable": true
+    },
+    {
+      "industry": "Metals & Mining",
+      "median_day_pct": 0.75,
+      "median_streak_pct": 0.29,
+      "breadth_pct": 70.0,
+      "members": 20,
+      "reliable": true
+    },
+    {
+      "industry": "Oil Gas & Consumable Fuels",
+      "median_day_pct": 0.49,
+      "median_streak_pct": 0.54,
+      "breadth_pct": 63.2,
+      "members": 19,
+      "reliable": true
+    },
+    {
+      "industry": "Power",
+      "median_day_pct": 0.41,
+      "median_streak_pct": -0.36,
+      "breadth_pct": 57.9,
+      "members": 19,
+      "reliable": true
+    },
+    {
       "industry": "Media Entertainment & Publication",
-      "median_day_pct": 0.35,
-      "median_streak_pct": 0.45,
+      "median_day_pct": 0.4,
+      "median_streak_pct": 1.09,
       "breadth_pct": 50.0,
       "members": 4,
       "reliable": false
     },
     {
-      "industry": "Information Technology",
-      "median_day_pct": 0.27,
-      "median_streak_pct": -1.14,
-      "breadth_pct": 60.0,
-      "members": 25,
-      "reliable": true
-    },
-    {
-      "industry": "Services",
-      "median_day_pct": 0.14,
-      "median_streak_pct": -0.09,
-      "breadth_pct": 57.1,
-      "members": 14,
-      "reliable": true
-    },
-    {
-      "industry": "Financial Services",
-      "median_day_pct": 0.09,
-      "median_streak_pct": -1.59,
-      "breadth_pct": 54.1,
-      "members": 98,
-      "reliable": true
-    },
-    {
-      "industry": "Oil Gas & Consumable Fuels",
-      "median_day_pct": 0.02,
-      "median_streak_pct": -0.94,
-      "breadth_pct": 52.6,
-      "members": 19,
-      "reliable": true
-    },
-    {
-      "industry": "Realty",
-      "median_day_pct": -0.02,
-      "median_streak_pct": -0.74,
-      "breadth_pct": 46.2,
-      "members": 13,
-      "reliable": true
-    },
-    {
-      "industry": "Consumer Services",
-      "median_day_pct": -0.05,
-      "median_streak_pct": -1.1,
-      "breadth_pct": 47.8,
-      "members": 23,
-      "reliable": true
-    },
-    {
       "industry": "Chemicals",
-      "median_day_pct": -0.36,
-      "median_streak_pct": -0.05,
-      "breadth_pct": 34.6,
+      "median_day_pct": 0.38,
+      "median_streak_pct": 0.87,
+      "breadth_pct": 65.4,
       "members": 26,
       "reliable": true
     },
     {
-      "industry": "Telecommunication",
-      "median_day_pct": -0.36,
-      "median_streak_pct": -1.43,
-      "breadth_pct": 36.4,
-      "members": 11,
-      "reliable": true
-    },
-    {
-      "industry": "Power",
-      "median_day_pct": -0.55,
-      "median_streak_pct": -1.77,
-      "breadth_pct": 21.1,
-      "members": 19,
-      "reliable": true
-    },
-    {
-      "industry": "Healthcare",
-      "median_day_pct": -0.61,
-      "median_streak_pct": 0.64,
-      "breadth_pct": 31.8,
-      "members": 44,
-      "reliable": true
-    },
-    {
-      "industry": "Automobile and Auto Components",
-      "median_day_pct": -0.73,
-      "median_streak_pct": -1.11,
-      "breadth_pct": 25.0,
-      "members": 40,
-      "reliable": true
-    },
-    {
-      "industry": "Metals & Mining",
-      "median_day_pct": -0.75,
-      "median_streak_pct": -1.75,
-      "breadth_pct": 25.0,
-      "members": 20,
-      "reliable": true
-    },
-    {
-      "industry": "Construction",
-      "median_day_pct": -0.8,
-      "median_streak_pct": -2.7,
-      "breadth_pct": 23.1,
-      "members": 13,
+      "industry": "Textiles",
+      "median_day_pct": 0.37,
+      "median_streak_pct": 0.42,
+      "breadth_pct": 100.0,
+      "members": 5,
       "reliable": true
     },
     {
       "industry": "Consumer Durables",
-      "median_day_pct": -0.81,
-      "median_streak_pct": -1.03,
-      "breadth_pct": 18.8,
+      "median_day_pct": 0.32,
+      "median_streak_pct": -0.73,
+      "breadth_pct": 50.0,
       "members": 16,
       "reliable": true
     },
     {
+      "industry": "Telecommunication",
+      "median_day_pct": 0.29,
+      "median_streak_pct": 0.32,
+      "breadth_pct": 63.6,
+      "members": 11,
+      "reliable": true
+    },
+    {
+      "industry": "Automobile and Auto Components",
+      "median_day_pct": 0.14,
+      "median_streak_pct": -0.33,
+      "breadth_pct": 57.5,
+      "members": 40,
+      "reliable": true
+    },
+    {
+      "industry": "Services",
+      "median_day_pct": 0.01,
+      "median_streak_pct": 1.04,
+      "breadth_pct": 50.0,
+      "members": 14,
+      "reliable": true
+    },
+    {
+      "industry": "Capital Goods",
+      "median_day_pct": -0.1,
+      "median_streak_pct": -0.27,
+      "breadth_pct": 39.1,
+      "members": 69,
+      "reliable": true
+    },
+    {
+      "industry": "Financial Services",
+      "median_day_pct": -0.1,
+      "median_streak_pct": -0.21,
+      "breadth_pct": 45.9,
+      "members": 98,
+      "reliable": true
+    },
+    {
+      "industry": "Consumer Services",
+      "median_day_pct": -0.2,
+      "median_streak_pct": -0.41,
+      "breadth_pct": 39.1,
+      "members": 23,
+      "reliable": true
+    },
+    {
+      "industry": "Construction",
+      "median_day_pct": -0.42,
+      "median_streak_pct": -1.36,
+      "breadth_pct": 30.8,
+      "members": 13,
+      "reliable": true
+    },
+    {
       "industry": "Diversified",
-      "median_day_pct": -0.81,
-      "median_streak_pct": -4.4,
+      "median_day_pct": -0.47,
+      "median_streak_pct": -3.58,
       "breadth_pct": 0.0,
       "members": 1,
       "reliable": false
     },
     {
-      "industry": "Capital Goods",
-      "median_day_pct": -0.91,
-      "median_streak_pct": -1.18,
-      "breadth_pct": 20.3,
-      "members": 69,
-      "reliable": true
-    },
-    {
       "industry": "Construction Materials",
-      "median_day_pct": -1.12,
-      "median_streak_pct": -3.94,
-      "breadth_pct": 9.1,
+      "median_day_pct": -0.51,
+      "median_streak_pct": -2.66,
+      "breadth_pct": 27.3,
       "members": 11,
       "reliable": true
     },
     {
-      "industry": "Textiles",
-      "median_day_pct": -1.15,
-      "median_streak_pct": -0.12,
-      "breadth_pct": 0.0,
-      "members": 5,
+      "industry": "Realty",
+      "median_day_pct": -1.38,
+      "median_streak_pct": -2.08,
+      "breadth_pct": 30.8,
+      "members": 13,
       "reliable": true
     }
   ],
   "hits": [],
   "top_gainers": [
     {
-      "symbol": "OLAELEC",
-      "name": "Ola Electric Mobility Ltd.",
-      "industry": "Automobile and Auto Components",
-      "isin": "INE0LXG01040",
-      "last_close": 34.11,
-      "cumulative_pct": 18.27,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
+      "symbol": "BBOX",
+      "name": "Black Box Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE676A01027",
+      "last_close": 1046.65,
+      "cumulative_pct": 15.02,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
       "is_current": true,
-      "median_turnover_cr": 142.0,
-      "volume_ratio": 16.97,
-      "pct_from_52w_high": -27.9,
+      "median_turnover_cr": 64.8,
+      "volume_ratio": 16.13,
+      "pct_from_52w_high": -2.8,
       "returns": {
-        "m1": -1.4,
-        "m3": -15.8,
+        "m1": 29.6,
+        "m3": 44.3,
         "y1": null
       },
       "days": [
         {
-          "date": "2026-12-04",
-          "close": 34.11000061035156,
-          "gain_pct": 18.27,
-          "volume": 716513119
+          "date": "2026-12-07",
+          "close": 1046.6500244140625,
+          "gain_pct": 15.02,
+          "volume": 11615705
         }
       ],
       "attribution": {
         "verdict": "unexplained",
         "headline": "Company-specific, but nothing disclosed to explain it",
         "explanation": [
-          "The stock gained +18.3% over the session 2026-12-04.",
-          "Its sector (Automobile and Auto Components) moved -0.7% over the same window, with 25% of its 40 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 38% advancing on the last session.",
-          "The stock outpaced its sector by 19.0 percentage points, yet filed no disclosure in the window that would account for it.",
+          "The stock gained +15.0% over the session 2026-12-07.",
+          "Its sector (Information Technology) moved +4.3% over the same window, with 88% of its 25 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved +0.2% over the window, with 54% advancing on the last session.",
+          "The stock outpaced its sector by 10.7 percentage points, yet filed no disclosure in the window that would account for it.",
           "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
-          "Volume ran 17.0x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
+          "Volume ran 16.1x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
         ],
-        "stock_streak_pct": 18.27,
-        "sector_streak_pct": -0.73,
-        "market_streak_pct": -0.37,
-        "excess_vs_sector_pct": 19.0,
-        "sector_breadth_pct": 25.0,
-        "volume_ratio": 16.97,
+        "stock_streak_pct": 15.02,
+        "sector_streak_pct": 4.32,
+        "market_streak_pct": 0.19,
+        "excess_vs_sector_pct": 10.7,
+        "sector_breadth_pct": 88.0,
+        "volume_ratio": 16.13,
         "cautions": [],
         "filings": [],
         "headlines": [
           {
-            "title": "Ola Electric Mobility Ltd. Share Price Live Today - CNBC TV18",
-            "source": "CNBC TV18",
-            "published": "Fri, 04 Dec 2026 10:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQUtsRnVvZXozUkFJS0p5c3NrbjRjWnR5WUtIbXZtRFdXQXR1UFJXUElXdnhsRGVKcFctLTNaQnFUWFhtNW11MkNlYTdZQll0NzdjTXZPbzNFdjNCOVVhQmJYc2FkbEdZSzdjQVlPMnNKSDJJOGZDR3k0ZWhwTkRMaUlWWEZ3NEVF?oc=5"
+            "title": "BBOX Forecast — Price Target — Prediction for 2027 - TradingView",
+            "source": "TradingView",
+            "published": "Thu, 25 Jun 2026 15:28:33 GMT",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyVHBPR014a0tEekotRHlQQ09IVkp2TGVOQzV5cDRINWZ4U0tGQ1VJYVQyTVhhWkFWaE43RGlJai1icDJyMW1KYnhsaEhKUlNIY2phOGV0cUpyX3RYX0ZlVjdOS1BDdGo2aWxEbUtYM1RXd1IwN2c?oc=5"
           },
+          {
+            "title": "Black Box Share Price Target 2026: Rs 1,250 Analyst Forecast - Univest",
+            "source": "Univest",
+            "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9POXRLTDNUMjFqZ3pMSm5Dbl9IZDJlbXRFQ2ljNWs0OUkzQ2haVlljcFhEWUtFU2ItNDV4eW84WlJGekVwZWZHQnpMVXlyQ1ZmdDFHaHkzVXNpMF9ITUc2Z3VzcUFCdkxrTHc?oc=5"
+          },
+          {
+            "title": "Solid Earnings May Not Tell The Whole Story For Black Box (NSE:BBOX) - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Wed, 03 Jun 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWkVOODdad2VYZUZnWHhGeTZocXg3cDBqaWlMRkVaN2tVLTBlR1BFVmtpenpUVk9oek5tZWRxMG1DYlJ5NGlvbmp5RHBxeVRFS1JtUzlhdk5LZDAxWW5tUDdtcFBRU3BETkg3b3FwVzFSdTg1MzMyTmZXYU1Db3dhQ2ZIMDJHeHhvRGdPOEFmcnE3d0VCQVFuSEdUUjF4c3hMWmZSYmhweTVGUzVSamxxZS12cTl1NFRfRzZzV2dLN2o1ZWMtMEl0OFlqSjHSAdIBQVVfeXFMT2tLREFZN1doNnVLZEVEcE9DMFFoYXZYT2N2ak9RTTFDZ2M2YnlPRHgwdl9PMGIyUVRYdHo3SU1rTG1VNHZ3cEFkU1Q3NWlGOUc2SXBLZG8zMmVpdWFsQk5MTy1laHBXV19OX01EYnExOU1NZzM3SDVKendpckgtSDRwdkdpUElHSVlCeU5UQ0pSemNWR2NsOHdlNHlNc0pMOUNiNXJUT1BVazZpM3dpZ2wzeEVxZDZPakw4ZzRvY2hyRTU4YlJLNlFyRnU2c2RvOWtn?oc=5"
+          },
+          {
+            "title": "Black Box Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+            "source": "Alice Blue",
+            "published": "Mon, 31 Aug 2026 23:02:45 GMT",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3dldmZzFVN3FkamF4Z1dqNG1JVmtROWRMRGRmTFZxcmVlcTZTNjl3MG1SWEE1YzF0X0gxcVFJbXhFdG9EN1VETWNRR2FQeGhqenpyemYtS3BneGZoa2JVZEplV3U5Xy1UOWk0?oc=5"
+          },
+          {
+            "title": "Black Box Share Price Analysis | NSE BBOX Stock Hits 52-Week High - Kalkine India",
+            "source": "Kalkine India",
+            "published": "Tue, 05 May 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUZORzRTMVp1MFZ3Z2x6eDZJMmE2cXRYa1NGZkxHTGxDcGpVSThjOEptdmV3UXNJWGpRdGtiMXVGRFAwU2FrUU1GNEVfZVhaYlk3cUVkQWlIVlRBT1hpbXJ4cEVkMVNMRWZ6UWg3WEFUN1AxYjNfVGtBQjNxa2wwYVk0WUZHSG84d0VUdndFOU01ZUtFOVYyNzR4enQ3cG1vLWtoZjZMN2M1Vjg1bHc?oc=5"
+          },
+          {
+            "title": "Black Box Limited (NSE:BBOX) Pays A ₹1.00 Dividend In Just Three Days - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX2taelFmbk5Pam9ERXFpb2ZVUjNjMDlPZnJqZWhRUE53aEh4anc3LXczYmE1SUFIdElUcEJpQ0pHZnZZZTlXdTRsaHNTdUd3Ql9Yc1BiYnlSalVYeGFlR2NKeDFJZV9SRFdQVlpFY0t1S2RFbDF5Yi1JYTFMLXpTT3Z2alJpREpjZkR1NTgyd0R2TUcwYm9OSUYxaFQxR2ZVQzhLY1c3R0poRzN0VS1iM2VoakV5R0FqRG9ZdEFvNXBZNzI2SkNIb3VYZ9IB0AFBVV95cUxPYUl1V0ZRVHM1Um1jYXh0WDNQZ040TmJxWEx0STJIeDFUUjltS04wRzVhX3AwMHpOS1JiVlZPVXMzdnlySWtRNWRSR2RVdjBZM2lCR2NpTE9FalpBRjdjQ2V6d0hWZFAzX1Y0dkdoQjNqdjY1OXBERTRTS3NSNElwXzhPMVg0RTdwX3k0cnVPOGZxQUN2LUJyNU5qQktlQkozWFlmbHpvQ3BqcXdNWVV1dXhUSG1DUjRrckFuTlJ0enc5R05UUmFmX0xGTWtTTUs0?oc=5"
+          }
+        ]
+      },
+      "fundamentals": {
+        "symbol": "BBOX",
+        "market_cap_cr": 19071.0,
+        "trailing_pe": 77.36311,
+        "forward_pe": 36.277027,
+        "price_to_book": 13.462046,
+        "roe_pct": 20.94,
+        "debt_to_equity": 109.552,
+        "revenue_growth_pct": 22.2,
+        "earnings_growth_pct": 25.8,
+        "operating_margin_pct": 7.28,
+        "profit_margin_pct": 3.47,
+        "promoter_holding_pct": 74.17,
+        "institutional_holding_pct": 5.85,
+        "dividend_yield_pct": 0.1,
+        "current_ratio": 1.793,
+        "beta": 0.875,
+        "target_mean": 1080.5,
+        "target_low": 960.0,
+        "target_high": 1201.0,
+        "analyst_count": 2,
+        "current_price": 1073.8,
+        "business_summary": "Black Box Limited provides information and communications technology solutions in India, the United States, and internationally. It operates through System Integration, Technology Product Solution, and Others segments. The company offers enterprise networking, data centers, digital workplace, connected buildings, and cyber security products; keyboard, video and mouse (KVM), cables, Internet of Things (IoT), and audio video products; and IP-led hardware and software offerings, including KVM switches, OEM-distributed equipment, and contract-manufactured solutions. It also provides connectivity infrastructure, including structured cabling and fiber connectivity, passive infrastructure and network pathways, MDF/IDF modernization, IoT/OT connectivity and physical security infrastructure, and campus and multi-site network infrastructure; and enterprise networking with local and wide area, cloud, and wireless and private LTE networks; customer and employee experience, and advisory and consulting services. In addition, the company offers application development and integration, field and dispatch, project and deployment, training, and consulting and design services; and managed services, such as staff augmentation, support, service desk, and X-as-a-service. It serves airports, broadcast, data center, education, financial services, government, healthcare, manufacturing and industrial, retail, transportation, utilities, power, oil and gas, workspaces, entertainment and leisure venues, military and defense, and public safety industries under the AlertWerks, Boxilla, ControlBridge, DKM 4K, Emerald, Freedom II KM, MCX AVoIP 10G 4K, and MediaCento AVoIP 1G HD/4K brands. The company was formerly known as AGC Networks Limited and changed its name to Black Box Limited in November 2021. Black Box Limited was founded in 1976 and is based in Navi Mumbai, India."
+      },
+      "benchmark": {
+        "industry": "Information Technology",
+        "peers": 24,
+        "trailing_pe": 25.22,
+        "price_to_book": 4.8,
+        "roe_pct": 19.4,
+        "debt_to_equity": 8.69,
+        "revenue_growth_pct": 14.3,
+        "profit_margin_pct": 11.56
+      },
+      "scorecard": {
+        "factors": [
+          {
+            "name": "Trailing P/E",
+            "value": "77.4",
+            "peer_value": "25.2",
+            "stance": "bear",
+            "note": "More expensive than the typical peer, so more of the growth is already priced in."
+          },
+          {
+            "name": "Price / Book",
+            "value": "13.5",
+            "peer_value": "4.8",
+            "stance": "bear",
+            "note": "Trades at a premium to peer book value."
+          },
+          {
+            "name": "Return on Equity",
+            "value": "20.9%",
+            "peer_value": "19.4%",
+            "stance": "neutral",
+            "note": "In line with the sector."
+          },
+          {
+            "name": "Debt / Equity",
+            "value": "109.6",
+            "peer_value": "8.7",
+            "stance": "bear",
+            "note": "More leveraged than peers, which amplifies any downturn."
+          },
+          {
+            "name": "Revenue growth (yoy)",
+            "value": "22.2%",
+            "peer_value": "14.3%",
+            "stance": "bull",
+            "note": "Growing the top line faster than the sector."
+          },
+          {
+            "name": "Net margin",
+            "value": "3.5%",
+            "peer_value": "11.6%",
+            "stance": "bear",
+            "note": "Thinner margins than peers."
+          }
+        ],
+        "bull_case": [
+          "Revenue growth (yoy) 22.2% vs sector 14.3%. Growing the top line faster than the sector.",
+          "Earnings grew 26% year on year, which is what has to keep happening for a re-rating to hold.",
+          "Promoters hold 74%, so their interests stay tied to the share price.",
+          "2 analysts publish a mean target of 1080, 1% above the current price."
+        ],
+        "bear_case": [
+          "Trailing P/E 77.4 vs sector 25.2. More expensive than the typical peer, so more of the growth is already priced in.",
+          "Price / Book 13.5 vs sector 4.8. Trades at a premium to peer book value.",
+          "Debt / Equity 109.6 vs sector 8.7. More leveraged than peers, which amplifies any downturn.",
+          "Net margin 3.5% vs sector 11.6%. Thinner margins than peers.",
+          "Sitting within 3% of its 52-week high, so you are buying after the move, not before it."
+        ],
+        "invalidators": [
+          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
+          "Debt/equity of 110 means a rate rise or a refinancing squeeze hits earnings before it hits peers.",
+          "Trading at a large premium to the sector - any earnings miss tends to be punished harder from a premium multiple.",
+          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
+        ],
+        "data_gaps": [
+          "Only 2 analysts cover this name, so the consensus target is thin and moves easily."
+        ],
+        "bull_count": 1,
+        "bear_count": 4
+      },
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Black Box Ltd. (BBOX) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-07 to 2026-12-07, +15.0% cumulative\n- Daily gains: 2026-12-07 +15.02%\n- Last close: Rs 1,046.65\n- Sector: Information Technology\n- Median 20-day turnover: Rs 64.8 crore\n- Volume vs 20-day median: 16.13x\n- Distance from 52-week high: -2.8%\n- Return 1M / 3M / 1Y: 29.6% / 44.3% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +15.0%\n- Sector median over the same window: +4.3%\n- Excess vs sector: +10.7 pp\n- Broad market median: +0.2%\n\n- No NSE corporate filings in the window.\n\n### Recent headlines (unverified, from Google News)\n\n- BBOX Forecast — Price Target — Prediction for 2027 - TradingView\n- Black Box Share Price Target 2026: Rs 1,250 Analyst Forecast - Univest\n- Solid Earnings May Not Tell The Whole Story For Black Box (NSE:BBOX) - Simply Wall St\n- Black Box Ltd Share Price Today NSE/BSE Charts - Alice Blue\n- Black Box Share Price Analysis | NSE BBOX Stock Hits 52-Week High - Kalkine India\n- Black Box Limited (NSE:BBOX) Pays A ₹1.00 Dividend In Just Three Days - Simply Wall St\n\n## Fundamentals\n\n- Market cap: Rs 19,071 crore\n- Trailing P/E: 77.36311\n- Forward P/E: 36.277027\n- Price/Book: 13.462046\n- Return on equity: 20.94%\n- Debt/Equity: 109.552\n- Revenue growth (yoy): 22.2%\n- Earnings growth (yoy): 25.8%\n- Operating margin: 7.28%\n- Net margin: 3.47%\n- Promoter holding: 74.17%\n- Institutional holding: 5.85%\n- Dividend yield: 0.1%\n- Analyst count: 2\n- Mean target price: 1080.5\n\n### Sector medians (Information Technology, 24 Nifty 500 peers)\n\n- Trailing P/E: 25.22\n- Price/Book: 4.8\n- Return on equity: 19.4%\n- Debt/Equity: 8.69\n- Revenue growth: 14.3%\n- Net margin: 11.56%\n\n### Data my engine could not get\n\n- Only 2 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+    },
+    {
+      "symbol": "INTELLECT",
+      "name": "Intellect Design Arena Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE306R01017",
+      "last_close": 589.7,
+      "cumulative_pct": 11.17,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "is_current": true,
+      "median_turnover_cr": 37.0,
+      "volume_ratio": 31.35,
+      "pct_from_52w_high": -43.5,
+      "returns": {
+        "m1": 11.3,
+        "m3": -13.2,
+        "y1": null
+      },
+      "days": [
+        {
+          "date": "2026-12-07",
+          "close": 589.7000122070312,
+          "gain_pct": 11.17,
+          "volume": 19904194
+        }
+      ],
+      "attribution": {
+        "verdict": "company_catalyst",
+        "headline": "Company-specific - results announcement disclosed to the exchange",
+        "explanation": [
+          "The stock gained +11.2% over the session 2026-12-07.",
+          "Its sector (Information Technology) moved +4.3% over the same window, with 88% of its 25 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved +0.2% over the window, with 54% advancing on the last session.",
+          "The stock outpaced its sector by 6.8 percentage points, so the move is company-specific rather than sector-wide.",
+          "NSE filing 2026-12-07 13:07 - Results announcement: Updates.",
+          "NSE filing 2026-12-03 13:12 - Investor communication: Analysts/Institutional Investor Meet/Con. Call Updates.",
+          "Volume ran 31.4x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
+        ],
+        "stock_streak_pct": 11.17,
+        "sector_streak_pct": 4.32,
+        "market_streak_pct": 0.19,
+        "excess_vs_sector_pct": 6.85,
+        "sector_breadth_pct": 88.0,
+        "volume_ratio": 31.35,
+        "cautions": [],
+        "filings": [
+          {
+            "date": "2026-12-08",
+            "time": "12:46",
+            "category": "General Updates",
+            "summary": "Intellect Design Arena Limited has informed the Exchange about Cybersecurity Update Unauthorized Access to Internal IT Assets",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/INTELLECT_08122026124615_Cybersecurity_incident__1_.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "13:07",
+            "category": "Updates",
+            "summary": "Intellect Design Arena Limited has informed the Exchange regarding 'Updates on filing the Financial Results - Q3 FY 2026-27 in Machine Readable Form / Legible copy'.",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/INTELLECT_07122026130617_OBM30102026.pdf",
+            "bucket": "catalyst",
+            "label": "Results announcement"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "13:12",
+            "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+            "summary": "Intellect Design Arena Limited has informed the Exchange about Schedule of meet",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/INTELLECT_03122026131142_Investor_Meet_dated_03122026_signed.pdf",
+            "bucket": "catalyst",
+            "label": "Investor communication"
+          }
+        ],
+        "headlines": [
+          {
+            "title": "Intellect Design Arena Share Price Falls After Company Reports Cybersecurity Incident Affecting IT Assets - Kotak Neo",
+            "source": "Kotak Neo",
+            "published": "Tue, 08 Dec 2026 09:56:51 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeGpXeGx6NkxtblJtVkpoNk1lSkVWdWZOQUdKMUpOYmtwTTVGdWF5UjdzZWRzbHJ0eC1zWHcxSTBxajgyVTZfYm1zM0MxS2NXMXhEXzdsTEpPUDB6eXRYNnJlaEw0UDNLSUJHTzd0UkpKTHFzd0lMZU9VcFZ5ZU9oUzlCbF9YUGljbUhWRnVhWHo2dno5ei1UVW1NMlVXM0J3MjVIakpJWTNFNk5nei1pcGdka3QxMzRuamJkSlNBZUtfNmU3VzBtdHloY0tRaXAzM042N1NiSlNfLUk?oc=5"
+          },
+          {
+            "title": "Intellect Design Arena (NSEI:INTELLECT) Stock Forecast & Analyst Predictions - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjV1cDYtZ184V0c5aXpCNFBvaGZxR0wtZkFGaUJVTGoxSW1NNVQxOC1KMTZNZnJLN2ExNmhnMjRWOTl4aHJZUDV5Y2laMml0dW5BQlZWc3lKQVVlSThBM2NSZkVUQjF3WkFJamJTWmxVZ0xIZEd5YlZ6b1dEa1BVNm0xY3ppMUtYeTg5R0tEVVUtV3prbkE?oc=5"
+          },
+          {
+            "title": "Intellect Design Arena Falls 1.58% Despite Canada Deal Win - HDFC Sky",
+            "source": "HDFC Sky",
+            "published": "Thu, 19 Mar 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qUzMtWkZETVNpeVNWTzd0dExmUGpTcTdJYnZhaTdneUY4S0RaVW84VUlMZmo3WVptTmlVUmRITHp6bFZpUkNFSGZ3dk1WV1QzVU1nNWdJajlEYWJ5WVhvZm1KbXh1akNMR0RjU3FxWXp6bzV4eWZHekdNWUI?oc=5"
+          },
+          {
+            "title": "Intellect Design Arena Ltd. Share Price Today - Intellect Design Arena Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+            "source": "CNBC TV18",
+            "published": "Sat, 03 Jan 2026 16:39:31 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkpRdHZ6NTJvNGJaendkMHI5REk1elo2TFM4cmZtb3ExbGliazF0dzZ6dDlGTEdOX2ZYNngtaHlrUFdYTThXcjJ1QU1DTzdlUWx3NzJ2TGRLNEtYTjVxcW5CNkhBSW96T0tmeU9QX0NJdlVIUFM5Y3Q1VXhqdEdBSDk3NlVCR2RyTXc?oc=5"
+          },
+          {
+            "title": "Intellect Design Arena shares plunge over 10% in two sessions; here is why - Upstox",
+            "source": "Upstox",
+            "published": "Sun, 01 Feb 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQjFNbnRDdGM4eTNpd0MwR201TTJrajUyNk1pNDZJLUF0ZGFvdm90akoxaU1lOFIxZmdOSDFmM3ZnRTUxVjJST01pS090dzVfNUpSS2Fubk5JSUZadFVsV0h3ZVhYQ1RXWnBkUDFfUmJQdWQtYms3YVVqU1JhVWpVMGtJS3RXd3hVcDlmbmxoUUh0eDFhVUZDbC0zeHlaNHVYZGlSTjY3Rl9SRF9XenN5ekgwTzN0emlWWWVTZ2V3WEd5RFMxU3hWVFFSOA?oc=5"
+          },
+          {
+            "title": "Intellect Design Arena Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+            "source": "Alice Blue",
+            "published": "Sat, 05 Sep 2026 23:34:26 GMT",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uRnM2VUdiY1VFVm4zb0MzeWlkaHpHUllFYVpXZ05IQWV3bzVtQzhyN3R1Y0dHN2Z2QnZDWHViQUlkV1R1TmV3WHdxTW1yTHM1QjRhSHQ4c0ZSa3FlTnBkTzVza25rWEo4TUNjZUtlalRJYUJKTU9nUnZtc2k?oc=5"
+          }
+        ]
+      },
+      "fundamentals": {
+        "symbol": "INTELLECT",
+        "market_cap_cr": 8152.0,
+        "trailing_pe": 23.166735,
+        "forward_pe": 15.765987,
+        "price_to_book": 2.421168,
+        "roe_pct": 11.12,
+        "debt_to_equity": 2.733,
+        "revenue_growth_pct": 11.7,
+        "earnings_growth_pct": 2.0,
+        "operating_margin_pct": 11.91,
+        "profit_margin_pct": 10.85,
+        "promoter_holding_pct": 41.95,
+        "institutional_holding_pct": 14.34,
+        "dividend_yield_pct": 0.68,
+        "current_ratio": 2.318,
+        "beta": 0.706,
+        "target_mean": 734.25,
+        "target_low": 667.0,
+        "target_high": 860.0,
+        "analyst_count": 4,
+        "current_price": 579.4,
+        "business_summary": "Intellect Design Arena Limited engages in the development, marketing, and sale of integrated banking software systems in India and internationally. It is also involved in supporting the implementation of the systems; and provides help desk support services to users of intellect software systems. In addition, the company provides software development services in the areas of wholesale banking comprising corporate core, commercial loan, payments, liquidity management, investments, virtual accounts, trade and supply chain finance, receivables and collections, treasury, corporate escrow deposits, and corporate banking exchange. Further, it offers consumer banking, including core banking, lending, cards, collection management, and digital engagement; wealth management; financial advisory, such as brokerage, custody, and transfer agency; insurance, such as magic submission, risk analyst, and underwriting; and bank treasury. The company develops IntellectAI's Purple Fabric an open business impact AI platform that delivers secure, decision-grade intelligence with measurable business impact; eMACH.ai, an composable and open finance platform which focuses on finance operations; iTurmeric, an integration and configuration platform; and Academic TeamSpace, an AI collaboration platform for the education sector. It serves retail and corporate customers, central banks, wealth managers, private bankers, card issuers, as well as capital market participants such as brokers, custodians, asset managers, insurance carriers, government enterprises, corporates and retail chains, and educational institutions. Intellect Design Arena Limited was incorporated in 2011 and is headquartered in Chennai, India."
+      },
+      "benchmark": {
+        "industry": "Information Technology",
+        "peers": 24,
+        "trailing_pe": 27.6,
+        "price_to_book": 5.16,
+        "roe_pct": 19.91,
+        "debt_to_equity": 8.93,
+        "revenue_growth_pct": 15.3,
+        "profit_margin_pct": 11.56
+      },
+      "scorecard": {
+        "factors": [
+          {
+            "name": "Trailing P/E",
+            "value": "23.2",
+            "peer_value": "27.6",
+            "stance": "bull",
+            "note": "Cheaper than the typical peer on trailing earnings."
+          },
+          {
+            "name": "Price / Book",
+            "value": "2.4",
+            "peer_value": "5.2",
+            "stance": "bull",
+            "note": "Trades at a lower multiple of book value than peers."
+          },
+          {
+            "name": "Return on Equity",
+            "value": "11.1%",
+            "peer_value": "19.9%",
+            "stance": "bear",
+            "note": "Earns less on shareholder capital than peers do."
+          },
+          {
+            "name": "Debt / Equity",
+            "value": "2.7",
+            "peer_value": "8.9",
+            "stance": "bull",
+            "note": "Carries less leverage than peers, so less earnings risk if rates rise."
+          },
+          {
+            "name": "Revenue growth (yoy)",
+            "value": "11.7%",
+            "peer_value": "15.3%",
+            "stance": "bear",
+            "note": "Growing more slowly than the sector."
+          },
+          {
+            "name": "Net margin",
+            "value": "10.8%",
+            "peer_value": "11.6%",
+            "stance": "neutral",
+            "note": "In line with the sector."
+          }
+        ],
+        "bull_case": [
+          "Trailing P/E 23.2 vs sector 27.6. Cheaper than the typical peer on trailing earnings.",
+          "Price / Book 2.4 vs sector 5.2. Trades at a lower multiple of book value than peers.",
+          "Debt / Equity 2.7 vs sector 8.9. Carries less leverage than peers, so less earnings risk if rates rise.",
+          "4 analysts publish a mean target of 734, 27% above the current price.",
+          "Still 44% below its 52-week high, leaving recovery room if the business itself is intact."
+        ],
+        "bear_case": [
+          "Return on Equity 11.1% vs sector 19.9%. Earns less on shareholder capital than peers do.",
+          "Revenue growth (yoy) 11.7% vs sector 15.3%. Growing more slowly than the sector."
+        ],
+        "invalidators": [
+          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
+          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
+        ],
+        "data_gaps": [
+          "Only 4 analysts cover this name, so the consensus target is thin and moves easily."
+        ],
+        "bull_count": 3,
+        "bear_count": 2
+      },
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Intellect Design Arena Ltd. (INTELLECT) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-07 to 2026-12-07, +11.2% cumulative\n- Daily gains: 2026-12-07 +11.17%\n- Last close: Rs 589.70\n- Sector: Information Technology\n- Median 20-day turnover: Rs 37.0 crore\n- Volume vs 20-day median: 31.35x\n- Distance from 52-week high: -43.5%\n- Return 1M / 3M / 1Y: 11.3% / -13.2% / None%\n\n## Attribution my engine computed\n\n- Verdict: company_catalyst - Company-specific - results announcement disclosed to the exchange\n- Stock over the window: +11.2%\n- Sector median over the same window: +4.3%\n- Excess vs sector: +6.8 pp\n- Broad market median: +0.2%\n\n### NSE filings in the window\n\n- 2026-12-08 [neutral] General Updates - Routine or administrative disclosure\n  Intellect Design Arena Limited has informed the Exchange about Cybersecurity Update Unauthorized Access to Internal IT Assets\n- 2026-12-07 [catalyst] Updates - Results announcement\n  Intellect Design Arena Limited has informed the Exchange regarding 'Updates on filing the Financial Results - Q3 FY 2026-27 in Machine Readable Form / Legible copy'.\n- 2026-12-03 [catalyst] Analysts/Institutional Investor Meet/Con. Call Updates - Investor communication\n  Intellect Design Arena Limited has informed the Exchange about Schedule of meet\n\n### Recent headlines (unverified, from Google News)\n\n- Intellect Design Arena Share Price Falls After Company Reports Cybersecurity Incident Affecting IT Assets - Kotak Neo\n- Intellect Design Arena (NSEI:INTELLECT) Stock Forecast & Analyst Predictions - Simply Wall St\n- Intellect Design Arena Falls 1.58% Despite Canada Deal Win - HDFC Sky\n- Intellect Design Arena Ltd. Share Price Today - Intellect Design Arena Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- Intellect Design Arena shares plunge over 10% in two sessions; here is why - Upstox\n- Intellect Design Arena Ltd Share Price Today NSE/BSE Charts - Alice Blue\n\n## Fundamentals\n\n- Market cap: Rs 8,152 crore\n- Trailing P/E: 23.166735\n- Forward P/E: 15.765987\n- Price/Book: 2.421168\n- Return on equity: 11.12%\n- Debt/Equity: 2.733\n- Revenue growth (yoy): 11.7%\n- Earnings growth (yoy): 2.0%\n- Operating margin: 11.91%\n- Net margin: 10.85%\n- Promoter holding: 41.95%\n- Institutional holding: 14.34%\n- Dividend yield: 0.68%\n- Analyst count: 4\n- Mean target price: 734.25\n\n### Sector medians (Information Technology, 24 Nifty 500 peers)\n\n- Trailing P/E: 27.6\n- Price/Book: 5.16\n- Return on equity: 19.91%\n- Debt/Equity: 8.93\n- Revenue growth: 15.3%\n- Net margin: 11.56%\n\n### Data my engine could not get\n\n- Only 4 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+    },
+    {
+      "symbol": "KPITTECH",
+      "name": "KPIT Technologies Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE04I401011",
+      "last_close": 547.9,
+      "cumulative_pct": 7.14,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "is_current": true,
+      "median_turnover_cr": 54.3,
+      "volume_ratio": 9.79,
+      "pct_from_52w_high": -55.3,
+      "returns": {
+        "m1": 5.4,
+        "m3": -6.8,
+        "y1": null
+      },
+      "days": [
+        {
+          "date": "2026-12-07",
+          "close": 547.9000244140625,
+          "gain_pct": 7.14,
+          "volume": 9978836
+        }
+      ],
+      "attribution": {
+        "verdict": "unexplained",
+        "headline": "Company-specific, but nothing disclosed to explain it",
+        "explanation": [
+          "The stock gained +7.1% over the session 2026-12-07.",
+          "Its sector (Information Technology) moved +4.3% over the same window, with 88% of its 25 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved +0.2% over the window, with 54% advancing on the last session.",
+          "The stock outpaced its sector by 2.8 percentage points, yet filed no disclosure in the window that would account for it.",
+          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
+          "Volume ran 9.8x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
+        ],
+        "stock_streak_pct": 7.14,
+        "sector_streak_pct": 4.32,
+        "market_streak_pct": 0.19,
+        "excess_vs_sector_pct": 2.82,
+        "sector_breadth_pct": 88.0,
+        "volume_ratio": 9.79,
+        "cautions": [],
+        "filings": [
+          {
+            "date": "2026-12-03",
+            "time": "16:59",
+            "category": "Copy of Newspaper Publication",
+            "summary": "KPIT Technologies Limited has informed the Exchange about Copy of Newspaper Publication",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_03122026165908_CovLetnewspaperDec26_S.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          }
+        ],
+        "headlines": [
+          {
+            "title": "KPITTECH Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+            "source": "Kotak Neo",
+            "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjhXdmYwbXhscWxESl9pYTg0TVJLRGp2S0o5Wmh0UnhSNmowQ1YyeDlLQUl5aWxqNmYxdmMzcVo3SkVMX0dCenM5ZWh1ZWxXX2h4SjBGOHNTWjhzeEZRclJJWFBxTVdsZFAxMnRYd0Q0MldmSFVRenZ5cjJmbUlya3lKUnJiM0dRa20tOWRMbmJqV1VZRGc?oc=5"
+          },
+          {
+            "title": "KPIT Technologies (NSEI:KPITTECH) Stock Forecast & Analyst Predictions - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0IybldWaVdNVGpNek5pYUhqOG5Cc2t4ZzVoSndieTdseEFHekh1TllWUzZqTXdXQjIwOWJRSXEta3liWFpOOHh2MU16a1EzZWo3S0lnR0Z5UWsyNjdjblpDTzFUR0g5a3RyV2JvREx2M0ZWcDFfRWRlTmlva0MxUU1WT0s1a0FyaTc5cnNn?oc=5"
+          },
+          {
+            "title": "KPITTECH Forecast — Price Target — Prediction for 2027 - TradingView",
+            "source": "TradingView",
+            "published": "Thu, 25 Jun 2026 14:48:45 GMT",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mY3JSVjRNRms1UUhfZjRNMUppQVdFd2tpbzhjWlpfalpTZkExbldCVW9RWkFVeUpCSExuWkt6RkYyOV9SR3pmaTNhZjFiRXJjUkxCR3pnNENOY2hsUFBFeW9xaGlJNGRpdVR5eUtvUzhvblRiMHJndFBtSQ?oc=5"
+          },
+          {
+            "title": "KPIT Technologies Ltd. Share Price Today - KPIT Technologies Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+            "source": "CNBC TV18",
+            "published": "Sat, 03 Jan 2026 15:09:47 GMT",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSkZhMzg4QzQwaHdRMUdsLXdyeGUtTm9OTUF1Q1ZtYkhMWWR1b3NNYUVPNEtWZVFNTzFwcWgxQXpzQ1ZtbWtLUnRCNm1uLVdkbnFvUGhLaVY5aVJhVXZOZFA4Rjc3aUNPNXRHc1dhSkxjX3MyWW1nTkFPN0JlQmswMklFQXhuR200VVlNNw?oc=5"
+          },
+          {
+            "title": "KPIT Technologies Ltd. Futures Price: Live NSE Futures Chart & Expiry - HDFC Sky",
+            "source": "HDFC Sky",
+            "published": "Thu, 14 May 2026 04:50:36 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3RV92RWt2eHQydm9fS3dBaFBKVnpvQlUzVGNfVFAwaG42bVA1b2d0TFBvNTNEOGhfVHBiQjN3VGxuRDR6ODBFOC1mQTZCMWZjM1dwZlpSRkxvTFVhMkE?oc=5"
+          },
+          {
+            "title": "KPIT Technologies Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+            "source": "Alice Blue",
+            "published": "Sun, 30 Aug 2026 14:14:34 GMT",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XSHB1YXd2Ti1oR1ZlblVIb2VudXhNTVBLOHUtWHJadG9CbVZhZlF5WEtQUXdyby1Zd3hxYUk2WVRxT2I4LXM3OW9LOEFIQ3paZF9TaURpZXEwXzhmdTdHYW9SWFZSOTBQdzdiNEQ3cnVHV0FHRXc?oc=5"
+          }
+        ]
+      },
+      "fundamentals": {
+        "symbol": "KPITTECH",
+        "market_cap_cr": 15129.0,
+        "trailing_pe": 28.5,
+        "forward_pe": 18.996778,
+        "price_to_book": 4.103899,
+        "roe_pct": 15.33,
+        "debt_to_equity": 20.694,
+        "revenue_growth_pct": 6.5,
+        "earnings_growth_pct": -28.8,
+        "operating_margin_pct": 14.1,
+        "profit_margin_pct": 7.98,
+        "promoter_holding_pct": 44.65,
+        "institutional_holding_pct": 31.08,
+        "dividend_yield_pct": 1.37,
+        "current_ratio": 1.046,
+        "beta": 0.148,
+        "target_mean": 607.2857,
+        "target_low": 470.0,
+        "target_high": 846.0,
+        "analyst_count": 21,
+        "current_price": 555.75,
+        "business_summary": "KPIT Technologies Limited provides embedded software, artificial intelligence, and digital solutions for the automobile and mobility sector in the Americas, the United Kingdom, rest of Europe, and internationally. The company offers autonomous driving and advanced driver assistance system solutions, including system engineering and functional safety; platform and software integration; integrated domain validation; ADAS features development, AI based perception and planning, and cloud and devOps; body electronics, high performance computer application and zonal ECUs and single function ECU; chassis; edge to cloud integration services, HW-SW disaggregation, and validation services; and charging platform, battery management system platform, AUTOSAR-compliant platform, FCEV solution, and vehicle control unit. It provides vehicle OS comprising E/E architecture, and middle development and integration services; cloud, edge analytics, and data management; and vehicle engineering and design. In addition, the company offers virtual engineering, integrated diagnostic and aftersales transformation, and validation. The company was formerly known as KPIT Engineering Limited and changed its name to KPIT Technologies Limited in March 2019. KPIT Technologies Limited was founded in 1990 and is headquartered in Pune, India."
+      },
+      "benchmark": {
+        "industry": "Information Technology",
+        "peers": 24,
+        "trailing_pe": 25.22,
+        "price_to_book": 5.16,
+        "roe_pct": 19.91,
+        "debt_to_equity": 8.69,
+        "revenue_growth_pct": 15.3,
+        "profit_margin_pct": 11.56
+      },
+      "scorecard": {
+        "factors": [
+          {
+            "name": "Trailing P/E",
+            "value": "28.5",
+            "peer_value": "25.2",
+            "stance": "bear",
+            "note": "More expensive than the typical peer, so more of the growth is already priced in."
+          },
+          {
+            "name": "Price / Book",
+            "value": "4.1",
+            "peer_value": "5.2",
+            "stance": "bull",
+            "note": "Trades at a lower multiple of book value than peers."
+          },
+          {
+            "name": "Return on Equity",
+            "value": "15.3%",
+            "peer_value": "19.9%",
+            "stance": "bear",
+            "note": "Earns less on shareholder capital than peers do."
+          },
+          {
+            "name": "Debt / Equity",
+            "value": "20.7",
+            "peer_value": "8.7",
+            "stance": "bear",
+            "note": "More leveraged than peers, which amplifies any downturn."
+          },
+          {
+            "name": "Revenue growth (yoy)",
+            "value": "6.5%",
+            "peer_value": "15.3%",
+            "stance": "bear",
+            "note": "Growing more slowly than the sector."
+          },
+          {
+            "name": "Net margin",
+            "value": "8.0%",
+            "peer_value": "11.6%",
+            "stance": "bear",
+            "note": "Thinner margins than peers."
+          }
+        ],
+        "bull_case": [
+          "Price / Book 4.1 vs sector 5.2. Trades at a lower multiple of book value than peers.",
+          "21 analysts publish a mean target of 607, 9% above the current price.",
+          "Still 55% below its 52-week high, leaving recovery room if the business itself is intact."
+        ],
+        "bear_case": [
+          "Trailing P/E 28.5 vs sector 25.2. More expensive than the typical peer, so more of the growth is already priced in.",
+          "Return on Equity 15.3% vs sector 19.9%. Earns less on shareholder capital than peers do.",
+          "Debt / Equity 20.7 vs sector 8.7. More leveraged than peers, which amplifies any downturn.",
+          "Revenue growth (yoy) 6.5% vs sector 15.3%. Growing more slowly than the sector.",
+          "Net margin 8.0% vs sector 11.6%. Thinner margins than peers.",
+          "Earnings fell 29% year on year, so the price move is running ahead of profits."
+        ],
+        "invalidators": [
+          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
+          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
+        ],
+        "data_gaps": [],
+        "bull_count": 1,
+        "bear_count": 5
+      },
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged KPIT Technologies Ltd. (KPITTECH) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-07 to 2026-12-07, +7.1% cumulative\n- Daily gains: 2026-12-07 +7.14%\n- Last close: Rs 547.90\n- Sector: Information Technology\n- Median 20-day turnover: Rs 54.3 crore\n- Volume vs 20-day median: 9.79x\n- Distance from 52-week high: -55.3%\n- Return 1M / 3M / 1Y: 5.4% / -6.8% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +7.1%\n- Sector median over the same window: +4.3%\n- Excess vs sector: +2.8 pp\n- Broad market median: +0.2%\n\n### NSE filings in the window\n\n- 2026-12-03 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  KPIT Technologies Limited has informed the Exchange about Copy of Newspaper Publication\n\n### Recent headlines (unverified, from Google News)\n\n- KPITTECH Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo\n- KPIT Technologies (NSEI:KPITTECH) Stock Forecast & Analyst Predictions - Simply Wall St\n- KPITTECH Forecast — Price Target — Prediction for 2027 - TradingView\n- KPIT Technologies Ltd. Share Price Today - KPIT Technologies Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- KPIT Technologies Ltd. Futures Price: Live NSE Futures Chart & Expiry - HDFC Sky\n- KPIT Technologies Ltd Share Price Today NSE/BSE Charts - Alice Blue\n\n## Fundamentals\n\n- Market cap: Rs 15,129 crore\n- Trailing P/E: 28.5\n- Forward P/E: 18.996778\n- Price/Book: 4.103899\n- Return on equity: 15.33%\n- Debt/Equity: 20.694\n- Revenue growth (yoy): 6.5%\n- Earnings growth (yoy): -28.8%\n- Operating margin: 14.1%\n- Net margin: 7.98%\n- Promoter holding: 44.65%\n- Institutional holding: 31.08%\n- Dividend yield: 1.37%\n- Analyst count: 21\n- Mean target price: 607.2857\n\n### Sector medians (Information Technology, 24 Nifty 500 peers)\n\n- Trailing P/E: 25.22\n- Price/Book: 5.16\n- Return on equity: 19.91%\n- Debt/Equity: 8.69\n- Revenue growth: 15.3%\n- Net margin: 11.56%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+    }
+  ],
+  "top_losers": [
+    {
+      "symbol": "OLAELEC",
+      "name": "Ola Electric Mobility Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE0LXG01040",
+      "last_close": 32.27,
+      "cumulative_pct": -5.39,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "is_current": true,
+      "median_turnover_cr": 142.0,
+      "volume_ratio": 4.53,
+      "pct_from_52w_high": -31.8,
+      "returns": {
+        "m1": -7.9,
+        "m3": -17.2,
+        "y1": null
+      },
+      "days": [
+        {
+          "date": "2026-12-07",
+          "close": 32.27000045776367,
+          "gain_pct": -5.39,
+          "volume": 192687379
+        }
+      ],
+      "attribution": {
+        "verdict": "unexplained",
+        "headline": "Company-specific, but nothing disclosed to explain it",
+        "explanation": [
+          "The stock fell -5.4% over the session 2026-12-07.",
+          "Its sector (Automobile and Auto Components) moved +0.1% over the same window, with 57% of its 40 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved +0.2% over the window, with 54% advancing on the last session.",
+          "The stock lagged its sector by 5.5 percentage points, yet filed no disclosure in the window that would account for it.",
+          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
+          "Volume ran 4.5x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
+        ],
+        "stock_streak_pct": -5.39,
+        "sector_streak_pct": 0.14,
+        "market_streak_pct": 0.19,
+        "excess_vs_sector_pct": -5.53,
+        "sector_breadth_pct": 57.0,
+        "volume_ratio": 4.53,
+        "cautions": [],
+        "filings": [],
+        "headlines": [
           {
             "title": "Ola Electric Mobility Ltd. - PP Share Price Live Today - CNBC TV18",
             "source": "CNBC TV18",
@@ -252,25 +849,31 @@
             "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSms1ZlZvMTREaTlUS2FnOFE1RDBmTWtSOS00SmlIUU5OX0dWcmZ0WWhKa1NPU1Y5UHRZanh5WGoxdTFlN01RS2czSm1pV1V3YlYwdTdPNDlJeHBGNHFNUHc0SlVqVkRHbnRXdEl5Z2FaUjh6bDUtRnlpR3d2cldGWEQ3SkI2M1RHZ0Y3dlRDS0MzMGYtMmc?oc=5"
           },
           {
-            "title": "Ola Electric Mobility Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-            "source": "NDTV Profit",
-            "published": "Wed, 20 May 2026 17:26:40 GMT",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUx0elNleEgycm1ZZkItVUJDbjRIV0VvY3pkOE9WWmE0MTlSbld5UGoyRlA0V1ZxX2VBT21UMVQ1Y0QtT1drQWxacHU0Q0QzamhkU2pxLWdydy1SYWh5Ml9ZRkhMdHE0S1VFaVJxMmg0OEJaOThUTzNkemdaZ1JobVNia0NkUQ?oc=5"
-          },
-          {
             "title": "Ola Electric Share Price: Buy, Hold or Sell - Univest",
             "source": "Univest",
             "published": "Thu, 03 Sep 2026 07:00:00 GMT",
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVk9TSldFeWl4dUxiUTFnUERIU040bXhNMGY4bmhxRjdSUUVOSWtqSzF6U28zWl9wOEZ0TVVLUm9reXItWmlhWTFXWHAxVmJKUjh0XzBCVkFxMFhnTlBuckg1T2ZwYkxDbllncVNLRVRGTERrSmx5Y1RqaWFGVGVOTA?oc=5"
+          },
+          {
+            "title": "Ola Electric Mobility Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+            "source": "Alice Blue",
+            "published": "Wed, 26 Aug 2026 04:17:58 GMT",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSQmJUa0xVX0VHN01pTEFMeG13ekhCMEF4eUc0NGRtdFBpS3d0OGlIX3FzRUdsZVdScWNCQ2Y1dndwQW8tSmZ6TXN5Mk9vZXpWWFBmSmI5SmRyX2Y2OFNjcTRWb0RCeVRhYVB5NUNZbmVsUFRnT0Vpa3p2VQ?oc=5"
+          },
+          {
+            "title": "Ola Electric (NSE: OLAELEC) Shares Fall 9%: Brokerage Views and Key Risks - Kalkine India",
+            "source": "Kalkine India",
+            "published": "Fri, 25 Sep 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVTlSTGdHd0pmYkZfTUhWNlpQSTcyX19oZFVjQ3ViS1VXOGJ4bmU1YUFJc3dPZTNlVnE2eHkyTTY5QXhobS00SUZxMVVvNEFyczV1Wk9GU01LdHFOSnQxUHNNX1dEQlo5RVRhclVjc19XX0tyY0c1VTVBdG9ZY011U25wSno0SWJIZGtGY2VZZEhqd2JHZGxBRUkxMzUzNmZTT1hZN2ZHaVdFb3NiNTl3REh3VGJiUFRlNGJ3NHQ5SjUxTTZFMlE?oc=5"
           }
         ]
       },
       "fundamentals": {
         "symbol": "OLAELEC",
-        "market_cap_cr": 15454.0,
+        "market_cap_cr": 15037.0,
         "trailing_pe": null,
-        "forward_pe": -12.754992,
-        "price_to_book": 4.3690767,
+        "forward_pe": -12.411117,
+        "price_to_book": 4.251286,
         "roe_pct": -43.37,
         "debt_to_equity": 59.481,
         "revenue_growth_pct": -39.0,
@@ -286,17 +889,17 @@
         "target_low": 18.0,
         "target_high": 35.0,
         "analyst_count": 8,
-        "current_price": 32.27,
+        "current_price": 31.4,
         "business_summary": "Ola Electric Mobility Limited develops, manufactures, and sells electric vehicles in India. It operates through the Automotive and Cell segments. The company provides electric scooters; and electric vehicle components, such as battery packs, motors and vehicle frames, and cells. It also operates charging stations and service centers. Ola Electric Mobility Limited was incorporated in 2017 and is based in Bengaluru, India."
       },
       "benchmark": {
         "industry": "Automobile and Auto Components",
         "peers": 39,
-        "trailing_pe": 37.28,
-        "price_to_book": 5.88,
-        "roe_pct": 14.05,
-        "debt_to_equity": 21.75,
-        "revenue_growth_pct": 33.1,
+        "trailing_pe": 36.83,
+        "price_to_book": 5.96,
+        "roe_pct": 13.88,
+        "debt_to_equity": 23.27,
+        "revenue_growth_pct": 32.6,
         "profit_margin_pct": 6.18
       },
       "scorecard": {
@@ -304,35 +907,35 @@
           {
             "name": "Trailing P/E",
             "value": "n/a",
-            "peer_value": "37.3",
+            "peer_value": "36.8",
             "stance": "unknown",
             "note": "Not reported by the data source."
           },
           {
             "name": "Price / Book",
-            "value": "4.4",
-            "peer_value": "5.9",
+            "value": "4.3",
+            "peer_value": "6.0",
             "stance": "bull",
             "note": "Trades at a lower multiple of book value than peers."
           },
           {
             "name": "Return on Equity",
             "value": "-43.4%",
-            "peer_value": "14.1%",
+            "peer_value": "13.9%",
             "stance": "bear",
             "note": "Earns less on shareholder capital than peers do."
           },
           {
             "name": "Debt / Equity",
             "value": "59.5",
-            "peer_value": "21.8",
+            "peer_value": "23.3",
             "stance": "bear",
             "note": "More leveraged than peers, which amplifies any downturn."
           },
           {
             "name": "Revenue growth (yoy)",
             "value": "-39.0%",
-            "peer_value": "33.1%",
+            "peer_value": "32.6%",
             "stance": "bear",
             "note": "Growing more slowly than the sector."
           },
@@ -345,14 +948,15 @@
           }
         ],
         "bull_case": [
-          "Price / Book 4.4 vs sector 5.9. Trades at a lower multiple of book value than peers."
+          "Price / Book 4.3 vs sector 6.0. Trades at a lower multiple of book value than peers.",
+          "Still 32% below its 52-week high, leaving recovery room if the business itself is intact."
         ],
         "bear_case": [
-          "Return on Equity -43.4% vs sector 14.1%. Earns less on shareholder capital than peers do.",
-          "Debt / Equity 59.5 vs sector 21.8. More leveraged than peers, which amplifies any downturn.",
-          "Revenue growth (yoy) -39.0% vs sector 33.1%. Growing more slowly than the sector.",
+          "Return on Equity -43.4% vs sector 13.9%. Earns less on shareholder capital than peers do.",
+          "Debt / Equity 59.5 vs sector 23.3. More leveraged than peers, which amplifies any downturn.",
+          "Revenue growth (yoy) -39.0% vs sector 32.6%. Growing more slowly than the sector.",
           "Net margin -104.6% vs sector 6.2%. Thinner margins than peers.",
-          "8 analysts publish a mean target of 27, 17% below the current price."
+          "8 analysts publish a mean target of 27, 15% below the current price."
         ],
         "invalidators": [
           "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
@@ -364,858 +968,54 @@
         "bull_count": 1,
         "bear_count": 4
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Ola Electric Mobility Ltd. (OLAELEC) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-04 to 2026-12-04, +18.3% cumulative\n- Daily gains: 2026-12-04 +18.27%\n- Last close: Rs 34.11\n- Sector: Automobile and Auto Components\n- Median 20-day turnover: Rs 142.0 crore\n- Volume vs 20-day median: 16.97x\n- Distance from 52-week high: -27.9%\n- Return 1M / 3M / 1Y: -1.4% / -15.8% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +18.3%\n- Sector median over the same window: -0.7%\n- Excess vs sector: +19.0 pp\n- Broad market median: -0.4%\n\n- No NSE corporate filings in the window.\n\n### Recent headlines (unverified, from Google News)\n\n- Ola Electric Mobility Ltd. Share Price Live Today - CNBC TV18\n- Ola Electric Mobility Ltd. - PP Share Price Live Today - CNBC TV18\n- OLAELEC Forecast — Price Target — Prediction for 2027 - TradingView\n- Ola Electric Mobility (NSEI:OLAELEC) Stock Forecast & Analyst Predictions - Simply Wall St\n- Ola Electric Mobility Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- Ola Electric Share Price: Buy, Hold or Sell - Univest\n\n## Fundamentals\n\n- Market cap: Rs 15,454 crore\n- Forward P/E: -12.754992\n- Price/Book: 4.3690767\n- Return on equity: -43.37%\n- Debt/Equity: 59.481\n- Revenue growth (yoy): -39.0%\n- Operating margin: -92.99%\n- Net margin: -104.59%\n- Promoter holding: 41.47%\n- Institutional holding: 24.07%\n- Dividend yield: 0.0%\n- Analyst count: 8\n- Mean target price: 26.69594\n\n### Sector medians (Automobile and Auto Components, 39 Nifty 500 peers)\n\n- Trailing P/E: 37.28\n- Price/Book: 5.88\n- Return on equity: 14.05%\n- Debt/Equity: 21.75\n- Revenue growth: 33.1%\n- Net margin: 6.18%\n\n### Data my engine could not get\n\n- Trailing P/E unavailable\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
-    },
-    {
-      "symbol": "TATACHEM",
-      "name": "Tata Chemicals Ltd.",
-      "industry": "Chemicals",
-      "isin": "INE092A01019",
-      "last_close": 709.1,
-      "cumulative_pct": 7.99,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "is_current": true,
-      "median_turnover_cr": 81.4,
-      "volume_ratio": 7.53,
-      "pct_from_52w_high": -11.8,
-      "returns": {
-        "m1": 16.3,
-        "m3": 11.9,
-        "y1": null
-      },
-      "days": [
-        {
-          "date": "2026-12-04",
-          "close": 709.0999755859375,
-          "gain_pct": 7.99,
-          "volume": 8569317
-        }
-      ],
-      "attribution": {
-        "verdict": "company_catalyst",
-        "headline": "Company-specific - credit rating action disclosed to the exchange",
-        "explanation": [
-          "The stock gained +8.0% over the session 2026-12-04.",
-          "Its sector (Chemicals) moved -0.4% over the same window, with 35% of its 26 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 38% advancing on the last session.",
-          "The stock outpaced its sector by 8.3 percentage points, so the move is company-specific rather than sector-wide.",
-          "NSE filing 2026-12-03 17:56 - Credit rating action: Credit Rating.",
-          "NSE filing 2026-12-01 11:38 - Credit rating action: Credit Rating.",
-          "Volume ran 7.5x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
-        ],
-        "stock_streak_pct": 7.99,
-        "sector_streak_pct": -0.36,
-        "market_streak_pct": -0.37,
-        "excess_vs_sector_pct": 8.35,
-        "sector_breadth_pct": 35.0,
-        "volume_ratio": 7.53,
-        "cautions": [],
-        "filings": [
-          {
-            "date": "2026-12-03",
-            "time": "17:56",
-            "category": "Credit Rating",
-            "summary": "Tata Chemicals Limited has informed the Exchange about Credit Rating",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/TATACHEMYS_03122026175617_SE_Intimation_CRISIL_03122026__signed.pdf",
-            "bucket": "catalyst",
-            "label": "Credit rating action"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "11:38",
-            "category": "Credit Rating",
-            "summary": "Tata Chemicals Limited has informed the Exchange about Credit Rating",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/TATACHEMYS_01122026113720_SE_IntimationCare_Ratings_Limited_NCD__Bank_facilities_signed.pdf",
-            "bucket": "catalyst",
-            "label": "Credit rating action"
-          }
-        ],
-        "headlines": [
-          {
-            "title": "Tata Chemicals Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-            "source": "NDTV Profit",
-            "published": "Wed, 20 May 2026 17:09:36 GMT",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tT0RXWlUzd2Q3VGRDaGQ0ZzBKRkE2STJoZncybGUzRTU3bFVJX2daUGZjN0FkZ1dORzg3d05xS2gzOVBna3dHblpvYXdqcFZnaWVPdDBKT3NqamR2X3YzcXdVMnNHTXJDUW9kZkNYT01BWW1xckxnUXVfNW5SQQ?oc=5"
-          },
-          {
-            "title": "Tata Chemicals (NSEI:TATACHEM) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS2dnOTZPajktdHVQNHVzeVRyMGhOcTRhUW1vSmxfY1pKWjFnQkJ6azlpWXFROTdRdERkQ3ZJOXNwTGVlc0tGUmY2b2hCQ3BDOEpwSUsxMWplOWJha2FFVFBRX1dWQU52YlZfMnhQM1hGVVB3V0U5ZkR4VXRkRTZ3dDZCM3F6ZnU4UW44?oc=5"
-          },
-          {
-            "title": "Tata Chemicals Ltd. Share Price Today - Tata Chemicals Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-            "source": "CNBC TV18",
-            "published": "Sat, 03 Jan 2026 08:44:51 GMT",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmWnc1ZHhpR3hnSTVROU9PcnFmcFYxT3R1aEJ6dS1wRXZiYTFDaDhpdEs1NVhjRjdpNjFpX2pVbkdGY1AxSXdwT29MalRFdm5OU056MVJJS1JpUFMycUZsZWZRaEEyS3pVSkdCSmZ6ckVkUlZ1TkdqZ2t4OVBRZw?oc=5"
-          },
-          {
-            "title": "Tata Chemicals Share Price Today: near low and valuation - Univest",
-            "source": "Univest",
-            "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDg3NUxGZmwyYktYVU5LOGhNUmctZUpTd2dqaThJLVZZSDAwZGhGRXZLUXd5ZHlaWDZWNTVKS3R2M2xhQVZqMUdic0w0aU05YXkyYmdzQ2xyNUlvWkVzX1hGYkZHWDV5SVNKanlUck44anZoWThMLTlzaGJrUEJVaHNIbUgwdFRDUi1lRk0yV3c?oc=5"
-          },
-          {
-            "title": "Volumes soar at Tata Chemicals Ltd counter - Business Standard",
-            "source": "Business Standard",
-            "published": "Wed, 16 Sep 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcnRXSmdWMGpTcEgxMkhqaDJ0blNSbXMwZnVNeHcyUFh4ZG96enRsV1h0T1ZwdDhyOEkyTlRqd2JXRVEwSVlRaEE5MHdDUjZZczVKcFU5WDFvRTJEbnNNSmMzU3htQXEyTmttbExwUGN5NGtHYUZtOVBXYUN0RVIzbXpWSTM1dUZJV0VGVkVqRkZESUZ2RDlBazZBb1BEcHlmcjJOVU1JVWs5alVIYjFXSGZ2ejdCcEltNExUOGtKOVlhUdIBxwFBVV95cUxPeHJjNXdqZUc0ZEM2anZwZUxkQXdKQUpCREhNZHRFMllJZEcwRGJmUlRWbjFSU2l5amNCQVBhd1JyYjR5TUVKMkctcFE5UUJ1UGdPUUxMWVl1OFotaEZ0aFRiWmtIOGtTZWtFbmViSlZmN3BvbFBVNUtXbW81NmtRYm9venVmMENtMHRITDZ4TnZudElXQ0ZiQWlLeUZwNEViTzR1bEVMSXdzd21TY3VUcFBTeHE5TWhsdWYxcURiQ21VUWRVYy0w?oc=5"
-          },
-          {
-            "title": "Earnings Update: Tata Chemicals Limited (NSE:TATACHEM) Just Reported Its First-Quarter Results And Analysts Are Updating Their Forecasts - Webull",
-            "source": "Webull",
-            "published": "Wed, 29 Jul 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BSFczV3JvUEtoczVZTzVPX2ZobGpDUnRZdlFEY2hyeF8zNGc2TWNpT3BoQ1hiYUd6cWJpX1pnSTlZLXRkSzhVbjQzcXpBRXRpTWpHYldBX0w?oc=5"
-          }
-        ]
-      },
-      "fundamentals": {
-        "symbol": "TATACHEM",
-        "market_cap_cr": 17676.0,
-        "trailing_pe": null,
-        "forward_pe": 28.469833,
-        "price_to_book": 0.8061021,
-        "roe_pct": -9.4,
-        "debt_to_equity": 33.81,
-        "revenue_growth_pct": 7.7,
-        "earnings_growth_pct": null,
-        "operating_margin_pct": 1.74,
-        "profit_margin_pct": -15.33,
-        "promoter_holding_pct": 38.75,
-        "institutional_holding_pct": 25.29,
-        "dividend_yield_pct": 1.55,
-        "current_ratio": 1.136,
-        "beta": 0.57,
-        "target_mean": 671.55554,
-        "target_low": 529.0,
-        "target_high": 880.0,
-        "analyst_count": 9,
-        "current_price": 693.85,
-        "business_summary": "Tata Chemicals Limited, together with its subsidiaries, manufactures, markets, sells, and distributes basic chemistry and specialty products in India, Asia, Africa, Europe, the United Kingdom, the Americas, and internationally. It operates through two segments, Basic Chemistry Products and Specialty Products. The company offers dense, heavy, high purity, industrial grade, and light soda ash; allied chemicals, such as caustic soda, chlorine and bromine-based products, and gypsum; sodium bicarbonate; sodium chloride; calcium chloride; crushed refined soda; standard ash Magadi; natural and synthetic light soda ash; crex; energy; ordinary Portland and masonry cement under the Tata Shudh brand name; and livestock and dry industrial salt. It also provides nano zinc oxide and silica; prebiotics and dietary fibers; herbicides, insecticides, fungicides, bio-fertilizers, bio-stimulants, micronutrients, organic fertilizers, water-soluble fertilizers, bio-pesticides, and seeds; and energy storage solutions. The company's products are used in various applications, such as agriculture; animal nutrition; chemicals; construction; food and nutrition; glass; high performance rubber; metals; oral care and cosmetics; paints, inks, and adhesives; pharmaceuticals; safety and environment; soaps and detergents; textiles and leather; lithium-ion, dry cell, and other batteries; and others. Tata Chemicals Limited was founded in 1927 and is headquartered in Mumbai, India."
-      },
-      "benchmark": {
-        "industry": "Chemicals",
-        "peers": 25,
-        "trailing_pe": 32.7,
-        "price_to_book": 4.25,
-        "roe_pct": 12.44,
-        "debt_to_equity": 26.22,
-        "revenue_growth_pct": 14.4,
-        "profit_margin_pct": 11.88
-      },
-      "scorecard": {
-        "factors": [
-          {
-            "name": "Trailing P/E",
-            "value": "n/a",
-            "peer_value": "32.7",
-            "stance": "unknown",
-            "note": "Not reported by the data source."
-          },
-          {
-            "name": "Price / Book",
-            "value": "0.8",
-            "peer_value": "4.2",
-            "stance": "bull",
-            "note": "Trades at a lower multiple of book value than peers."
-          },
-          {
-            "name": "Return on Equity",
-            "value": "-9.4%",
-            "peer_value": "12.4%",
-            "stance": "bear",
-            "note": "Earns less on shareholder capital than peers do."
-          },
-          {
-            "name": "Debt / Equity",
-            "value": "33.8",
-            "peer_value": "26.2",
-            "stance": "bear",
-            "note": "More leveraged than peers, which amplifies any downturn."
-          },
-          {
-            "name": "Revenue growth (yoy)",
-            "value": "7.7%",
-            "peer_value": "14.4%",
-            "stance": "bear",
-            "note": "Growing more slowly than the sector."
-          },
-          {
-            "name": "Net margin",
-            "value": "-15.3%",
-            "peer_value": "11.9%",
-            "stance": "bear",
-            "note": "Thinner margins than peers."
-          }
-        ],
-        "bull_case": [
-          "Price / Book 0.8 vs sector 4.2. Trades at a lower multiple of book value than peers."
-        ],
-        "bear_case": [
-          "Return on Equity -9.4% vs sector 12.4%. Earns less on shareholder capital than peers do.",
-          "Debt / Equity 33.8 vs sector 26.2. More leveraged than peers, which amplifies any downturn.",
-          "Revenue growth (yoy) 7.7% vs sector 14.4%. Growing more slowly than the sector.",
-          "Net margin -15.3% vs sector 11.9%. Thinner margins than peers.",
-          "9 analysts publish a mean target of 672, 3% below the current price."
-        ],
-        "invalidators": [
-          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
-          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
-        ],
-        "data_gaps": [
-          "Trailing P/E unavailable"
-        ],
-        "bull_count": 1,
-        "bear_count": 4
-      },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Tata Chemicals Ltd. (TATACHEM) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-04 to 2026-12-04, +8.0% cumulative\n- Daily gains: 2026-12-04 +7.99%\n- Last close: Rs 709.10\n- Sector: Chemicals\n- Median 20-day turnover: Rs 81.4 crore\n- Volume vs 20-day median: 7.53x\n- Distance from 52-week high: -11.8%\n- Return 1M / 3M / 1Y: 16.3% / 11.9% / None%\n\n## Attribution my engine computed\n\n- Verdict: company_catalyst - Company-specific - credit rating action disclosed to the exchange\n- Stock over the window: +8.0%\n- Sector median over the same window: -0.4%\n- Excess vs sector: +8.3 pp\n- Broad market median: -0.4%\n\n### NSE filings in the window\n\n- 2026-12-03 [catalyst] Credit Rating - Credit rating action\n  Tata Chemicals Limited has informed the Exchange about Credit Rating\n- 2026-12-01 [catalyst] Credit Rating - Credit rating action\n  Tata Chemicals Limited has informed the Exchange about Credit Rating\n\n### Recent headlines (unverified, from Google News)\n\n- Tata Chemicals Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- Tata Chemicals (NSEI:TATACHEM) Stock Forecast & Analyst Predictions - Simply Wall St\n- Tata Chemicals Ltd. Share Price Today - Tata Chemicals Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- Tata Chemicals Share Price Today: near low and valuation - Univest\n- Volumes soar at Tata Chemicals Ltd counter - Business Standard\n- Earnings Update: Tata Chemicals Limited (NSE:TATACHEM) Just Reported Its First-Quarter Results And Analysts Are Updating Their Forecasts - Webull\n\n## Fundamentals\n\n- Market cap: Rs 17,676 crore\n- Forward P/E: 28.469833\n- Price/Book: 0.8061021\n- Return on equity: -9.4%\n- Debt/Equity: 33.81\n- Revenue growth (yoy): 7.7%\n- Operating margin: 1.74%\n- Net margin: -15.33%\n- Promoter holding: 38.75%\n- Institutional holding: 25.29%\n- Dividend yield: 1.55%\n- Analyst count: 9\n- Mean target price: 671.55554\n\n### Sector medians (Chemicals, 25 Nifty 500 peers)\n\n- Trailing P/E: 32.7\n- Price/Book: 4.25\n- Return on equity: 12.44%\n- Debt/Equity: 26.22\n- Revenue growth: 14.4%\n- Net margin: 11.88%\n\n### Data my engine could not get\n\n- Trailing P/E unavailable\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
-    },
-    {
-      "symbol": "SWANCORP",
-      "name": "Swan Corp Ltd.",
-      "industry": "Chemicals",
-      "isin": "INE665A01038",
-      "last_close": 239.71,
-      "cumulative_pct": 5.86,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "is_current": true,
-      "median_turnover_cr": 11.1,
-      "volume_ratio": 16.72,
-      "pct_from_52w_high": -49.7,
-      "returns": {
-        "m1": -1.2,
-        "m3": -17.2,
-        "y1": null
-      },
-      "days": [
-        {
-          "date": "2026-12-04",
-          "close": 239.7100067138672,
-          "gain_pct": 5.86,
-          "volume": 7794834
-        }
-      ],
-      "attribution": {
-        "verdict": "unexplained",
-        "headline": "Company-specific, but nothing disclosed to explain it",
-        "explanation": [
-          "The stock gained +5.9% over the session 2026-12-04.",
-          "Its sector (Chemicals) moved -0.4% over the same window, with 35% of its 26 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 38% advancing on the last session.",
-          "The stock outpaced its sector by 6.2 percentage points, yet filed no disclosure in the window that would account for it.",
-          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
-          "Volume ran 16.7x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
-        ],
-        "stock_streak_pct": 5.86,
-        "sector_streak_pct": -0.36,
-        "market_streak_pct": -0.37,
-        "excess_vs_sector_pct": 6.22,
-        "sector_breadth_pct": 35.0,
-        "volume_ratio": 16.72,
-        "cautions": [
-          "Thin liquidity - median daily turnover is only Rs 11 crore"
-        ],
-        "filings": [],
-        "headlines": [
-          {
-            "title": "Swan Energy Share Price - Live NSE: SWANCORP Stock Price & Chart - Upstox",
-            "source": "Upstox",
-            "published": "Tue, 05 May 2026 11:38:11 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiQmF2TWtKV2dEWm9KRXhKdlo0a09BT3dfQ2VYY0dJNzVROFh4NmFucW4zQWhTZkdveUtuQlR5amt6QnoxNjdlODBFSzVUZEdjLV81M2wyTzdwajBDb3kxVVVCMEtCY3c?oc=5"
-          },
-          {
-            "title": "Swan Corp Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-            "source": "NDTV Profit",
-            "published": "Wed, 27 May 2026 09:02:44 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04NlctS3FBY3FXcFBLbTA1aHV5TURyY3FQY2d5cDVacTZ5MXNHdDFUNXZpTDBHT0R0UXNFN2xnX1NtOVZySUJtMDFPY1RwWFVNVkNYTElPN1Z1VU5jQVBqZE1ybFVfRUdYMlZDMElYUU9xNlY1dXBOX1hR?oc=5"
-          },
-          {
-            "title": "SWANCORP Stock Price and Chart — NSE:SWANCORP - TradingView",
-            "source": "TradingView",
-            "published": "Thu, 04 Sep 2025 04:11:26 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hYzRGZGdxQ1ZpVEdJbEdkN3dnRGpHaVI5Z3V0amVCSWtVVVZqUldieHZIdTJTUU1jQ3lhSEZyU0dJMGJTRW9BS0d0c1BWOWRVdFFqd2NVTXNDMFpNZ3c?oc=5"
-          },
-          {
-            "title": "We Think That There Are Some Issues For Swan (NSE:SWANCORP) Beyond Its Promising Earnings - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN3d5cG1lZHlFY1l6SE5PdmRVSml0Tk54OHFvMGppMFF1a2pzd05YM0hXR3B4TEwtMEtzMUlielp3Smk2Zmp4OHl0WjZsMlhZTzdNVTRPR1BGcjJucGFGLWZpeTJQRzVYMGU4b1pJaExFUFRRX3UxbDhOUmJpMU1Hbmx2c25Rc0ZpbkNvTnpLNGRSVHBXLW1kUkk2WHVOYnVaUTZpY0djWDJYVl9ONkk2aVpQTzhPeTc5WWx6R3NadDI4SnVMTW1JckpIaGZRX1dINDhsZ0Jkd9IB3AFBVV95cUxNLVp2bVZaUmVMcXdvQnpOd0FjVER1b29QWFdwaGd3R3BONjhQdkgxbzdiVm4tZVkwUnhIQXhLZ3h4UTBWbUJOWEJTNUJsSnZlU1ZpcERTR2w2X2dFQjZjbXdqQy0zb1l4aUY5eEVXVV9yMjdHMmEtQUpmallKTW1RZGtWMFJXWlY1d0RWVlMtTjBqeUkyTm1pOENXM0xMLTVNTmpxdHpjN1lLcTRhR0tlYzBkRF80akt5Zl9sbEpublRXd0FCTjBwZ2dQUGF3ckRaSWdVMXNKd19xVElo?oc=5"
-          },
-          {
-            "title": "Swan Corp Ltd. Share Price Today | Swan Live NSE/BSE - Value Research",
-            "source": "Value Research",
-            "published": "Wed, 03 Sep 2025 15:16:16 GMT",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tQ0thRjY5amMzOE0tb0dHUmZFbjEwVkJvOWdwNGxRcklESE5RVlZXWlVRR0hnVEhrQy10dnF5cHYwRWNoUEV1djdnWGVoTEx4MkVZU1Z6bkRJV1N2NFNac2VhdjkxR3Z5c2Z5bWp0OVc?oc=5"
-          },
-          {
-            "title": "SWANCORP Historical Data - Equitypandit",
-            "source": "Equitypandit",
-            "published": "Sat, 06 Sep 2025 09:02:49 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IVzE1S1RwcGhQclZ3WTNOMjhXdmZrckZTR0xHTFRYaFdfVHdFUV9rUGJhQ1NjUFFaeUJhS3NIdVgtUmNoYWluSzl5OTZ6S01XRzdxOTBiRjhBVDZqVWNZREptbw?oc=5"
-          }
-        ]
-      },
-      "fundamentals": {
-        "symbol": "SWANCORP",
-        "market_cap_cr": 8028.0,
-        "trailing_pe": 10.297949,
-        "forward_pe": null,
-        "price_to_book": 0.9320581,
-        "roe_pct": 8.56,
-        "debt_to_equity": 22.316,
-        "revenue_growth_pct": -8.1,
-        "earnings_growth_pct": null,
-        "operating_margin_pct": -8.56,
-        "profit_margin_pct": 18.0,
-        "promoter_holding_pct": 54.05,
-        "institutional_holding_pct": 18.39,
-        "dividend_yield_pct": 0.06,
-        "current_ratio": 2.306,
-        "beta": -0.061,
-        "target_mean": null,
-        "target_low": null,
-        "target_high": null,
-        "analyst_count": null,
-        "current_price": 256.11,
-        "business_summary": "Swan Corp Limited manufactures and markets cotton, polyester cotton, linen and viscose fabrics, and non-lycra products in India and internationally. It operates through Textiles, Energy, Construction/Others, Distribution & Development, Warehousing, Manufacturing, and Shipyard segments. The company develops commercial and residential real estate projects. It is also involved in the operation of the LNG port terminal. In addition, the company engages in the trading of petrochemical products. Further, it engages in commercial shipbuilding, defense vessels, repairs and refits, offshore fabrication, port infrastructure, and port security. The company was formerly known as Swan Energy Limited and changed its name to Swan Corp Limited in July 2025. Swan Corp Limited was incorporated in 1909 and is based in Mumbai, India."
-      },
-      "benchmark": {
-        "industry": "Chemicals",
-        "peers": 25,
-        "trailing_pe": 33.24,
-        "price_to_book": 4.25,
-        "roe_pct": 12.44,
-        "debt_to_equity": 27.0,
-        "revenue_growth_pct": 14.4,
-        "profit_margin_pct": 11.08
-      },
-      "scorecard": {
-        "factors": [
-          {
-            "name": "Trailing P/E",
-            "value": "10.3",
-            "peer_value": "33.2",
-            "stance": "bull",
-            "note": "Cheaper than the typical peer on trailing earnings."
-          },
-          {
-            "name": "Price / Book",
-            "value": "0.9",
-            "peer_value": "4.2",
-            "stance": "bull",
-            "note": "Trades at a lower multiple of book value than peers."
-          },
-          {
-            "name": "Return on Equity",
-            "value": "8.6%",
-            "peer_value": "12.4%",
-            "stance": "bear",
-            "note": "Earns less on shareholder capital than peers do."
-          },
-          {
-            "name": "Debt / Equity",
-            "value": "22.3",
-            "peer_value": "27.0",
-            "stance": "bull",
-            "note": "Carries less leverage than peers, so less earnings risk if rates rise."
-          },
-          {
-            "name": "Revenue growth (yoy)",
-            "value": "-8.1%",
-            "peer_value": "14.4%",
-            "stance": "bear",
-            "note": "Growing more slowly than the sector."
-          },
-          {
-            "name": "Net margin",
-            "value": "18.0%",
-            "peer_value": "11.1%",
-            "stance": "bull",
-            "note": "Keeps more of every rupee of revenue than peers."
-          }
-        ],
-        "bull_case": [
-          "Trailing P/E 10.3 vs sector 33.2. Cheaper than the typical peer on trailing earnings.",
-          "Price / Book 0.9 vs sector 4.2. Trades at a lower multiple of book value than peers.",
-          "Debt / Equity 22.3 vs sector 27.0. Carries less leverage than peers, so less earnings risk if rates rise.",
-          "Net margin 18.0% vs sector 11.1%. Keeps more of every rupee of revenue than peers.",
-          "Promoters hold 54%, so their interests stay tied to the share price.",
-          "Still 50% below its 52-week high, leaving recovery room if the business itself is intact."
-        ],
-        "bear_case": [
-          "Return on Equity 8.6% vs sector 12.4%. Earns less on shareholder capital than peers do.",
-          "Revenue growth (yoy) -8.1% vs sector 14.4%. Growing more slowly than the sector."
-        ],
-        "invalidators": [
-          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
-          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
-        ],
-        "data_gaps": [],
-        "bull_count": 4,
-        "bear_count": 2
-      },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Swan Corp Ltd. (SWANCORP) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-04 to 2026-12-04, +5.9% cumulative\n- Daily gains: 2026-12-04 +5.86%\n- Last close: Rs 239.71\n- Sector: Chemicals\n- Median 20-day turnover: Rs 11.1 crore\n- Volume vs 20-day median: 16.72x\n- Distance from 52-week high: -49.7%\n- Return 1M / 3M / 1Y: -1.2% / -17.2% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +5.9%\n- Sector median over the same window: -0.4%\n- Excess vs sector: +6.2 pp\n- Broad market median: -0.4%\n\n- No NSE corporate filings in the window.\n\n### Caution flags my engine raised\n\n- Thin liquidity - median daily turnover is only Rs 11 crore\n\n### Recent headlines (unverified, from Google News)\n\n- Swan Energy Share Price - Live NSE: SWANCORP Stock Price & Chart - Upstox\n- Swan Corp Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- SWANCORP Stock Price and Chart — NSE:SWANCORP - TradingView\n- We Think That There Are Some Issues For Swan (NSE:SWANCORP) Beyond Its Promising Earnings - Simply Wall St\n- Swan Corp Ltd. Share Price Today | Swan Live NSE/BSE - Value Research\n- SWANCORP Historical Data - Equitypandit\n\n## Fundamentals\n\n- Market cap: Rs 8,028 crore\n- Trailing P/E: 10.297949\n- Price/Book: 0.9320581\n- Return on equity: 8.56%\n- Debt/Equity: 22.316\n- Revenue growth (yoy): -8.1%\n- Operating margin: -8.56%\n- Net margin: 18.0%\n- Promoter holding: 54.05%\n- Institutional holding: 18.39%\n- Dividend yield: 0.06%\n\n### Sector medians (Chemicals, 25 Nifty 500 peers)\n\n- Trailing P/E: 33.24\n- Price/Book: 4.25\n- Return on equity: 12.44%\n- Debt/Equity: 27.0\n- Revenue growth: 14.4%\n- Net margin: 11.08%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
-    }
-  ],
-  "top_losers": [
-    {
-      "symbol": "KAYNES",
-      "name": "Kaynes Technology India Ltd.",
-      "industry": "Capital Goods",
-      "isin": "INE918Z01012",
-      "last_close": 2747.0,
-      "cumulative_pct": -6.56,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "is_current": true,
-      "median_turnover_cr": 226.5,
-      "volume_ratio": 4.84,
-      "pct_from_52w_high": -39.1,
-      "returns": {
-        "m1": -15.2,
-        "m3": -23.7,
-        "y1": null
-      },
-      "days": [
-        {
-          "date": "2026-12-04",
-          "close": 2747.0,
-          "gain_pct": -6.56,
-          "volume": 3485401
-        }
-      ],
-      "attribution": {
-        "verdict": "company_catalyst",
-        "headline": "Company-specific - credit rating action disclosed to the exchange",
-        "explanation": [
-          "The stock fell -6.6% over the session 2026-12-04.",
-          "Its sector (Capital Goods) moved -0.9% over the same window, with 20% of its 69 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 38% advancing on the last session.",
-          "The stock lagged its sector by 5.7 percentage points, so the move is company-specific rather than sector-wide.",
-          "NSE filing 2026-12-05 15:16 - Credit rating action: Credit Rating- Others.",
-          "NSE filing 2026-12-01 17:33 - Investor communication: Analysts/Institutional Investor Meet/Con. Call Updates.",
-          "Volume ran 4.8x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
-        ],
-        "stock_streak_pct": -6.56,
-        "sector_streak_pct": -0.91,
-        "market_streak_pct": -0.37,
-        "excess_vs_sector_pct": -5.65,
-        "sector_breadth_pct": 20.0,
-        "volume_ratio": 4.84,
-        "cautions": [],
-        "filings": [
-          {
-            "date": "2026-12-05",
-            "time": "15:16",
-            "category": "Credit Rating- Others",
-            "summary": "Kaynes Technology India Limited has informed the Exchange about Credit Rating- Affirmation and Withdrawal",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_05122026151605_CreditRating.pdf",
-            "bucket": "catalyst",
-            "label": "Credit rating action"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "17:33",
-            "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-            "summary": "Kaynes Technology India Limited has informed the Exchange about Schedule of meet",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_01122026173305_Investormeetdec426.pdf",
-            "bucket": "catalyst",
-            "label": "Investor communication"
-          }
-        ],
-        "headlines": [
-          {
-            "title": "KAYNES Share Price Today - Kaynes Technology India on NSE/BSE - scanx.trade",
-            "source": "scanx.trade",
-            "published": "Thu, 03 Dec 2026 15:15:42 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LTmNUNkhLdVVnQVBEMGo0MkhHR1FDclotSEw2dlFVNGF5VzJJV3NlSEZFbHhpYWRaMHdxaEl6d0RDSVdMWmJtUjVpR2VSOWg0ME01b1hqSGZrSVhkWUE?oc=5"
-          },
-          {
-            "title": "Kaynes Technology Share Price Hits 10% Lower Circuit In Early Trading After Q2 Profit Falls 61.6% To ₹45.4 Crore - Kotak Neo",
-            "source": "Kotak Neo",
-            "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzZSWFBzMUhZQXNWV2tmaFRDbldPcFdpLXBuekMyLXhNNzQxT0p5VGttNzcxanpSNTFnZnJUb3NIaTZtbFdQamxKNnRIT1pUaVNyMG0zUXpsTjBFYm9RdmhRQWdfdGd5OU14dzhZN3UtS2JFVEFCWkJuSjdPdDVNZm1LcmxrNmg1cjZKSQ?oc=5"
-          },
-          {
-            "title": "Kaynes Technology shares tank 18% as Q2 PAT plunges 65%, margin shrinks - Business Standard",
-            "source": "Business Standard",
-            "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdUM3N0lvRDBxOWlBUDNXMlIxT0ZpeEN1UmdvYkZrNkI0TXZVMFNUMkFtWHlyWWZlazhwU2tRai1rSzVPUWhmOW9DQmdfSlVOZVR2SThYVzAzX3RkWkJSZE9YcU1vOHVKSkd6RjZGYlJnZE1NRFE2RGxxWnNNQXktdW12V0pDT3A1aEVsb1ZCS21iRmN6UEY1OFRXMU9QNTctT1JnSFdVQjBHaFBFLV9ZNlYwVzV0S2dTbGpGVUNnVWZpaVRxemxPd3FVcmpyVmlK0gHWAUFVX3lxTE1UUmppNDAybXBHRUdFbDNkbUhYNEdoU0MzTWRsakdPUWdXNmdGanpEN0FnOGN3RGNCdTk1QzNZdlRuMDhpLTJ1b3ctdXdxc2s3ZERJU0hIMGJTOHFjZWhqb2RRMUZNODQ5LS15MXFQMEJDdUlWX09Zd3pza1lHd3Z6Tk96R0RnRUJfbVNKa2tkQy1jaERDRGJnNWxJd1R2OTUyNUljRmdockU1RmhRSTItQ0ItaVJQRFJ3MUp5d2s0eUI2ZmVORFM1R2h3RFFTcVh6YVlOdEE?oc=5"
-          },
-          {
-            "title": "Kaynes Technology India (NSEI:KAYNES) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3JQYmJBeVIxekxzeElJc21MNGxVRDNveWFUM2VvOTJBbmZwbHN0UkNvMHEzN2FCMXNwdUwtbGd1VWVVdEdDdS1xMzNYYVVYTGtjSFJrcGVTQWhFanZYWHNSQURNZHoycnBZaTFfVGJkTzVrN080cEVIMWxhUmZoQU95SGFEMWhxOG9hWWJn?oc=5"
-          },
-          {
-            "title": "Kaynes Technology shares crash 20% intraday, close 13% lower as Q2 profit plunges 62%; brokerages flag margins - Moneycontrol.com",
-            "source": "Moneycontrol.com",
-            "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdjdMZzkyR3Z4SFdOWnNWbzdNXzhwaFZjYmM3UHV4YktfbXYwNEk1NzV5NGk4c3JJVUxyMnpJYllWZTVPM0JaVUNrOGhLTDl4ZnVWLW1FSmRKTmp5WnZqbzhwM21rTFIydFIzSHNDRE8xcDk2ak93clgteDVCbkxiTF8zN0ZTWGJzWDFvTUJJalNlRGtaRlZ3aE9XWU1tYmtTYU9fWFllZzEtMld1NFdRQVJzUk5kV2ZwTFc3RkZRbVV6bERKN3FtRHJmSG9UaW9DZ2F4TnU1SUI3dUZ5VWNpRk11TUozZzk4eWd2Y0RrNTRvLUI5NU5ucWNBa01TaWll?oc=5"
-          },
-          {
-            "title": "Kaynes Technology Shares Surge 13% as Company Plans Semiconductor Supply Chain Expansion Under ISM 2.0 - India Infoline",
-            "source": "India Infoline",
-            "published": "Wed, 29 Jul 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV2VZUF9Xa1B6czd2YkhxbUFWRGNpQnNzdTR1d0RNakF0YzQ4VkhiODhfYm9nbGFqRFB4RkRvdkdvYkNUbTNTc2psQ2RRSEVmWEJVc1Y5RXJDbGVJNmswTF9lSEU0VVFmWXVrVTJsazJPUnBVRXJzRzJiMFlMZVpYdzNrdWlOYkJaNC1DZlhXQmV4bmNjeFhyUUhUQ3FIc0dnSHZXa1Raby1yQjlDaDFfeXVVWGxSN1ZMMHNXNjZuREdZM2hoTm92dC00V1ZudGhNTWxqV3d4dWl6cjRkUGxN?oc=5"
-          }
-        ]
-      },
-      "fundamentals": {
-        "symbol": "KAYNES",
-        "market_cap_cr": 18305.0,
-        "trailing_pe": 71.0595,
-        "forward_pe": 37.925457,
-        "price_to_book": 3.7072134,
-        "roe_pct": 5.56,
-        "debt_to_equity": 37.385,
-        "revenue_growth_pct": 5.1,
-        "earnings_growth_pct": -63.6,
-        "operating_margin_pct": 11.36,
-        "profit_margin_pct": 7.12,
-        "promoter_holding_pct": 54.91,
-        "institutional_holding_pct": 14.25,
-        "dividend_yield_pct": 0.0,
-        "current_ratio": 1.9,
-        "beta": 0.041,
-        "target_mean": 3160.5715,
-        "target_low": 2380.0,
-        "target_high": 4015.0,
-        "analyst_count": 21,
-        "current_price": 2723.0,
-        "business_summary": "Kaynes Technology India Limited designs, manufactures, and sells electronic modules and solutions in India and internationally. It provides conceptual design, process engineering, integrated manufacturing, and life cycle support for various industries including automotive, industrial, aerospace and defence, outer-space, medical, railways, internet of things, information technology, and other industries. Kaynes Technology India Limited was founded in 1988 and is based in Mysore, India."
-      },
-      "benchmark": {
-        "industry": "Capital Goods",
-        "peers": 68,
-        "trailing_pe": 45.55,
-        "price_to_book": 7.05,
-        "roe_pct": 15.8,
-        "debt_to_equity": 10.73,
-        "revenue_growth_pct": 24.05,
-        "profit_margin_pct": 11.15
-      },
-      "scorecard": {
-        "factors": [
-          {
-            "name": "Trailing P/E",
-            "value": "71.1",
-            "peer_value": "45.5",
-            "stance": "bear",
-            "note": "More expensive than the typical peer, so more of the growth is already priced in."
-          },
-          {
-            "name": "Price / Book",
-            "value": "3.7",
-            "peer_value": "7.0",
-            "stance": "bull",
-            "note": "Trades at a lower multiple of book value than peers."
-          },
-          {
-            "name": "Return on Equity",
-            "value": "5.6%",
-            "peer_value": "15.8%",
-            "stance": "bear",
-            "note": "Earns less on shareholder capital than peers do."
-          },
-          {
-            "name": "Debt / Equity",
-            "value": "37.4",
-            "peer_value": "10.7",
-            "stance": "bear",
-            "note": "More leveraged than peers, which amplifies any downturn."
-          },
-          {
-            "name": "Revenue growth (yoy)",
-            "value": "5.1%",
-            "peer_value": "24.1%",
-            "stance": "bear",
-            "note": "Growing more slowly than the sector."
-          },
-          {
-            "name": "Net margin",
-            "value": "7.1%",
-            "peer_value": "11.2%",
-            "stance": "bear",
-            "note": "Thinner margins than peers."
-          }
-        ],
-        "bull_case": [
-          "Price / Book 3.7 vs sector 7.0. Trades at a lower multiple of book value than peers.",
-          "Promoters hold 55%, so their interests stay tied to the share price.",
-          "21 analysts publish a mean target of 3161, 16% above the current price.",
-          "Still 39% below its 52-week high, leaving recovery room if the business itself is intact."
-        ],
-        "bear_case": [
-          "Trailing P/E 71.1 vs sector 45.5. More expensive than the typical peer, so more of the growth is already priced in.",
-          "Return on Equity 5.6% vs sector 15.8%. Earns less on shareholder capital than peers do.",
-          "Debt / Equity 37.4 vs sector 10.7. More leveraged than peers, which amplifies any downturn.",
-          "Revenue growth (yoy) 5.1% vs sector 24.1%. Growing more slowly than the sector.",
-          "Net margin 7.1% vs sector 11.2%. Thinner margins than peers.",
-          "Earnings fell 64% year on year, so the price move is running ahead of profits."
-        ],
-        "invalidators": [
-          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
-          "Trading at a large premium to the sector - any earnings miss tends to be punished harder from a premium multiple.",
-          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
-        ],
-        "data_gaps": [],
-        "bull_count": 1,
-        "bear_count": 5
-      },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Kaynes Technology India Ltd. (KAYNES) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-04 to 2026-12-04, -6.6% cumulative\n- Daily gains: 2026-12-04 -6.56%\n- Last close: Rs 2,747.00\n- Sector: Capital Goods\n- Median 20-day turnover: Rs 226.5 crore\n- Volume vs 20-day median: 4.84x\n- Distance from 52-week high: -39.1%\n- Return 1M / 3M / 1Y: -15.2% / -23.7% / None%\n\n## Attribution my engine computed\n\n- Verdict: company_catalyst - Company-specific - credit rating action disclosed to the exchange\n- Stock over the window: -6.6%\n- Sector median over the same window: -0.9%\n- Excess vs sector: -5.7 pp\n- Broad market median: -0.4%\n\n### NSE filings in the window\n\n- 2026-12-05 [catalyst] Credit Rating- Others - Credit rating action\n  Kaynes Technology India Limited has informed the Exchange about Credit Rating- Affirmation and Withdrawal\n- 2026-12-01 [catalyst] Analysts/Institutional Investor Meet/Con. Call Updates - Investor communication\n  Kaynes Technology India Limited has informed the Exchange about Schedule of meet\n\n### Recent headlines (unverified, from Google News)\n\n- KAYNES Share Price Today - Kaynes Technology India on NSE/BSE - scanx.trade\n- Kaynes Technology Share Price Hits 10% Lower Circuit In Early Trading After Q2 Profit Falls 61.6% To ₹45.4 Crore - Kotak Neo\n- Kaynes Technology shares tank 18% as Q2 PAT plunges 65%, margin shrinks - Business Standard\n- Kaynes Technology India (NSEI:KAYNES) Stock Forecast & Analyst Predictions - Simply Wall St\n- Kaynes Technology shares crash 20% intraday, close 13% lower as Q2 profit plunges 62%; brokerages flag margins - Moneycontrol.com\n- Kaynes Technology Shares Surge 13% as Company Plans Semiconductor Supply Chain Expansion Under ISM 2.0 - India Infoline\n\n## Fundamentals\n\n- Market cap: Rs 18,305 crore\n- Trailing P/E: 71.0595\n- Forward P/E: 37.925457\n- Price/Book: 3.7072134\n- Return on equity: 5.56%\n- Debt/Equity: 37.385\n- Revenue growth (yoy): 5.1%\n- Earnings growth (yoy): -63.6%\n- Operating margin: 11.36%\n- Net margin: 7.12%\n- Promoter holding: 54.91%\n- Institutional holding: 14.25%\n- Dividend yield: 0.0%\n- Analyst count: 21\n- Mean target price: 3160.5715\n\n### Sector medians (Capital Goods, 68 Nifty 500 peers)\n\n- Trailing P/E: 45.55\n- Price/Book: 7.05\n- Return on equity: 15.8%\n- Debt/Equity: 10.73\n- Revenue growth: 24.05%\n- Net margin: 11.15%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
-    },
-    {
-      "symbol": "CUB",
-      "name": "City Union Bank Ltd.",
-      "industry": "Financial Services",
-      "isin": "INE491A01021",
-      "last_close": 212.5,
-      "cumulative_pct": -5.72,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "is_current": true,
-      "median_turnover_cr": 95.8,
-      "volume_ratio": 3.86,
-      "pct_from_52w_high": -14.6,
-      "returns": {
-        "m1": 2.7,
-        "m3": -9.6,
-        "y1": null
-      },
-      "days": [
-        {
-          "date": "2026-12-04",
-          "close": 212.5,
-          "gain_pct": -5.72,
-          "volume": 15336271
-        }
-      ],
-      "attribution": {
-        "verdict": "unexplained",
-        "headline": "Company-specific, but nothing disclosed to explain it",
-        "explanation": [
-          "The stock fell -5.7% over the session 2026-12-04.",
-          "Its sector (Financial Services) moved +0.1% over the same window, with 54% of its 98 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 38% advancing on the last session.",
-          "The stock lagged its sector by 5.8 percentage points, yet filed no disclosure in the window that would account for it.",
-          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
-          "Volume ran 3.9x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
-        ],
-        "stock_streak_pct": -5.72,
-        "sector_streak_pct": 0.09,
-        "market_streak_pct": -0.37,
-        "excess_vs_sector_pct": -5.81,
-        "sector_breadth_pct": 54.0,
-        "volume_ratio": 3.86,
-        "cautions": [],
-        "filings": [],
-        "headlines": [
-          {
-            "title": "City Union Bank Ltd. Share Price Today - City Union Bank Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-            "source": "CNBC TV18",
-            "published": "Fri, 04 Dec 2026 09:58:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0dkT1d2SU4xVHpNQ1czMVZrOEprVVlESXVONDlGRnlUeE9HZkc5VHBXaFpXYTh6UmE2Slp3dFpuRTBhUlQ0eXJfS0RrQld6RnBnVzNMaTRfc3RYNmlvUC1YVTdNVGJFbTF1QjJpRVFObEJsbFFLVF84NnJVYjJiWA?oc=5"
-          },
-          {
-            "title": "City Union Bank “Crashed” 23% Today — Here’s Why It’s Only a Bonus Adjustment - NiftyTrader",
-            "source": "NiftyTrader",
-            "published": "Fri, 12 Jun 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdGtKOExkRTViZWh4YVZWb1ZzeDMwdE9TUWRIcEZhVExnSVBOTF8yLVZ0QUlvSHlGMGs0Sl8zWThVMFZ6VnZQc2VVWkoyUk5HeHZQLWJVNjhHbW1SZFNOWHJ3cHlzejhXN1E1ZHU5SHF2bXFyMGtsVW8xaFdiSHowVG5yUQ?oc=5"
-          },
-          {
-            "title": "City Union Bank Ltd. Share Price Update and Price Action - Univest",
-            "source": "Univest",
-            "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZlVXdG4yRFRRQTJJVi1ZaXNWajFLUjl0MXZwcWdvVVFuTVB4eW9FQmZ0cWJPX3RicjdfNXVzU3NBbl9MQ1c4TE1jM01ndXJsZUozWEcyVUJGZzFHRDllcG83Z1NqZG05bUdFSlUxVlZRdmF6ZFllN09ybEdwMm4zQmRn?oc=5"
-          },
-          {
-            "title": "FOODLINK F&B HOLD IND L Share Price - Upstox",
-            "source": "Upstox",
-            "published": "Thu, 03 Dec 2026 04:03:41 GMT",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0YjZlNW8yZFlyUnVkUnQ5WU1Pd1hsMkI2RDVPWDF4MnJQU3VWdHphZlpyMmlxaUwtS3BkUHdJMjFuZVFMU2Zlblkta0lvTTYxUGdCa3RBY01qaGp4ZjFsY19PZFM0NFF6WnY5R1lLYw?oc=5"
-          },
-          {
-            "title": "CUB Futures – Live Price Quote, Chart, OI & Performance - Kotak Neo",
-            "source": "Kotak Neo",
-            "published": "Wed, 28 Oct 2026 07:51:15 GMT",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZHdWaXZOd05BNGloQ2xoN1dTdm5Ndkh3QlkycjVKLUstYmpkd3ZSakVUSXVVUHhqMG5JZ1RiQ2dRbXlMbTVfeFg5UHFSSXQ4NXhwZGVZVlVqdUF5Nzdmak5PLURWOEotZ0VUQ1hkUm1FSTNMTFVHSEtlTVVMcHlka3IxMkhOMllVX0JYYQ?oc=5"
-          },
-          {
-            "title": "City Union Bank Ltd. Futures Price: Live NSE Futures Chart & Expiry - HDFC Sky",
-            "source": "HDFC Sky",
-            "published": "Mon, 02 Nov 2026 12:35:05 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BVlc0Tl9PM2FsaGt6QVdSNF9vQl9HR01KcU5sVG9ITXNVRmFqX2JicVJVN2RJZmFlZElGV2FpeHBqN3BXSGVkNGsyLTl0Z0VCUlJIUWxDVkFuMnc?oc=5"
-          }
-        ]
-      },
-      "fundamentals": {
-        "symbol": "CUB",
-        "market_cap_cr": 21698.0,
-        "trailing_pe": 13.756281,
-        "forward_pe": 10.999984,
-        "price_to_book": 1.9376243,
-        "roe_pct": 14.11,
-        "debt_to_equity": null,
-        "revenue_growth_pct": 27.0,
-        "earnings_growth_pct": 26.7,
-        "operating_margin_pct": 48.66,
-        "profit_margin_pct": 37.76,
-        "promoter_holding_pct": 9.2,
-        "institutional_holding_pct": 56.95,
-        "dividend_yield_pct": 0.94,
-        "current_ratio": null,
-        "beta": 0.338,
-        "target_mean": 262.0,
-        "target_low": 190.0,
-        "target_high": 300.0,
-        "analyst_count": 23,
-        "current_price": 219.0,
-        "business_summary": "City Union Bank Limited provides various banking products and services in India. It operates through four segments: Treasury, Corporate/Wholesale Banking, Retail Banking, and Other Banking Operations. The company offers savings, current, staff salary, and resident foreign currency accounts; fixed, recurring, flexifix, desire, and income tax saver deposits; personal, gold, agricultural, consumer, home/housing, property, education, working capital, business, and foreign currency loans, as well as loans against property, gold-based overdraft, cash credits, bill finance, bank guarantee, and letter of credit; international business services, including export, import, FX retail, remittance, correspondent banking, and treasury risk management services; sovereign gold bonds; debit, prepaid, and credit cards; NRI banking products and services; and insurance products comprising life, health, and general insurance products, as well as social security schemes. It also provides tech products and services, such as net/online and mobile banking; cash and wealth management; electronic fund transfer; green pins; wallet; point of sale; and automated teller machines, as well as demat, bill payment, GST and tax payments, and digital signature services. In addition, the company offers payments to government, including online taxes and electricity bill payment; agri related information, academic, and kiosk services; and safe deposit locker facilities, 24/7 customer care, value added services, and account aggregator services. The company was formerly known as The Kumbakonam City Union Bank Limited and changed its name to City Union Bank Limited in December 1987. City Union Bank Limited was incorporated in 1904 and is based in Kumbakonam, India."
-      },
-      "benchmark": {
-        "industry": "Financial Services",
-        "peers": 97,
-        "trailing_pe": 20.22,
-        "price_to_book": 2.2,
-        "roe_pct": 14.29,
-        "debt_to_equity": 172.27,
-        "revenue_growth_pct": 17.6,
-        "profit_margin_pct": 33.2
-      },
-      "scorecard": {
-        "factors": [
-          {
-            "name": "Trailing P/E",
-            "value": "13.8",
-            "peer_value": "20.2",
-            "stance": "bull",
-            "note": "Cheaper than the typical peer on trailing earnings."
-          },
-          {
-            "name": "Price / Book",
-            "value": "1.9",
-            "peer_value": "2.2",
-            "stance": "bull",
-            "note": "Trades at a lower multiple of book value than peers."
-          },
-          {
-            "name": "Return on Equity",
-            "value": "14.1%",
-            "peer_value": "14.3%",
-            "stance": "neutral",
-            "note": "In line with the sector."
-          },
-          {
-            "name": "Debt / Equity",
-            "value": "n/a",
-            "peer_value": "172.3",
-            "stance": "unknown",
-            "note": "Not reported by the data source."
-          },
-          {
-            "name": "Revenue growth (yoy)",
-            "value": "27.0%",
-            "peer_value": "17.6%",
-            "stance": "bull",
-            "note": "Growing the top line faster than the sector."
-          },
-          {
-            "name": "Net margin",
-            "value": "37.8%",
-            "peer_value": "33.2%",
-            "stance": "bull",
-            "note": "Keeps more of every rupee of revenue than peers."
-          }
-        ],
-        "bull_case": [
-          "Trailing P/E 13.8 vs sector 20.2. Cheaper than the typical peer on trailing earnings.",
-          "Price / Book 1.9 vs sector 2.2. Trades at a lower multiple of book value than peers.",
-          "Revenue growth (yoy) 27.0% vs sector 17.6%. Growing the top line faster than the sector.",
-          "Net margin 37.8% vs sector 33.2%. Keeps more of every rupee of revenue than peers.",
-          "Earnings grew 27% year on year, which is what has to keep happening for a re-rating to hold.",
-          "23 analysts publish a mean target of 262, 20% above the current price."
-        ],
-        "bear_case": [
-          "Promoter holding is only 9%, which offers little downside alignment and leaves control contestable."
-        ],
-        "invalidators": [
-          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
-          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
-        ],
-        "data_gaps": [
-          "Debt / Equity unavailable"
-        ],
-        "bull_count": 4,
-        "bear_count": 0
-      },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged City Union Bank Ltd. (CUB) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-04 to 2026-12-04, -5.7% cumulative\n- Daily gains: 2026-12-04 -5.72%\n- Last close: Rs 212.50\n- Sector: Financial Services\n- Median 20-day turnover: Rs 95.8 crore\n- Volume vs 20-day median: 3.86x\n- Distance from 52-week high: -14.6%\n- Return 1M / 3M / 1Y: 2.7% / -9.6% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -5.7%\n- Sector median over the same window: +0.1%\n- Excess vs sector: -5.8 pp\n- Broad market median: -0.4%\n\n- No NSE corporate filings in the window.\n\n### Recent headlines (unverified, from Google News)\n\n- City Union Bank Ltd. Share Price Today - City Union Bank Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- City Union Bank “Crashed” 23% Today — Here’s Why It’s Only a Bonus Adjustment - NiftyTrader\n- City Union Bank Ltd. Share Price Update and Price Action - Univest\n- FOODLINK F&B HOLD IND L Share Price - Upstox\n- CUB Futures – Live Price Quote, Chart, OI & Performance - Kotak Neo\n- City Union Bank Ltd. Futures Price: Live NSE Futures Chart & Expiry - HDFC Sky\n\n## Fundamentals\n\n- Market cap: Rs 21,698 crore\n- Trailing P/E: 13.756281\n- Forward P/E: 10.999984\n- Price/Book: 1.9376243\n- Return on equity: 14.11%\n- Revenue growth (yoy): 27.0%\n- Earnings growth (yoy): 26.7%\n- Operating margin: 48.66%\n- Net margin: 37.76%\n- Promoter holding: 9.2%\n- Institutional holding: 56.95%\n- Dividend yield: 0.94%\n- Analyst count: 23\n- Mean target price: 262.0\n\n### Sector medians (Financial Services, 97 Nifty 500 peers)\n\n- Trailing P/E: 20.22\n- Price/Book: 2.2\n- Return on equity: 14.29%\n- Debt/Equity: 172.27\n- Revenue growth: 17.6%\n- Net margin: 33.2%\n\n### Data my engine could not get\n\n- Debt / Equity unavailable\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Ola Electric Mobility Ltd. (OLAELEC) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-07 to 2026-12-07, -5.4% cumulative\n- Daily gains: 2026-12-07 -5.39%\n- Last close: Rs 32.27\n- Sector: Automobile and Auto Components\n- Median 20-day turnover: Rs 142.0 crore\n- Volume vs 20-day median: 4.53x\n- Distance from 52-week high: -31.8%\n- Return 1M / 3M / 1Y: -7.9% / -17.2% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -5.4%\n- Sector median over the same window: +0.1%\n- Excess vs sector: -5.5 pp\n- Broad market median: +0.2%\n\n- No NSE corporate filings in the window.\n\n### Recent headlines (unverified, from Google News)\n\n- Ola Electric Mobility Ltd. - PP Share Price Live Today - CNBC TV18\n- OLAELEC Forecast — Price Target — Prediction for 2027 - TradingView\n- Ola Electric Mobility (NSEI:OLAELEC) Stock Forecast & Analyst Predictions - Simply Wall St\n- Ola Electric Share Price: Buy, Hold or Sell - Univest\n- Ola Electric Mobility Ltd Share Price Today NSE/BSE Charts - Alice Blue\n- Ola Electric (NSE: OLAELEC) Shares Fall 9%: Brokerage Views and Key Risks - Kalkine India\n\n## Fundamentals\n\n- Market cap: Rs 15,037 crore\n- Forward P/E: -12.411117\n- Price/Book: 4.251286\n- Return on equity: -43.37%\n- Debt/Equity: 59.481\n- Revenue growth (yoy): -39.0%\n- Operating margin: -92.99%\n- Net margin: -104.59%\n- Promoter holding: 41.47%\n- Institutional holding: 24.07%\n- Dividend yield: 0.0%\n- Analyst count: 8\n- Mean target price: 26.69594\n\n### Sector medians (Automobile and Auto Components, 39 Nifty 500 peers)\n\n- Trailing P/E: 36.83\n- Price/Book: 5.96\n- Return on equity: 13.88%\n- Debt/Equity: 23.27\n- Revenue growth: 32.6%\n- Net margin: 6.18%\n\n### Data my engine could not get\n\n- Trailing P/E unavailable\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     },
     {
       "symbol": "STLTECH",
       "name": "Sterlite Technologies Ltd.",
       "industry": "Telecommunication",
       "isin": "INE089C01029",
-      "last_close": 636.15,
-      "cumulative_pct": -5.0,
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
+      "last_close": 605.3,
+      "cumulative_pct": -4.85,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
       "is_current": true,
       "median_turnover_cr": 171.8,
-      "volume_ratio": 0.65,
-      "pct_from_52w_high": -37.4,
+      "volume_ratio": 0.78,
+      "pct_from_52w_high": -40.5,
       "returns": {
-        "m1": -16.3,
-        "m3": -8.3,
+        "m1": -24.1,
+        "m3": -15.3,
         "y1": null
       },
       "days": [
         {
-          "date": "2026-12-04",
-          "close": 636.1500244140625,
-          "gain_pct": -5.0,
-          "volume": 1672463
+          "date": "2026-12-07",
+          "close": 605.2999877929688,
+          "gain_pct": -4.85,
+          "volume": 2017266
         }
       ],
       "attribution": {
-        "verdict": "company_catalyst",
-        "headline": "Company-specific - fundraising or allotment disclosed to the exchange",
+        "verdict": "unexplained",
+        "headline": "Company-specific, but nothing disclosed to explain it",
         "explanation": [
-          "The stock fell -5.0% over the session 2026-12-04.",
-          "Its sector (Telecommunication) moved -0.4% over the same window, with 36% of its 11 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 38% advancing on the last session.",
-          "The stock lagged its sector by 4.6 percentage points, so the move is company-specific rather than sector-wide.",
-          "NSE filing 2026-12-02 17:50 - Fundraising or allotment: ESOP/ESOS/ESPS.",
-          "Volume was only 0.7x its 20-day median - a large price move on unremarkable volume is easier to reverse."
+          "The stock fell -4.8% over the session 2026-12-07.",
+          "Its sector (Telecommunication) moved +0.3% over the same window, with 64% of its 11 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved +0.2% over the window, with 54% advancing on the last session.",
+          "The stock lagged its sector by 5.1 percentage points, yet filed no disclosure in the window that would account for it.",
+          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
+          "Volume was only 0.8x its 20-day median - a large price move on unremarkable volume is easier to reverse."
         ],
-        "stock_streak_pct": -5.0,
-        "sector_streak_pct": -0.36,
-        "market_streak_pct": -0.37,
-        "excess_vs_sector_pct": -4.64,
-        "sector_breadth_pct": 36.0,
-        "volume_ratio": 0.65,
+        "stock_streak_pct": -4.85,
+        "sector_streak_pct": 0.29,
+        "market_streak_pct": 0.19,
+        "excess_vs_sector_pct": -5.14,
+        "sector_breadth_pct": 64.0,
+        "volume_ratio": 0.78,
         "cautions": [],
-        "filings": [
-          {
-            "date": "2026-12-02",
-            "time": "17:50",
-            "category": "ESOP/ESOS/ESPS",
-            "summary": "STLTECH: Sterlite Technologies Limited has informed the Exchange regarding Allotment of 87707 Shares.",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/STLTECH_02122026175006_SEIntimationallotmentSigned.pdf",
-            "bucket": "catalyst",
-            "label": "Fundraising or allotment"
-          }
-        ],
+        "filings": [],
         "headlines": [
-          {
-            "title": "Sterlite Technologies Ltd Share/Stock Price Live Today | The HinduBusinessLine - BusinessLine",
-            "source": "BusinessLine",
-            "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82MTd4b3REYnlqWHRJallZaHhrOW5naENTeExiYmJnXzlCall2MlVrZzZXb1N4cXZpLTY2a04ySVhCVngtX2VQeGlXYzNISGtEdHRmelRDbmVlQzJxcFM0UFZYWlVxWFM1cGlPSF9HQVBRLVZHbmszREln?oc=5"
-          },
           {
             "title": "Sterlite Technologies (NSEI:STLTECH) Stock Forecast & Analyst Predictions - Simply Wall St",
             "source": "Simply Wall St",
@@ -1241,6 +1041,12 @@
             "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcFlhNjlDdUNITmVFRzhuVjB5OHNLS1R4b1cyMFdieF91SXBfZks4eDJpQi1teWVUZlZFNUdkWERZZF9lRTEtTU92YzdsbmlLbjhucnhVRVloYzVraG0tVkc3TzF5YTE3TjBXUVB6eF82UjluWG1HUk9QQlRxRGlvY2RMcVo4NmpGQjZmb0U4UWdUUUFKeHMza1RfNUtSYlBJUThyX3RMbnJJbGRrUGVDRnFQZjFiekdZT1FNNkU1bDF0Mjl4SThnVV8tbDc3bUJwTS1mOVd1czY0NFpzZlZhRGJvc3B4R0ttN2UwVFZkXzF4RnNlbGc?oc=5"
           },
           {
+            "title": "Sterlite Technologies Ltd. Share Price Today - Sterlite Technologies Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+            "source": "CNBC TV18",
+            "published": "Sat, 03 Jan 2026 15:41:21 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEFPYkFzSW95SmJZWUQ1cDFJLWlydDgweTVzUUd0NWliSDVPdGt4ZU5TYlJFLVd6amNhMFR4ZWtyUG92Z0dpbnFsVGtub21GY2gtZU4yVlJYSUVNWnJDMU5VRlpBeFhmeFlkbFZueGZfS2U1Mzh2bFdNdFVseUNUU3VjZ1Q4dnFJNGc?oc=5"
+          },
+          {
             "title": "Sterlite Technologies Ltd Slips 4.99% - Business Standard",
             "source": "Business Standard",
             "published": "Fri, 05 Jun 2026 07:00:00 GMT",
@@ -1250,10 +1056,10 @@
       },
       "fundamentals": {
         "symbol": "STLTECH",
-        "market_cap_cr": 31130.0,
-        "trailing_pe": 44.021816,
-        "forward_pe": 16.901896,
-        "price_to_book": 6.8492217,
+        "market_cap_cr": 30287.0,
+        "trailing_pe": 42.829094,
+        "forward_pe": 16.443956,
+        "price_to_book": 6.6636496,
         "roe_pct": 22.92,
         "debt_to_equity": 21.77,
         "revenue_growth_pct": 144.6,
@@ -1261,7 +1067,7 @@
         "operating_margin_pct": 16.3,
         "profit_margin_pct": 10.59,
         "promoter_holding_pct": 50.82,
-        "institutional_holding_pct": 21.87,
+        "institutional_holding_pct": 21.86,
         "dividend_yield_pct": 0.0,
         "current_ratio": 1.55,
         "beta": 1.642,
@@ -1269,14 +1075,14 @@
         "target_low": 1350.0,
         "target_high": 1610.0,
         "analyst_count": 3,
-        "current_price": 605.3,
+        "current_price": 588.9,
         "business_summary": "Sterlite Technologies Limited, together with its subsidiaries, manufactures and sells telecom products in India and internationally. It operates through Optical Networking Business and Digital and Technology Solutions segments. The company designs and manufactures optical fibres, optical fibre cables and specialty cables, optical connectivity, and optical inter connect products. It also provides STL neuralis data center solutions; sensron, a fibre optic sensing solution; FTTH and enterprise solutions; STL store; and operates Neox communication platform, as well as enabling digital transformation of telcos and enterprises. Sterlite Technologies Limited was founded in 1988 and is based in Pune, India."
       },
       "benchmark": {
         "industry": "Telecommunication",
         "peers": 10,
-        "trailing_pe": 30.4,
-        "price_to_book": 6.41,
+        "trailing_pe": 30.14,
+        "price_to_book": 6.35,
         "roe_pct": 19.79,
         "debt_to_equity": 70.81,
         "revenue_growth_pct": 10.5,
@@ -1286,15 +1092,15 @@
         "factors": [
           {
             "name": "Trailing P/E",
-            "value": "44.0",
-            "peer_value": "30.4",
+            "value": "42.8",
+            "peer_value": "30.1",
             "stance": "bear",
             "note": "More expensive than the typical peer, so more of the growth is already priced in."
           },
           {
             "name": "Price / Book",
-            "value": "6.8",
-            "peer_value": "6.4",
+            "value": "6.7",
+            "peer_value": "6.3",
             "stance": "neutral",
             "note": "In line with the sector."
           },
@@ -1333,11 +1139,11 @@
           "Revenue growth (yoy) 144.6% vs sector 10.5%. Growing the top line faster than the sector.",
           "Earnings grew 11600% year on year, which is what has to keep happening for a re-rating to hold.",
           "Promoters hold 51%, so their interests stay tied to the share price.",
-          "3 analysts publish a mean target of 1473, 143% above the current price.",
-          "Still 37% below its 52-week high, leaving recovery room if the business itself is intact."
+          "3 analysts publish a mean target of 1473, 150% above the current price.",
+          "Still 40% below its 52-week high, leaving recovery room if the business itself is intact."
         ],
         "bear_case": [
-          "Trailing P/E 44.0 vs sector 30.4. More expensive than the typical peer, so more of the growth is already priced in.",
+          "Trailing P/E 42.8 vs sector 30.1. More expensive than the typical peer, so more of the growth is already priced in.",
           "Net margin 10.6% vs sector 15.2%. Thinner margins than peers."
         ],
         "invalidators": [
@@ -1350,7 +1156,212 @@
         "bull_count": 3,
         "bear_count": 2
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Sterlite Technologies Ltd. (STLTECH) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-04 to 2026-12-04, -5.0% cumulative\n- Daily gains: 2026-12-04 -5.00%\n- Last close: Rs 636.15\n- Sector: Telecommunication\n- Median 20-day turnover: Rs 171.8 crore\n- Volume vs 20-day median: 0.65x\n- Distance from 52-week high: -37.4%\n- Return 1M / 3M / 1Y: -16.3% / -8.3% / None%\n\n## Attribution my engine computed\n\n- Verdict: company_catalyst - Company-specific - fundraising or allotment disclosed to the exchange\n- Stock over the window: -5.0%\n- Sector median over the same window: -0.4%\n- Excess vs sector: -4.6 pp\n- Broad market median: -0.4%\n\n### NSE filings in the window\n\n- 2026-12-02 [catalyst] ESOP/ESOS/ESPS - Fundraising or allotment\n  STLTECH: Sterlite Technologies Limited has informed the Exchange regarding Allotment of 87707 Shares.\n\n### Recent headlines (unverified, from Google News)\n\n- Sterlite Technologies Ltd Share/Stock Price Live Today | The HinduBusinessLine - BusinessLine\n- Sterlite Technologies (NSEI:STLTECH) Stock Forecast & Analyst Predictions - Simply Wall St\n- Sterlite Tech launches pre-terminated fiber trunk assemblies for data centres; shares rally 704% YTD - Upstox\n- STLTECH Forecast — Price Target — Prediction for 2027 - TradingView\n- Sterlite Tech shares hit 5% upper circuit, HFCL up 4% as US drafts ban on Chinese data center devices - Moneycontrol.com\n- Sterlite Technologies Ltd Slips 4.99% - Business Standard\n\n## Fundamentals\n\n- Market cap: Rs 31,130 crore\n- Trailing P/E: 44.021816\n- Forward P/E: 16.901896\n- Price/Book: 6.8492217\n- Return on equity: 22.92%\n- Debt/Equity: 21.77\n- Revenue growth (yoy): 144.6%\n- Earnings growth (yoy): 11600.0%\n- Operating margin: 16.3%\n- Net margin: 10.59%\n- Promoter holding: 50.82%\n- Institutional holding: 21.87%\n- Dividend yield: 0.0%\n- Analyst count: 3\n- Mean target price: 1473.3334\n\n### Sector medians (Telecommunication, 10 Nifty 500 peers)\n\n- Trailing P/E: 30.4\n- Price/Book: 6.41\n- Return on equity: 19.79%\n- Debt/Equity: 70.81\n- Revenue growth: 10.5%\n- Net margin: 15.25%\n\n### Data my engine could not get\n\n- Only 3 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Sterlite Technologies Ltd. (STLTECH) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-07 to 2026-12-07, -4.8% cumulative\n- Daily gains: 2026-12-07 -4.85%\n- Last close: Rs 605.30\n- Sector: Telecommunication\n- Median 20-day turnover: Rs 171.8 crore\n- Volume vs 20-day median: 0.78x\n- Distance from 52-week high: -40.5%\n- Return 1M / 3M / 1Y: -24.1% / -15.3% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -4.8%\n- Sector median over the same window: +0.3%\n- Excess vs sector: -5.1 pp\n- Broad market median: +0.2%\n\n- No NSE corporate filings in the window.\n\n### Recent headlines (unverified, from Google News)\n\n- Sterlite Technologies (NSEI:STLTECH) Stock Forecast & Analyst Predictions - Simply Wall St\n- Sterlite Tech launches pre-terminated fiber trunk assemblies for data centres; shares rally 704% YTD - Upstox\n- STLTECH Forecast — Price Target — Prediction for 2027 - TradingView\n- Sterlite Tech shares hit 5% upper circuit, HFCL up 4% as US drafts ban on Chinese data center devices - Moneycontrol.com\n- Sterlite Technologies Ltd. Share Price Today - Sterlite Technologies Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- Sterlite Technologies Ltd Slips 4.99% - Business Standard\n\n## Fundamentals\n\n- Market cap: Rs 30,287 crore\n- Trailing P/E: 42.829094\n- Forward P/E: 16.443956\n- Price/Book: 6.6636496\n- Return on equity: 22.92%\n- Debt/Equity: 21.77\n- Revenue growth (yoy): 144.6%\n- Earnings growth (yoy): 11600.0%\n- Operating margin: 16.3%\n- Net margin: 10.59%\n- Promoter holding: 50.82%\n- Institutional holding: 21.86%\n- Dividend yield: 0.0%\n- Analyst count: 3\n- Mean target price: 1473.3334\n\n### Sector medians (Telecommunication, 10 Nifty 500 peers)\n\n- Trailing P/E: 30.14\n- Price/Book: 6.35\n- Return on equity: 19.79%\n- Debt/Equity: 70.81\n- Revenue growth: 10.5%\n- Net margin: 15.25%\n\n### Data my engine could not get\n\n- Only 3 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+    },
+    {
+      "symbol": "FIRSTCRY",
+      "name": "Brainbees Solutions Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE02RE01045",
+      "last_close": 164.35,
+      "cumulative_pct": -4.8,
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "is_current": true,
+      "median_turnover_cr": 35.2,
+      "volume_ratio": 1.54,
+      "pct_from_52w_high": -45.1,
+      "returns": {
+        "m1": -1.2,
+        "m3": -3.8,
+        "y1": null
+      },
+      "days": [
+        {
+          "date": "2026-12-07",
+          "close": 164.35000610351562,
+          "gain_pct": -4.8,
+          "volume": 2986932
+        }
+      ],
+      "attribution": {
+        "verdict": "company_catalyst",
+        "headline": "Company-specific - m&a or stake transaction disclosed to the exchange",
+        "explanation": [
+          "The stock fell -4.8% over the session 2026-12-07.",
+          "Its sector (Consumer Services) moved -0.2% over the same window, with 39% of its 23 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved +0.2% over the window, with 54% advancing on the last session.",
+          "The stock lagged its sector by 4.6 percentage points, so the move is company-specific rather than sector-wide.",
+          "NSE filing 2026-12-08 12:05 - M&A or stake transaction: Sale or disposal."
+        ],
+        "stock_streak_pct": -4.8,
+        "sector_streak_pct": -0.2,
+        "market_streak_pct": 0.19,
+        "excess_vs_sector_pct": -4.6,
+        "sector_breadth_pct": 39.0,
+        "volume_ratio": 1.54,
+        "cautions": [],
+        "filings": [
+          {
+            "date": "2026-12-08",
+            "time": "12:05",
+            "category": "Sale or disposal",
+            "summary": "Brainbees Solutions Limited has informed the Exchange about sale of stake by the Company through participation in the Offer for Sale in the Initial Public Offering of its subsidiary, Swara Baby Products Limited.",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/BRAINBEES_08122026120445_DisclosureunderReg30_SaleofStake.pdf",
+            "bucket": "catalyst",
+            "label": "M&A or stake transaction"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "09:02",
+            "category": "General Updates",
+            "summary": "Brainbees Solutions Limited has informed the Exchange about filing of Prospectus by Swara Baby Products Limited, a Subsidiary of Brainbees Solutions Limited.",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/BRAINBEES_06122026090210_DisclosureunderReg30_Prospectus.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          }
+        ],
+        "headlines": [
+          {
+            "title": "Firstcry parent Brainbees Solutions hits 20% upper circuit on heavy volumes - Business Standard",
+            "source": "Business Standard",
+            "published": "Fri, 20 Mar 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM29JWlpFVHVPS1JHaXQ4QURWVU1LcVZwV04wLU80WHhWN2dqTEdkLWxJXzBpWUZzUnRrOERndllHdksyNzBmZEN6UGVGRDdLeThuQ1pvOHVyYmZMaUhWTDNhMkpMMWd0blhsZHBPYXRwZUg3QVVTQU5vZ29DRVBQVzIyWEE1QnNZcVEyOHkxcXRJSFJ5dmJCMkFiV0hNWFRMVG95OTZrS29hRnVCbDJVd1hRMmxoMkFKYzk2QVZmTWNBcEliWXQ1Wkc3N3RsZk54dEVLUEZFNTXSAd4BQVVfeXFMT2g0cWx3MExZaHB6bXRPNmltVGpZdlA2dDZyZXYtSmlrRWpXXzBXWThSeTZBb0xRUXhUelRjOFhid2VXbzVUS1Bkay1mdEQwbFRCQlFQaFRxaWJFMFJxMkdoRDNrVk1ZYTNSVDdsQUdFa09zZWsyTFg2TTVWUlNLX0Zlb0dkel85Q2ZNaFJ4akZ4bTE5dUhpNnA5Y05NbklPTFZnMmpIVHdaTFluNUJOQUV1NVBpcDZUSThRZkJnRFJIWUx3eXQwdGFJejZOUXh3UWVoeS00SFZNckMxQVNB?oc=5"
+          },
+          {
+            "title": "First Cry parent firm Brainbees Solutions' shares skyrocket 20% on March 20; recent updates to know - Upstox",
+            "source": "Upstox",
+            "published": "Thu, 19 Mar 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaGExVFNoSFlxekVCQjFjTk5XQnFxOElFV0lyOE8yOFdJc3RIYm5USFdhTHZqaFZlLVc1SElPMVhQTW5vY1IwZ3Y1dWJtbEZGZklDMFpHQ2tYZzZvellRNVFuX1RaYWVSeVFveGc5T3FhTVZ1VHNrTnhIamxydG80dEEwWlQzS04yWFJXRm1CWV9BeThyemFLZTZFNkVHMFF6NWdfTVlkRzBXbG5vY21RZEl2MS01RGl1d21senpCZ0dzMGhEQl9JTklnQUlFZzU3RnFCcFQxeUxMSkNFd3BQX3ZtQjhKRk1DQ1FBZDB2WllDcmJE?oc=5"
+          },
+          {
+            "title": "FirstCry reports Rs 2,163 Cr revenue in Q4 FY26; narrows losses by 57% - Entrackr",
+            "source": "Entrackr",
+            "published": "Tue, 26 May 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUNYWW1DOG04NF9hMkM4X2g3YTZCNy0zdlVCekwyTEdTb0RPVjFYYlJpZ0FqT0NVRk55Z0w0Q2FmV1RNYzE0Vy16eHpmSTB0UWpLMHhRaXlkWnd4eEk0Nkd0ZVJWNTEtNkV1WDFPdHh2Tm5lNkc5dUxOeVZuWDhqdDBZREl0c1l6LUpQNGZPaHlBOWF0Q1h0bG45QUtjaFc2S05ZRnN0RTFtZm_SAasBQVVfeXFMTjFDWFltQzhtODRfYTJDOF9oN2E2QjctM3ZVQnpMMkxHU29ET1YxWGJSaWdBak9DVUZOeWdMNENhZldUTWMxNFctenh6ZkkwdFFqSzB4UWl5ZFp3eHhJNDZHdGVSVjUxLTZFdVgxT3R4dk5uZTZHOXVMTnlWblg4anQwWURJdHNZei1KUDRmT2h5QTlhdENYdGxuOUFLY2hXNktOWUZzdEUxbWZv?oc=5"
+          },
+          {
+            "title": "Brainbees Solutions (NSEI:FIRSTCRY) Stock Forecast & Analyst Predictions - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWU5YmM4ekltckZUWWozVE9RMlVUM0llTVdsRnBESVY0RGZhZ3VBZ29hemppaEg0OW1BZFNPY0xoZ2U0aTY4eDQyWm5IekZ1cUEyeWRzX3IwRWhzckwwdEpzaEd6QUlWUW5nX0FmU3dibEtKUllhRWRiY3RiN2VJQndORzVqUjktV2hHbWdR?oc=5"
+          },
+          {
+            "title": "Brainbees Solutions FirstCry Share Price: Buy or Sell - Univest",
+            "source": "Univest",
+            "published": "Fri, 11 Sep 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6NUYwNkpnSi1QYS01cGdQajVsUDBYZmFZUnV5OENIa25GR2RISVpZQ2ExMkZ6X1ZNRkptWnRIdEQxVXNrMFk2LU4zQWozRmVKd2tSRV9FVExQN3ZKU0hERnRlZ3VsS3hTOG9kNm96NVU3blpOc3cweDluOUcxQQ?oc=5"
+          },
+          {
+            "title": "FirstCry shares surge 8% amid market sell-off | What lies ahead for the stock? - TradingView",
+            "source": "TradingView",
+            "published": "Mon, 28 Sep 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3JzTDRiM3RpbVIwVUVpQVdxUm1sZkdXdC1BN0JBVk5DQ1lBdjdwaHRELWpQM0hWMzRFZXJndTZ0SzRHX3NoOXhYTlFZZHltZjFtb0I2OVhhOVc4b2JmQ3FFU3Jpcmd4R25KRzVKUzhKSGRUY0JPdkg2THl0MnJVeE55NHh3WFRvZ1dxVzJtU2ZLMndQZVBDVkZPV3NYaXFyLWVwb0gxejJMZk1Oak41ZzdKdUxoc2lqUURUN2JBemVHMU02YzlnZmU5cw?oc=5"
+          }
+        ]
+      },
+      "fundamentals": {
+        "symbol": "FIRSTCRY",
+        "market_cap_cr": 8103.0,
+        "trailing_pe": null,
+        "forward_pe": 50.60803,
+        "price_to_book": 1.6158408,
+        "roe_pct": -2.69,
+        "debt_to_equity": 33.221,
+        "revenue_growth_pct": 14.1,
+        "earnings_growth_pct": null,
+        "operating_margin_pct": -0.87,
+        "profit_margin_pct": -1.06,
+        "promoter_holding_pct": 58.79,
+        "institutional_holding_pct": 24.96,
+        "dividend_yield_pct": 0.0,
+        "current_ratio": 1.908,
+        "beta": 0.372,
+        "target_mean": 222.66667,
+        "target_low": 165.0,
+        "target_high": 266.0,
+        "analyst_count": 6,
+        "current_price": 166.8,
+        "business_summary": "Brainbees Solutions Limited operates multi-channel retailing platform for mothers, babies, and kids products in India and internationally. The company offers products in various categories, including boy and girl fashion products, footwear, toys, diapering and gear products, feeding and bath products, nursery products, health and safety products, boutiques, women's beauty and care products, moms and maternity products, birthday and gift products, books and CDs, and school supplies under third-party Indian brands and global brands, as well as its home brands, such as BabyHug, Babyoye, Cutewalk, Pine Kids, and others. It also owns and operates pre-schools. The company sells its products through company-owned modern stores, franchisee-owned stores, e-commerce website, and general trade retail distribution, as well as through FirstCry platform. Brainbees Solutions Limited was incorporated in 2010 and is headquartered in Pune, India."
+      },
+      "benchmark": {
+        "industry": "Consumer Services",
+        "peers": 22,
+        "trailing_pe": 56.49,
+        "price_to_book": 8.73,
+        "roe_pct": 12.43,
+        "debt_to_equity": 17.38,
+        "revenue_growth_pct": 19.5,
+        "profit_margin_pct": 7.79
+      },
+      "scorecard": {
+        "factors": [
+          {
+            "name": "Trailing P/E",
+            "value": "n/a",
+            "peer_value": "56.5",
+            "stance": "unknown",
+            "note": "Not reported by the data source."
+          },
+          {
+            "name": "Price / Book",
+            "value": "1.6",
+            "peer_value": "8.7",
+            "stance": "bull",
+            "note": "Trades at a lower multiple of book value than peers."
+          },
+          {
+            "name": "Return on Equity",
+            "value": "-2.7%",
+            "peer_value": "12.4%",
+            "stance": "bear",
+            "note": "Earns less on shareholder capital than peers do."
+          },
+          {
+            "name": "Debt / Equity",
+            "value": "33.2",
+            "peer_value": "17.4",
+            "stance": "bear",
+            "note": "More leveraged than peers, which amplifies any downturn."
+          },
+          {
+            "name": "Revenue growth (yoy)",
+            "value": "14.1%",
+            "peer_value": "19.5%",
+            "stance": "bear",
+            "note": "Growing more slowly than the sector."
+          },
+          {
+            "name": "Net margin",
+            "value": "-1.1%",
+            "peer_value": "7.8%",
+            "stance": "bear",
+            "note": "Thinner margins than peers."
+          }
+        ],
+        "bull_case": [
+          "Price / Book 1.6 vs sector 8.7. Trades at a lower multiple of book value than peers.",
+          "Promoters hold 59%, so their interests stay tied to the share price.",
+          "6 analysts publish a mean target of 223, 34% above the current price.",
+          "Still 45% below its 52-week high, leaving recovery room if the business itself is intact."
+        ],
+        "bear_case": [
+          "Return on Equity -2.7% vs sector 12.4%. Earns less on shareholder capital than peers do.",
+          "Debt / Equity 33.2 vs sector 17.4. More leveraged than peers, which amplifies any downturn.",
+          "Revenue growth (yoy) 14.1% vs sector 19.5%. Growing more slowly than the sector.",
+          "Net margin -1.1% vs sector 7.8%. Thinner margins than peers."
+        ],
+        "invalidators": [
+          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
+          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
+        ],
+        "data_gaps": [
+          "Trailing P/E unavailable"
+        ],
+        "bull_count": 1,
+        "bear_count": 4
+      },
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Brainbees Solutions Ltd. (FIRSTCRY) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-07 to 2026-12-07, -4.8% cumulative\n- Daily gains: 2026-12-07 -4.80%\n- Last close: Rs 164.35\n- Sector: Consumer Services\n- Median 20-day turnover: Rs 35.2 crore\n- Volume vs 20-day median: 1.54x\n- Distance from 52-week high: -45.1%\n- Return 1M / 3M / 1Y: -1.2% / -3.8% / None%\n\n## Attribution my engine computed\n\n- Verdict: company_catalyst - Company-specific - m&a or stake transaction disclosed to the exchange\n- Stock over the window: -4.8%\n- Sector median over the same window: -0.2%\n- Excess vs sector: -4.6 pp\n- Broad market median: +0.2%\n\n### NSE filings in the window\n\n- 2026-12-08 [catalyst] Sale or disposal - M&A or stake transaction\n  Brainbees Solutions Limited has informed the Exchange about sale of stake by the Company through participation in the Offer for Sale in the Initial Public Offering of its subsidiar\n- 2026-12-06 [neutral] General Updates - Routine or administrative disclosure\n  Brainbees Solutions Limited has informed the Exchange about filing of Prospectus by Swara Baby Products Limited, a Subsidiary of Brainbees Solutions Limited.\n\n### Recent headlines (unverified, from Google News)\n\n- Firstcry parent Brainbees Solutions hits 20% upper circuit on heavy volumes - Business Standard\n- First Cry parent firm Brainbees Solutions' shares skyrocket 20% on March 20; recent updates to know - Upstox\n- FirstCry reports Rs 2,163 Cr revenue in Q4 FY26; narrows losses by 57% - Entrackr\n- Brainbees Solutions (NSEI:FIRSTCRY) Stock Forecast & Analyst Predictions - Simply Wall St\n- Brainbees Solutions FirstCry Share Price: Buy or Sell - Univest\n- FirstCry shares surge 8% amid market sell-off | What lies ahead for the stock? - TradingView\n\n## Fundamentals\n\n- Market cap: Rs 8,103 crore\n- Forward P/E: 50.60803\n- Price/Book: 1.6158408\n- Return on equity: -2.69%\n- Debt/Equity: 33.221\n- Revenue growth (yoy): 14.1%\n- Operating margin: -0.87%\n- Net margin: -1.06%\n- Promoter holding: 58.79%\n- Institutional holding: 24.96%\n- Dividend yield: 0.0%\n- Analyst count: 6\n- Mean target price: 222.66667\n\n### Sector medians (Consumer Services, 22 Nifty 500 peers)\n\n- Trailing P/E: 56.49\n- Price/Book: 8.73\n- Return on equity: 12.43%\n- Debt/Equity: 17.38\n- Revenue growth: 19.5%\n- Net margin: 7.79%\n\n### Data my engine could not get\n\n- Trailing P/E unavailable\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     }
   ],
   "stats": {
