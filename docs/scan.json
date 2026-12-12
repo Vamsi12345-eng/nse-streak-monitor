@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T08:28:20+05:30",
+  "generated_at": "2026-12-12T08:28:34+05:30",
   "session": "2026-12-10",
   "config": {
     "daily_gain_pct": 3.0,
@@ -12,162 +12,170 @@
     "max_lag_days": 5
   },
   "market": {
-    "median_day_pct": -0.75,
-    "median_streak_pct": -0.43,
-    "breadth_pct": 30.1,
-    "names": 326
+    "median_day_pct": -0.7,
+    "median_streak_pct": -0.45,
+    "breadth_pct": 29.1,
+    "names": 499
   },
   "sectors": [
     {
       "industry": "Textiles",
       "median_day_pct": 0.96,
-      "median_streak_pct": 2.74,
-      "breadth_pct": 66.7,
-      "members": 3,
+      "median_streak_pct": 2.11,
+      "breadth_pct": 60.0,
+      "members": 5,
+      "reliable": true
+    },
+    {
+      "industry": "Diversified",
+      "median_day_pct": 0.02,
+      "median_streak_pct": 3.6,
+      "breadth_pct": 100.0,
+      "members": 1,
       "reliable": false
     },
     {
       "industry": "Construction",
-      "median_day_pct": 0.0,
-      "median_streak_pct": 0.27,
-      "breadth_pct": 44.4,
-      "members": 9,
+      "median_day_pct": -0.14,
+      "median_streak_pct": -0.2,
+      "breadth_pct": 30.8,
+      "members": 13,
       "reliable": true
-    },
-    {
-      "industry": "Power",
-      "median_day_pct": -0.21,
-      "median_streak_pct": -1.18,
-      "breadth_pct": 40.0,
-      "members": 15,
-      "reliable": true
-    },
-    {
-      "industry": "Construction Materials",
-      "median_day_pct": -0.27,
-      "median_streak_pct": -0.77,
-      "breadth_pct": 25.0,
-      "members": 4,
-      "reliable": false
     },
     {
       "industry": "Automobile and Auto Components",
-      "median_day_pct": -0.31,
-      "median_streak_pct": 0.83,
-      "breadth_pct": 41.7,
-      "members": 24,
-      "reliable": true
-    },
-    {
-      "industry": "Financial Services",
-      "median_day_pct": -0.45,
-      "median_streak_pct": -0.25,
-      "breadth_pct": 28.9,
-      "members": 76,
-      "reliable": true
-    },
-    {
-      "industry": "Telecommunication",
-      "median_day_pct": -0.51,
-      "median_streak_pct": -0.91,
-      "breadth_pct": 25.0,
-      "members": 8,
+      "median_day_pct": -0.18,
+      "median_streak_pct": 0.74,
+      "breadth_pct": 45.0,
+      "members": 40,
       "reliable": true
     },
     {
       "industry": "Oil Gas & Consumable Fuels",
-      "median_day_pct": -0.52,
-      "median_streak_pct": -0.83,
-      "breadth_pct": 31.2,
-      "members": 16,
+      "median_day_pct": -0.33,
+      "median_streak_pct": -0.6,
+      "breadth_pct": 31.6,
+      "members": 19,
       "reliable": true
     },
     {
-      "industry": "Realty",
-      "median_day_pct": -0.52,
-      "median_streak_pct": -0.22,
-      "breadth_pct": 50.0,
-      "members": 6,
+      "industry": "Power",
+      "median_day_pct": -0.36,
+      "median_streak_pct": -1.18,
+      "breadth_pct": 36.8,
+      "members": 19,
       "reliable": true
     },
     {
-      "industry": "Capital Goods",
-      "median_day_pct": -0.68,
-      "median_streak_pct": 0.11,
-      "breadth_pct": 38.6,
-      "members": 44,
-      "reliable": true
-    },
-    {
-      "industry": "Fast Moving Consumer Goods",
-      "median_day_pct": -0.7,
-      "median_streak_pct": -1.12,
-      "breadth_pct": 33.3,
-      "members": 15,
+      "industry": "Financial Services",
+      "median_day_pct": -0.46,
+      "median_streak_pct": -0.25,
+      "breadth_pct": 27.6,
+      "members": 98,
       "reliable": true
     },
     {
       "industry": "Chemicals",
-      "median_day_pct": -0.77,
-      "median_streak_pct": 0.05,
-      "breadth_pct": 29.4,
-      "members": 17,
+      "median_day_pct": -0.49,
+      "median_streak_pct": 0.48,
+      "breadth_pct": 34.6,
+      "members": 26,
       "reliable": true
     },
     {
-      "industry": "Healthcare",
-      "median_day_pct": -0.8,
-      "median_streak_pct": -0.27,
-      "breadth_pct": 33.3,
-      "members": 18,
+      "industry": "Construction Materials",
+      "median_day_pct": -0.58,
+      "median_streak_pct": -0.89,
+      "breadth_pct": 18.2,
+      "members": 11,
       "reliable": true
     },
     {
       "industry": "Consumer Services",
-      "median_day_pct": -1.01,
+      "median_day_pct": -0.58,
       "median_streak_pct": -0.34,
-      "breadth_pct": 26.7,
-      "members": 15,
+      "breadth_pct": 34.8,
+      "members": 23,
+      "reliable": true
+    },
+    {
+      "industry": "Telecommunication",
+      "median_day_pct": -0.59,
+      "median_streak_pct": -1.47,
+      "breadth_pct": 18.2,
+      "members": 11,
+      "reliable": true
+    },
+    {
+      "industry": "Capital Goods",
+      "median_day_pct": -0.64,
+      "median_streak_pct": -0.11,
+      "breadth_pct": 33.3,
+      "members": 69,
+      "reliable": true
+    },
+    {
+      "industry": "Fast Moving Consumer Goods",
+      "median_day_pct": -0.67,
+      "median_streak_pct": -1.06,
+      "breadth_pct": 28.6,
+      "members": 28,
+      "reliable": true
+    },
+    {
+      "industry": "Realty",
+      "median_day_pct": -0.79,
+      "median_streak_pct": -0.07,
+      "breadth_pct": 30.8,
+      "members": 13,
+      "reliable": true
+    },
+    {
+      "industry": "Consumer Durables",
+      "median_day_pct": -0.91,
+      "median_streak_pct": -0.69,
+      "breadth_pct": 18.8,
+      "members": 16,
+      "reliable": true
+    },
+    {
+      "industry": "Healthcare",
+      "median_day_pct": -0.93,
+      "median_streak_pct": -0.39,
+      "breadth_pct": 31.8,
+      "members": 44,
       "reliable": true
     },
     {
       "industry": "Metals & Mining",
       "median_day_pct": -1.3,
-      "median_streak_pct": -2.12,
-      "breadth_pct": 7.1,
+      "median_streak_pct": -1.96,
+      "breadth_pct": 10.0,
+      "members": 20,
+      "reliable": true
+    },
+    {
+      "industry": "Services",
+      "median_day_pct": -1.51,
+      "median_streak_pct": -1.71,
+      "breadth_pct": 14.3,
       "members": 14,
       "reliable": true
     },
     {
       "industry": "Media Entertainment & Publication",
-      "median_day_pct": -1.57,
-      "median_streak_pct": -1.1,
+      "median_day_pct": -1.75,
+      "median_streak_pct": -1.48,
       "breadth_pct": 0.0,
-      "members": 3,
+      "members": 4,
       "reliable": false
     },
     {
-      "industry": "Services",
-      "median_day_pct": -1.63,
-      "median_streak_pct": -2.18,
-      "breadth_pct": 16.7,
-      "members": 12,
-      "reliable": true
-    },
-    {
-      "industry": "Consumer Durables",
-      "median_day_pct": -1.63,
-      "median_streak_pct": -1.37,
-      "breadth_pct": 9.1,
-      "members": 11,
-      "reliable": true
-    },
-    {
       "industry": "Information Technology",
-      "median_day_pct": -2.04,
-      "median_streak_pct": -0.23,
-      "breadth_pct": 12.5,
-      "members": 16,
+      "median_day_pct": -2.06,
+      "median_streak_pct": -0.43,
+      "breadth_pct": 8.0,
+      "members": 25,
       "reliable": true
     }
   ],
@@ -215,16 +223,16 @@
         "headline": "Company-specific - investor communication disclosed to the exchange",
         "explanation": [
           "The stock gained +11.4% over the 3 sessions 2026-12-08 to 2026-12-10.",
-          "Its sector (Financial Services) moved -0.2% over the same window, with 29% of its 76 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 326 Nifty 500 names) moved -0.4% over the window, with 30% advancing on the last session.",
+          "Its sector (Financial Services) moved -0.2% over the same window, with 28% of its 98 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved -0.5% over the window, with 29% advancing on the last session.",
           "The stock outpaced its sector by 11.7 percentage points, so the move is company-specific rather than sector-wide.",
           "NSE filing 2026-12-08 21:51 - Investor communication: Investor Presentation."
         ],
         "stock_streak_pct": 11.4,
         "sector_streak_pct": -0.25,
-        "market_streak_pct": -0.43,
+        "market_streak_pct": -0.45,
         "excess_vs_sector_pct": 11.65,
-        "sector_breadth_pct": 29.0,
+        "sector_breadth_pct": 28.0,
         "volume_ratio": 1.33,
         "cautions": [],
         "filings": [
@@ -285,16 +293,16 @@
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU3QzcFAzalJsYUNVU196aXJnb2UzSDBlNDhaX3RGdlMwNjh1UHpsblI0SmJnY3VHeko1cXRRX24wemtqTE5GOHU3eVF5QjBReU1CeGNLQkpRSDE4bGZQak1zN2dGcmF5RGM4bGM0cE5rYktqc0dzZHV0enktMnMwemU3cw?oc=5"
           },
           {
-            "title": "Capri Global Capital Limited's (NSE:CGCL) Shares Not Telling The Full Story - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Tue, 13 Jan 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU25jOHp1bGowVDVMeXRwd2dBQm51RzFDZEV2RVYweVVJTmE5OUUxb1poQ2FZVTA1V1ZHeWlxT3ozYzJVTF9GeUhfRDhBZHlzaUxzaGthRDllUjZVX1dfaE9fSkF5WEFaX2FLQks0Z2RFRmNGOFRIcS1DY1NHcUs3S0MxSTA0UGVadlhxX2Q5bE4zRWUzTUJ0SlFiZHdWREZEcG82YWdNNG5oODhwVVNzOG8tWUhlNnZSWXZTY3ZOQ0VtUVdaZE5oekQzZDJIaV9QYk00Ql9iVldXeTFnYlpuWVJFS0NMT2xiY0pESTB30gHzAUFVX3lxTE00OXRWSjlUekFBMVphdGJ1UG1wQm5KOS1yYVJSY25OcGNVWVJTQUswRTNzQ2Ztc2s2czRrSVJpdjNvZThSSUJjLVNRdVFNMXRVZndMcTJZdlNHdWctUHRUT1lSZVU0TTRIcWVwNTRCU0RCWHVEeFBJY3B3VFRRQnc3WmJ6OUpWRS10ZUJnaDNiWTNFa0Y0b1FjZ2VHaDFKZ05jbEJUZjg0NkpGVVNETWJRTTU5YVBEaUpqNE9ab0JnaFlqckJ6anlHblZCMTljaEpqU1RpRllSa0NZWGY2T01OQzF1QnpaN1FJdk84TDFXdFctdw?oc=5"
-          },
-          {
             "title": "Capri Global Capital Stock: Trading, Earnings and Momentum - Kalkine India",
             "source": "Kalkine India",
             "published": "Tue, 24 Nov 2026 12:45:00 GMT",
             "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTGF5eFM0d25JQlFNam1KTFg5TTNZRFhxRVV3bnExUWx0Q3hsNTFHNjAtbFFNWjN2bzJfS1l0X08zRjQyMWM0bzdveEtTb0ktcmFJakNWVkJBcmliQUF6RW15c0JLdVYxcUlsRDNjY21KTmp2eG00RVNteG5rbVZJOXJxMW9OT0ZXSzFmRzVfWUFsQnZwNEJJV2FLbkpPZGNEWmpXazZaaGs5SXJwSVlNeTJENWxLZ3FMWUdkSDkzU18wWmNLTmNhdDJKN1J3N0VZN0Z4Ty16X3JJRGRvRVBZUWF1WTZGUjh6SUE?oc=5"
+          },
+          {
+            "title": "Capri Global Capital Limited's (NSE:CGCL) Shares Not Telling The Full Story - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Tue, 13 Jan 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU25jOHp1bGowVDVMeXRwd2dBQm51RzFDZEV2RVYweVVJTmE5OUUxb1poQ2FZVTA1V1ZHeWlxT3ozYzJVTF9GeUhfRDhBZHlzaUxzaGthRDllUjZVX1dfaE9fSkF5WEFaX2FLQks0Z2RFRmNGOFRIcS1DY1NHcUs3S0MxSTA0UGVadlhxX2Q5bE4zRWUzTUJ0SlFiZHdWREZEcG82YWdNNG5oODhwVVNzOG8tWUhlNnZSWXZTY3ZOQ0VtUVdaZE5oekQzZDJIaV9QYk00Ql9iVldXeTFnYlpuWVJFS0NMT2xiY0pESTB30gHzAUFVX3lxTE00OXRWSjlUekFBMVphdGJ1UG1wQm5KOS1yYVJSY25OcGNVWVJTQUswRTNzQ2Ztc2s2czRrSVJpdjNvZThSSUJjLVNRdVFNMXRVZndMcTJZdlNHdWctUHRUT1lSZVU0TTRIcWVwNTRCU0RCWHVEeFBJY3B3VFRRQnc3WmJ6OUpWRS10ZUJnaDNiWTNFa0Y0b1FjZ2VHaDFKZ05jbEJUZjg0NkpGVVNETWJRTTU5YVBEaUpqNE9ab0JnaFlqckJ6anlHblZCMTljaEpqU1RpRllSa0NZWGY2T01OQzF1QnpaN1FJdk84TDFXdFctdw?oc=5"
           },
           {
             "title": "Top stocks to buy today: Stock market recommendations for September 4, 2026 - check list - The Times of India",
@@ -306,10 +314,10 @@
       },
       "fundamentals": {
         "symbol": "CGCL",
-        "market_cap_cr": 23089.0,
-        "trailing_pe": 17.067568,
-        "forward_pe": 11.319339,
-        "price_to_book": 2.9000447,
+        "market_cap_cr": 23789.0,
+        "trailing_pe": 18.220339,
+        "forward_pe": 11.662735,
+        "price_to_book": 2.9880238,
         "roe_pct": 17.91,
         "debt_to_equity": 383.398,
         "revenue_growth_pct": 62.3,
@@ -317,22 +325,22 @@
         "operating_margin_pct": 48.25,
         "profit_margin_pct": 36.36,
         "promoter_holding_pct": 62.27,
-        "institutional_holding_pct": 23.69,
-        "dividend_yield_pct": 0.09,
+        "institutional_holding_pct": 23.7,
+        "dividend_yield_pct": 0.08,
         "current_ratio": 74.269,
         "beta": 0.015,
         "target_mean": 267.5,
         "target_low": 240.0,
         "target_high": 320.0,
         "analyst_count": 6,
-        "current_price": 239.97,
+        "current_price": 247.25,
         "business_summary": "Capri Global Capital Limited, a non-banking financial company, provides financial services in India. It offers home loans; micro, small, and medium enterprises (MSME) loans; construction finance; small business loans; loans against property; and gold loans, as well as indirect lending, car loan distribution, and insurance distribution services. The company was formerly known as Money Matters Financial Services Limited and changed its name to Capri Global Capital Limited in July 2013. The company was incorporated in 1994 and is based in Mumbai, India."
       },
       "benchmark": {
         "industry": "Financial Services",
         "peers": 97,
-        "trailing_pe": 20.32,
-        "price_to_book": 2.16,
+        "trailing_pe": 20.51,
+        "price_to_book": 2.2,
         "roe_pct": 14.27,
         "debt_to_equity": 169.82,
         "revenue_growth_pct": 17.6,
@@ -342,14 +350,14 @@
         "factors": [
           {
             "name": "Trailing P/E",
-            "value": "17.1",
-            "peer_value": "20.3",
+            "value": "18.2",
+            "peer_value": "20.5",
             "stance": "bull",
             "note": "Cheaper than the typical peer on trailing earnings."
           },
           {
             "name": "Price / Book",
-            "value": "2.9",
+            "value": "3.0",
             "peer_value": "2.2",
             "stance": "bear",
             "note": "Trades at a premium to peer book value."
@@ -384,15 +392,15 @@
           }
         ],
         "bull_case": [
-          "Trailing P/E 17.1 vs sector 20.3. Cheaper than the typical peer on trailing earnings.",
+          "Trailing P/E 18.2 vs sector 20.5. Cheaper than the typical peer on trailing earnings.",
           "Return on Equity 17.9% vs sector 14.3%. Converts shareholder capital into profit better than peers.",
           "Revenue growth (yoy) 62.3% vs sector 17.6%. Growing the top line faster than the sector.",
           "Earnings grew 78% year on year, which is what has to keep happening for a re-rating to hold.",
           "Promoters hold 62%, so their interests stay tied to the share price.",
-          "6 analysts publish a mean target of 268, 12% above the current price."
+          "6 analysts publish a mean target of 268, 8% above the current price."
         ],
         "bear_case": [
-          "Price / Book 2.9 vs sector 2.2. Trades at a premium to peer book value.",
+          "Price / Book 3.0 vs sector 2.2. Trades at a premium to peer book value.",
           "Debt / Equity 383.4 vs sector 169.8. More leveraged than peers, which amplifies any downturn."
         ],
         "invalidators": [
@@ -404,7 +412,7 @@
         "bull_count": 3,
         "bear_count": 2
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Capri Global Capital Ltd. (CGCL) because it gained at least 3% on each of 3 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-08 to 2026-12-10, +11.4% cumulative\n- Daily gains: 2026-12-08 +3.22%, 2026-12-09 +3.61%, 2026-12-10 +4.17%\n- Last close: Rs 239.97\n- Sector: Financial Services\n- Median 20-day turnover: Rs 148.7 crore\n- Volume vs 20-day median: 1.33x\n- Distance from 52-week high: -14.3%\n- Return 1M / 3M / 1Y: -2.1% / -13.0% / None%\n\n## Attribution my engine computed\n\n- Verdict: company_catalyst - Company-specific - investor communication disclosed to the exchange\n- Stock over the window: +11.4%\n- Sector median over the same window: -0.2%\n- Excess vs sector: +11.7 pp\n- Broad market median: -0.4%\n\n### NSE filings in the window\n\n- 2026-12-08 [catalyst] Investor Presentation - Investor communication\n  Capri Global Capital Limited has informed the Exchange about Investor Presentation\n- 2026-12-08 [neutral] Updates - Routine or administrative disclosure\n  Capri Global Capital Limited has informed the Exchange regarding 'Certificate for Payment of Interest (BSE Listed)'.\n- 2026-12-07 [neutral] Updates - Routine or administrative disclosure\n  Capri Global Capital Limited has informed the Exchange regarding 'Intimation of Record Date for redemption of Commercial Paper (CP) issued by the Company (BSE Listed)'.\n- 2026-12-05 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  Copy of Newspaper Publication regarding IEPF transfer published on 05.12.2026 in Business Standard (English) and Mumbai Lakshadeep (Marathi)\n\n### Recent headlines (unverified, from Google News)\n\n- CGCL Forecast — Price Target — Prediction for 2027 - TradingView\n- Capri Global Capital Ltd. Share Price Today - Capri Global Capital Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- Capri Global Capital Ltd. Share Price Rises 4.11% Today - Univest\n- Capri Global Capital Limited's (NSE:CGCL) Shares Not Telling The Full Story - Simply Wall St\n- Capri Global Capital Stock: Trading, Earnings and Momentum - Kalkine India\n- Top stocks to buy today: Stock market recommendations for September 4, 2026 - check list - The Times of India\n\n## Fundamentals\n\n- Market cap: Rs 23,089 crore\n- Trailing P/E: 17.067568\n- Forward P/E: 11.319339\n- Price/Book: 2.9000447\n- Return on equity: 17.91%\n- Debt/Equity: 383.398\n- Revenue growth (yoy): 62.3%\n- Earnings growth (yoy): 77.5%\n- Operating margin: 48.25%\n- Net margin: 36.36%\n- Promoter holding: 62.27%\n- Institutional holding: 23.69%\n- Dividend yield: 0.09%\n- Analyst count: 6\n- Mean target price: 267.5\n\n### Sector medians (Financial Services, 97 Nifty 500 peers)\n\n- Trailing P/E: 20.32\n- Price/Book: 2.16\n- Return on equity: 14.27%\n- Debt/Equity: 169.82\n- Revenue growth: 17.6%\n- Net margin: 33.2%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Capri Global Capital Ltd. (CGCL) because it gained at least 3% on each of 3 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-08 to 2026-12-10, +11.4% cumulative\n- Daily gains: 2026-12-08 +3.22%, 2026-12-09 +3.61%, 2026-12-10 +4.17%\n- Last close: Rs 239.97\n- Sector: Financial Services\n- Median 20-day turnover: Rs 148.7 crore\n- Volume vs 20-day median: 1.33x\n- Distance from 52-week high: -14.3%\n- Return 1M / 3M / 1Y: -2.1% / -13.0% / None%\n\n## Attribution my engine computed\n\n- Verdict: company_catalyst - Company-specific - investor communication disclosed to the exchange\n- Stock over the window: +11.4%\n- Sector median over the same window: -0.2%\n- Excess vs sector: +11.7 pp\n- Broad market median: -0.5%\n\n### NSE filings in the window\n\n- 2026-12-08 [catalyst] Investor Presentation - Investor communication\n  Capri Global Capital Limited has informed the Exchange about Investor Presentation\n- 2026-12-08 [neutral] Updates - Routine or administrative disclosure\n  Capri Global Capital Limited has informed the Exchange regarding 'Certificate for Payment of Interest (BSE Listed)'.\n- 2026-12-07 [neutral] Updates - Routine or administrative disclosure\n  Capri Global Capital Limited has informed the Exchange regarding 'Intimation of Record Date for redemption of Commercial Paper (CP) issued by the Company (BSE Listed)'.\n- 2026-12-05 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  Copy of Newspaper Publication regarding IEPF transfer published on 05.12.2026 in Business Standard (English) and Mumbai Lakshadeep (Marathi)\n\n### Recent headlines (unverified, from Google News)\n\n- CGCL Forecast — Price Target — Prediction for 2027 - TradingView\n- Capri Global Capital Ltd. Share Price Today - Capri Global Capital Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- Capri Global Capital Ltd. Share Price Rises 4.11% Today - Univest\n- Capri Global Capital Stock: Trading, Earnings and Momentum - Kalkine India\n- Capri Global Capital Limited's (NSE:CGCL) Shares Not Telling The Full Story - Simply Wall St\n- Top stocks to buy today: Stock market recommendations for September 4, 2026 - check list - The Times of India\n\n## Fundamentals\n\n- Market cap: Rs 23,789 crore\n- Trailing P/E: 18.220339\n- Forward P/E: 11.662735\n- Price/Book: 2.9880238\n- Return on equity: 17.91%\n- Debt/Equity: 383.398\n- Revenue growth (yoy): 62.3%\n- Earnings growth (yoy): 77.5%\n- Operating margin: 48.25%\n- Net margin: 36.36%\n- Promoter holding: 62.27%\n- Institutional holding: 23.7%\n- Dividend yield: 0.08%\n- Analyst count: 6\n- Mean target price: 267.5\n\n### Sector medians (Financial Services, 97 Nifty 500 peers)\n\n- Trailing P/E: 20.51\n- Price/Book: 2.2\n- Return on equity: 14.27%\n- Debt/Equity: 169.82\n- Revenue growth: 17.6%\n- Net margin: 33.2%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     }
   ],
   "top_gainers": [
@@ -439,41 +447,29 @@
         "headline": "Company-specific, but nothing disclosed to explain it",
         "explanation": [
           "The stock gained +10.4% over the session 2026-12-10.",
-          "No reliable sector benchmark: Textiles has too few Nifty 500 members to produce a trustworthy median.",
-          "The broad market (median of 326 Nifty 500 names) moved -0.8% over the window, with 30% advancing on the last session.",
+          "Its sector (Textiles) moved +1.0% over the same window, with 60% of its 5 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved -0.7% over the window, with 29% advancing on the last session.",
+          "The stock outpaced its sector by 9.5 percentage points, yet filed no disclosure in the window that would account for it.",
           "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
           "Volume ran 81.3x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
         ],
         "stock_streak_pct": 10.45,
-        "sector_streak_pct": null,
-        "market_streak_pct": -0.75,
-        "excess_vs_sector_pct": null,
-        "sector_breadth_pct": null,
+        "sector_streak_pct": 0.96,
+        "market_streak_pct": -0.7,
+        "excess_vs_sector_pct": 9.49,
+        "sector_breadth_pct": 60.0,
         "volume_ratio": 81.31,
         "cautions": [
           "Thin liquidity - median daily turnover is only Rs 11 crore"
         ],
-        "filings": [
-          {
-            "date": "2026-12-09",
-            "time": "14:05",
-            "category": "Copy of Newspaper Publication",
-            "summary": "Trident Limited has informed the Exchange about Copy of Newspaper Publication",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/TRIDENT_09122026140402_Intimation_STX.pdf",
-            "bucket": "neutral",
-            "label": "Routine or administrative disclosure"
-          },
-          {
-            "date": "2026-12-08",
-            "time": "17:08",
-            "category": "Press Release",
-            "summary": "Trident Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Trident Strengthens Its Home Textile Innovation Portfolio with U.S. Patent Grant for Advanced Fitted Sheet Technology\".",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/TRIDENT_08122026170015_Intimation_STX.pdf",
-            "bucket": "neutral",
-            "label": "Routine or administrative disclosure"
-          }
-        ],
+        "filings": [],
         "headlines": [
+          {
+            "title": "Trident Share Price - Upstox",
+            "source": "Upstox",
+            "published": "Fri, 11 Dec 2026 04:46:09 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ES0hkZTAwWTlhVk0zMTNha3pKQzY4R0dkQUtRR0JNT2p1T01lVmZCNGU0cTRiVnJGTUViQUMxU3RwQlZwUkExMUlKMEFXQVhLV3VtZ2RwQnJjYkFKb0UzZGVfNGc?oc=5"
+          },
           {
             "title": "Trident Share Price Jumps Over 13% to ₹28.58 as Trading Volumes Hit 37 Times Average Following US Patent Grant - Kotak Neo",
             "source": "Kotak Neo",
@@ -493,12 +489,6 @@
             "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TM1A5THFVV2NtYXgyWS0wQ0U2bjR4WE9jQnJsUnhkNlNfeHlBOGQyS19FckVwMGwyTFhWVWlNbWljLUVpUjc0bFhzMjFoMFJsejVmWlRhV0tXOFJyQWZJdFdMSjJfc3FGUWJ2aFJqYVZHeXd5TXdwT1JB?oc=5"
           },
           {
-            "title": "Trident shares rally 13% as Q2 profit soars 93% YoY to ₹176 crore; board approves ₹4,650 crore capacity expansion plan - Upstox",
-            "source": "Upstox",
-            "published": "Mon, 02 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUUZlbGVlR0RFZlJ2ZHctWTBVeWVGbE5nV0R1dW1jU0F0SWtBa3p4NDdSUkk1OVFVSk8wQThnRGotTXdEM0g0bHpRZkNLcWJhVEtnWTlrSEtmNnpQNzhfQ3M4ZXdYRzdXTnVUVkdlTUtxeFJBelZ4Qnk4aDEwTnZodVNlNE9rak1WeTdMdU94UFZDYnl0dW1GUkFnSktVTkdZTlpYcG9Odkl1ZTVEUlJNZXJBT3cwQjNRM1VFazFNenVOMFQ1M2FPSzFnS1Y2YVNzR1ppeW8zZFNyM1VkNlFtalFIc01NS01CWFBGbHJlaGROYnZnUk4tYndlNU9iYlBWcVhZ?oc=5"
-          },
-          {
             "title": "Textile, garment stocks in demand; Kitex, Trident, Gokaldas rally up to 18% - Business Standard",
             "source": "Business Standard",
             "published": "Tue, 03 Nov 2026 08:00:00 GMT",
@@ -514,10 +504,10 @@
       },
       "fundamentals": {
         "symbol": "TRIDENT",
-        "market_cap_cr": 14217.0,
-        "trailing_pe": 28.762886,
-        "forward_pe": 22.32,
-        "price_to_book": 2.9567614,
+        "market_cap_cr": 13610.0,
+        "trailing_pe": 28.414892,
+        "forward_pe": 21.368,
+        "price_to_book": 2.8306484,
         "roe_pct": 10.11,
         "debt_to_equity": 29.4,
         "revenue_growth_pct": -3.8,
@@ -526,21 +516,21 @@
         "profit_margin_pct": 7.15,
         "promoter_holding_pct": 75.53,
         "institutional_holding_pct": 2.6,
-        "dividend_yield_pct": 2.05,
+        "dividend_yield_pct": 1.79,
         "current_ratio": 1.718,
         "beta": 0.214,
         "target_mean": 27.5,
         "target_low": 24.0,
         "target_high": 31.0,
         "analyst_count": 2,
-        "current_price": 27.9,
+        "current_price": 26.71,
         "business_summary": "Trident Limited manufactures, trades, and sells textiles, Yarn, paper, chemicals, and energy in India, the United States, and internationally. The company operates through four segments: Yarn, Towel, Bedsheets, Paper and Chemicals. The company offers cotton combed, open-end, air jet, organic cotton, core spun, blended, eli-twist, slub, compact, air-rich, certified cotton, mélange, packed dye, zero twist, and dyed yarns; and home textiles, including bath and bed linen products. It also provides branded copier, writing and printing maplitho, bible and offset printing paper products; and LR/AR grade sulphuric acid for use in battery production, zinc sulphate, alum, dyes and detergents. It also exports its products. The company was formerly known as Abhishek Industries Limited and changed its name to Trident Limited in April 2011. Trident Limited was incorporated in 1990 and is based in Barnala, India."
       },
       "benchmark": {
         "industry": "Textiles",
         "peers": 4,
-        "trailing_pe": 43.67,
-        "price_to_book": 6.12,
+        "trailing_pe": 43.53,
+        "price_to_book": 6.04,
         "roe_pct": 13.82,
         "debt_to_equity": 21.16,
         "revenue_growth_pct": 15.9,
@@ -550,15 +540,15 @@
         "factors": [
           {
             "name": "Trailing P/E",
-            "value": "28.8",
-            "peer_value": "43.7",
+            "value": "28.4",
+            "peer_value": "43.5",
             "stance": "bull",
             "note": "Cheaper than the typical peer on trailing earnings."
           },
           {
             "name": "Price / Book",
-            "value": "3.0",
-            "peer_value": "6.1",
+            "value": "2.8",
+            "peer_value": "6.0",
             "stance": "bull",
             "note": "Trades at a lower multiple of book value than peers."
           },
@@ -592,17 +582,17 @@
           }
         ],
         "bull_case": [
-          "Trailing P/E 28.8 vs sector 43.7. Cheaper than the typical peer on trailing earnings.",
-          "Price / Book 3.0 vs sector 6.1. Trades at a lower multiple of book value than peers.",
+          "Trailing P/E 28.4 vs sector 43.5. Cheaper than the typical peer on trailing earnings.",
+          "Price / Book 2.8 vs sector 6.0. Trades at a lower multiple of book value than peers.",
           "Earnings grew 89% year on year, which is what has to keep happening for a re-rating to hold.",
-          "Promoters hold 76%, so their interests stay tied to the share price."
+          "Promoters hold 76%, so their interests stay tied to the share price.",
+          "2 analysts publish a mean target of 28, 3% above the current price."
         ],
         "bear_case": [
           "Return on Equity 10.1% vs sector 13.8%. Earns less on shareholder capital than peers do.",
           "Debt / Equity 29.4 vs sector 21.2. More leveraged than peers, which amplifies any downturn.",
           "Revenue growth (yoy) -3.8% vs sector 15.9%. Growing more slowly than the sector.",
           "Net margin 7.2% vs sector 11.8%. Thinner margins than peers.",
-          "2 analysts publish a mean target of 28, 1% below the current price.",
           "Sitting within 3% of its 52-week high, so you are buying after the move, not before it."
         ],
         "invalidators": [
@@ -615,7 +605,7 @@
         "bull_count": 2,
         "bear_count": 4
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Trident Ltd. (TRIDENT) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, +10.4% cumulative\n- Daily gains: 2026-12-10 +10.45%\n- Last close: Rs 27.90\n- Sector: Textiles\n- Median 20-day turnover: Rs 11.2 crore\n- Volume vs 20-day median: 81.31x\n- Distance from 52-week high: -2.7%\n- Return 1M / 3M / 1Y: 18.4% / 16.3% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +10.4%\n- Broad market median: -0.8%\n\n### NSE filings in the window\n\n- 2026-12-09 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  Trident Limited has informed the Exchange about Copy of Newspaper Publication\n- 2026-12-08 [neutral] Press Release - Routine or administrative disclosure\n  Trident Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Trident Strengthens Its Home Textile Innovation Portfolio with U.S. Patent Gran\n\n### Caution flags my engine raised\n\n- Thin liquidity - median daily turnover is only Rs 11 crore\n\n### Recent headlines (unverified, from Google News)\n\n- Trident Share Price Jumps Over 13% to ₹28.58 as Trading Volumes Hit 37 Times Average Following US Patent Grant - Kotak Neo\n- Trident Share Price Up 17% in 2 Days: Will the Rally Continue? - Univest\n- TRIDENT Forecast — Price Target — Prediction for 2027 - TradingView\n- Trident shares rally 13% as Q2 profit soars 93% YoY to ₹176 crore; board approves ₹4,650 crore capacity expansion plan - Upstox\n- Textile, garment stocks in demand; Kitex, Trident, Gokaldas rally up to 18% - Business Standard\n- Trident Lifeline Ltd Share Price Today NSE/BSE Charts - Alice Blue\n\n## Fundamentals\n\n- Market cap: Rs 14,217 crore\n- Trailing P/E: 28.762886\n- Forward P/E: 22.32\n- Price/Book: 2.9567614\n- Return on equity: 10.11%\n- Debt/Equity: 29.4\n- Revenue growth (yoy): -3.8%\n- Earnings growth (yoy): 88.9%\n- Operating margin: 10.7%\n- Net margin: 7.15%\n- Promoter holding: 75.53%\n- Institutional holding: 2.6%\n- Dividend yield: 2.05%\n- Analyst count: 2\n- Mean target price: 27.5\n\n### Sector medians (Textiles, 4 Nifty 500 peers)\n\n- Trailing P/E: 43.67\n- Price/Book: 6.12\n- Return on equity: 13.82%\n- Debt/Equity: 21.16\n- Revenue growth: 15.9%\n- Net margin: 11.76%\n\n### Data my engine could not get\n\n- Only 2 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Trident Ltd. (TRIDENT) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, +10.4% cumulative\n- Daily gains: 2026-12-10 +10.45%\n- Last close: Rs 27.90\n- Sector: Textiles\n- Median 20-day turnover: Rs 11.2 crore\n- Volume vs 20-day median: 81.31x\n- Distance from 52-week high: -2.7%\n- Return 1M / 3M / 1Y: 18.4% / 16.3% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +10.4%\n- Sector median over the same window: +1.0%\n- Excess vs sector: +9.5 pp\n- Broad market median: -0.7%\n\n- No NSE corporate filings in the window.\n\n### Caution flags my engine raised\n\n- Thin liquidity - median daily turnover is only Rs 11 crore\n\n### Recent headlines (unverified, from Google News)\n\n- Trident Share Price - Upstox\n- Trident Share Price Jumps Over 13% to ₹28.58 as Trading Volumes Hit 37 Times Average Following US Patent Grant - Kotak Neo\n- Trident Share Price Up 17% in 2 Days: Will the Rally Continue? - Univest\n- TRIDENT Forecast — Price Target — Prediction for 2027 - TradingView\n- Textile, garment stocks in demand; Kitex, Trident, Gokaldas rally up to 18% - Business Standard\n- Trident Lifeline Ltd Share Price Today NSE/BSE Charts - Alice Blue\n\n## Fundamentals\n\n- Market cap: Rs 13,610 crore\n- Trailing P/E: 28.414892\n- Forward P/E: 21.368\n- Price/Book: 2.8306484\n- Return on equity: 10.11%\n- Debt/Equity: 29.4\n- Revenue growth (yoy): -3.8%\n- Earnings growth (yoy): 88.9%\n- Operating margin: 10.7%\n- Net margin: 7.15%\n- Promoter holding: 75.53%\n- Institutional holding: 2.6%\n- Dividend yield: 1.79%\n- Analyst count: 2\n- Mean target price: 27.5\n\n### Sector medians (Textiles, 4 Nifty 500 peers)\n\n- Trailing P/E: 43.53\n- Price/Book: 6.04\n- Return on equity: 13.82%\n- Debt/Equity: 21.16\n- Revenue growth: 15.9%\n- Net margin: 11.76%\n\n### Data my engine could not get\n\n- Only 2 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     },
     {
       "symbol": "KEC",
@@ -648,17 +638,17 @@
         "headline": "Company-specific, but nothing disclosed to explain it",
         "explanation": [
           "The stock gained +8.4% over the session 2026-12-10.",
-          "Its sector (Construction) moved +0.0% over the same window, with 44% of its 9 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 326 Nifty 500 names) moved -0.8% over the window, with 30% advancing on the last session.",
-          "The stock outpaced its sector by 8.4 percentage points, yet filed no disclosure in the window that would account for it.",
+          "Its sector (Construction) moved -0.1% over the same window, with 31% of its 13 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved -0.7% over the window, with 29% advancing on the last session.",
+          "The stock outpaced its sector by 8.6 percentage points, yet filed no disclosure in the window that would account for it.",
           "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
           "Volume ran 21.4x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
         ],
         "stock_streak_pct": 8.43,
-        "sector_streak_pct": 0.0,
-        "market_streak_pct": -0.75,
-        "excess_vs_sector_pct": 8.43,
-        "sector_breadth_pct": 44.0,
+        "sector_streak_pct": -0.14,
+        "market_streak_pct": -0.7,
+        "excess_vs_sector_pct": 8.57,
+        "sector_breadth_pct": 31.0,
         "volume_ratio": 21.39,
         "cautions": [],
         "filings": [
@@ -689,6 +679,12 @@
             "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zczUwdkZyaVIxMFJiZ0Z5Vjl0cHYwMEtidHlHNHVvclI5cE80Y0wwQnZ2b1dwTlhobThvMzJjN0VJVnZ4TmtjRFN1QkMzNWE2UGVha2ZwVlBQazdsakE?oc=5"
           },
           {
+            "title": "KEC International snaps 2-day losing streak, jumps 6% on ₹1,407-cr orders - Business Standard",
+            "source": "Business Standard",
+            "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWGRzTG9WN1c4OTVRRS1MY3FESFppYUl5TjRyd1luMTFjVWxXRkdTOVVJTFNOYXVCNVh4VHRHeEstaFh5bFpDdG5pcWVvQjVYU1JPQjU0WmUzeTY3ZGl3TDFHcGtHSndOX0FhZENCbFR6dzF6NkdjRjhaMFBCc2FwOXVIZF9zMkpfaTdXTzQ1RGVSdzROZmk3d1VkZzNTSFZWTDRBQ3Awcm00T2JNeXpSV3ZUS1NTTlRITkRPcEstV3dCbEw0Slg0ZTFDNWVZa3FhU1Aw0gHYAUFVX3lxTE5hd2d6Y2dIaXRmSk9HNUJ1cE5naVVueW8xVEE1ejl0R2xDcW5TWW5pOUw0UkxoRmNpWXdXanNSMFZOeFJLZl9iUWlLRWc1RlY3cjc4SEJrYjNId2M5Rk9KaUJ0NWpnMDR5TzhKLVROZ3dvTGRZYkFHNkhNencxUVQ5V1dzd0hWSWxTcEI0bmpQNWhqVmJiTml4ZGVmZ3EyeFVSaEdhamxaVVR6bUJVbC1Qc2dFUXdFdGpqM2ZPRHZTRVJ1bFBXaHh4bVd5TWNBMXROOEhmdklkTA?oc=5"
+          },
+          {
             "title": "KEC International share price gains 4% on Rs 1,407 crore order win - Moneycontrol.com",
             "source": "Moneycontrol.com",
             "published": "Mon, 30 Nov 2026 08:00:00 GMT",
@@ -711,21 +707,15 @@
             "source": "Univest",
             "published": "Mon, 23 Nov 2026 08:00:00 GMT",
             "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXZUdDdnRGNpVXRkOFZvRWpscHJjV21PRlFHYkpGQVMzbUtaSGxPczhBS0VUQmQ4bE5CTjNIWHhiR0p3cWZ2aHE2MjVFSkpkUVNlOVVjMG4yWmkzU0VLc1pITXVyUDRZdGtQaVhoNUdSdDlfOE8xczJZTFFSTVZGbXN0SUw?oc=5"
-          },
-          {
-            "title": "KEC Int'l: Why Kotak upgraded stock to 'Add' despite 60% fall in a year - Business Standard",
-            "source": "Business Standard",
-            "published": "Fri, 09 Oct 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc3pUM0x4MTVrYTVOaE55ajl5NFhOZTNTWUQ3Y0M3bmlyM3pnZnF5WlNtMWRzbUxaVXVNSjRsYTZqUVVXSFF4Wk40ejdVMjNibklqWUJNd3RuS2FVN1lnX01mUkFzSVVLTmxIREJ5czZ4b3VQRnZoU0dOYnNPWUEtaTJramRiUzlwX2RlcnBNS0IybWpFcklSUi1ZcnNub2hYWU93THI5dlRiR2F0UEl4d3p3VkZpTFU1R2x2dnEwOU9BYXBZYlBEbklrc3pNaGVqTmtBMVhGTnFoZ9IB3wFBVV95cUxPdUZpMEpNSHhWTGpqSk8tNElUQlQtODFtZk5GOWx2RkJoNFJBNE12MU02ZjBHSWllNHBXMGJpZEJkTjYzTG5HbzltaWUza1JMYVFuamRYNm5ReFQ5UHpfSS0yMU1oZHJLMlVKVXd0Z2dzMmF6YjJaMUNyNHJMcnJmV3F6cUo3VXc5VzNPMHBkbkVVazR0S2RFdFMyeElEcDUwUUdKQnRFZ2RadE1jdXdzTDR4VTBadGduQTJVTmgwR1pCRkhRRUVaZlE3WmNTYkpmZk92V282TWlJMmd6bkZV?oc=5"
           }
         ]
       },
       "fundamentals": {
         "symbol": "KEC",
-        "market_cap_cr": 8472.0,
-        "trailing_pe": 19.632944,
-        "forward_pe": 11.250592,
-        "price_to_book": 1.3873208,
+        "market_cap_cr": 8293.0,
+        "trailing_pe": 19.619017,
+        "forward_pe": 11.013738,
+        "price_to_book": 1.358114,
         "roe_pct": 7.2,
         "debt_to_equity": 103.505,
         "revenue_growth_pct": -10.2,
@@ -734,21 +724,21 @@
         "profit_margin_pct": 1.85,
         "promoter_holding_pct": 4.55,
         "institutional_holding_pct": 71.53,
-        "dividend_yield_pct": 1.91,
+        "dividend_yield_pct": 1.73,
         "current_ratio": 1.234,
         "beta": 0.132,
         "target_mean": 410.875,
         "target_low": 260.0,
         "target_high": 610.0,
         "analyst_count": 24,
-        "current_price": 318.25,
+        "current_price": 311.55,
         "business_summary": "KEC International Limited engages in the engineering, procurement, and construction (EPC) business. It designs, manufactures, supplies, and erects transmission lines on turnkey basis; executes gas insulated transmission lines; undertakes EPC projects of high voltage electrical switching and distribution substations, as well as transmission lines in oil field areas; and turnkey solutions for railway contracts. The company also provides civil engineering solutions for transportation; urban infrastructure; industrial; residential and defense; commercial, public space, and datacenters; water; and international projects. In addition, it is involved in the provision of solar EPC services for large solar PV projects and PV solutions for industrial and commercial consumers; and design and engineering, project execution and management, bid management, and project feasibility analysis for large-scale solar photovoltaic power plants, as well as roof-top solar PV projects. Further, the company undertakes the construction of oil and gas / slurry pipelines and composite mechanical, civil, electrical, and instrumentation work in hydrocarbon facilities. The company manufactures and exports power cables, including EHV, HT and LV, telecom and optical fiber cables, control and instrumentation cables, and railway cables and conductors; special-purpose cables, such as cathodic protection, concentric, flat submersible, electric vehicle charging, hybrid, and green cables; and provides turnkey cabling solutions. KEC International Limited was founded in 1945 and is headquartered in Mumbai, India. KEC International Limited is a subsidiary of RPG Enterprises Limited."
       },
       "benchmark": {
         "industry": "Construction",
         "peers": 12,
-        "trailing_pe": 22.12,
-        "price_to_book": 2.98,
+        "trailing_pe": 22.17,
+        "price_to_book": 2.94,
         "roe_pct": 13.5,
         "debt_to_equity": 38.91,
         "revenue_growth_pct": 10.95,
@@ -759,14 +749,14 @@
           {
             "name": "Trailing P/E",
             "value": "19.6",
-            "peer_value": "22.1",
+            "peer_value": "22.2",
             "stance": "bull",
             "note": "Cheaper than the typical peer on trailing earnings."
           },
           {
             "name": "Price / Book",
             "value": "1.4",
-            "peer_value": "3.0",
+            "peer_value": "2.9",
             "stance": "bull",
             "note": "Trades at a lower multiple of book value than peers."
           },
@@ -800,9 +790,9 @@
           }
         ],
         "bull_case": [
-          "Trailing P/E 19.6 vs sector 22.1. Cheaper than the typical peer on trailing earnings.",
-          "Price / Book 1.4 vs sector 3.0. Trades at a lower multiple of book value than peers.",
-          "24 analysts publish a mean target of 411, 29% above the current price.",
+          "Trailing P/E 19.6 vs sector 22.2. Cheaper than the typical peer on trailing earnings.",
+          "Price / Book 1.4 vs sector 2.9. Trades at a lower multiple of book value than peers.",
+          "24 analysts publish a mean target of 411, 32% above the current price.",
           "Still 57% below its 52-week high, leaving recovery room if the business itself is intact."
         ],
         "bear_case": [
@@ -822,7 +812,7 @@
         "bull_count": 2,
         "bear_count": 4
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Kec International Ltd. (KEC) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, +8.4% cumulative\n- Daily gains: 2026-12-10 +8.43%\n- Last close: Rs 318.25\n- Sector: Construction\n- Median 20-day turnover: Rs 41.1 crore\n- Volume vs 20-day median: 21.39x\n- Distance from 52-week high: -57.2%\n- Return 1M / 3M / 1Y: -4.6% / -20.8% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +8.4%\n- Sector median over the same window: +0.0%\n- Excess vs sector: +8.4 pp\n- Broad market median: -0.8%\n\n### NSE filings in the window\n\n- 2026-12-08 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  KEC International Limited has informed the Exchange about Notice to the Shareholders intimating proposed transfer of Equity Shares of the Company to the Investor Education and Prot\n- 2026-12-07 [neutral] Shareholders meeting - Routine or administrative disclosure\n  Please find enclosed herewith the voting results of Postal Ballot and a copy of the Scrutinizer s report thereon.\n\n### Recent headlines (unverified, from Google News)\n\n- KEC Share Price Today - KEC International on NSE/BSE - scanx.trade\n- KEC International share price gains 4% on Rs 1,407 crore order win - Moneycontrol.com\n- KEC Forecast — Price Target — Prediction for 2027 - TradingView\n- KEC International (NSEI:KEC) Stock Forecast & Analyst Predictions - Simply Wall St\n- KEC International vs Nifty 50: Share Price Performance - Univest\n- KEC Int'l: Why Kotak upgraded stock to 'Add' despite 60% fall in a year - Business Standard\n\n## Fundamentals\n\n- Market cap: Rs 8,472 crore\n- Trailing P/E: 19.632944\n- Forward P/E: 11.250592\n- Price/Book: 1.3873208\n- Return on equity: 7.2%\n- Debt/Equity: 103.505\n- Revenue growth (yoy): -10.2%\n- Earnings growth (yoy): -81.5%\n- Operating margin: 5.24%\n- Net margin: 1.85%\n- Promoter holding: 4.55%\n- Institutional holding: 71.53%\n- Dividend yield: 1.91%\n- Analyst count: 24\n- Mean target price: 410.875\n\n### Sector medians (Construction, 12 Nifty 500 peers)\n\n- Trailing P/E: 22.12\n- Price/Book: 2.98\n- Return on equity: 13.5%\n- Debt/Equity: 38.91\n- Revenue growth: 10.95%\n- Net margin: 5.79%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Kec International Ltd. (KEC) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, +8.4% cumulative\n- Daily gains: 2026-12-10 +8.43%\n- Last close: Rs 318.25\n- Sector: Construction\n- Median 20-day turnover: Rs 41.1 crore\n- Volume vs 20-day median: 21.39x\n- Distance from 52-week high: -57.2%\n- Return 1M / 3M / 1Y: -4.6% / -20.8% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +8.4%\n- Sector median over the same window: -0.1%\n- Excess vs sector: +8.6 pp\n- Broad market median: -0.7%\n\n### NSE filings in the window\n\n- 2026-12-08 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  KEC International Limited has informed the Exchange about Notice to the Shareholders intimating proposed transfer of Equity Shares of the Company to the Investor Education and Prot\n- 2026-12-07 [neutral] Shareholders meeting - Routine or administrative disclosure\n  Please find enclosed herewith the voting results of Postal Ballot and a copy of the Scrutinizer s report thereon.\n\n### Recent headlines (unverified, from Google News)\n\n- KEC Share Price Today - KEC International on NSE/BSE - scanx.trade\n- KEC International snaps 2-day losing streak, jumps 6% on ₹1,407-cr orders - Business Standard\n- KEC International share price gains 4% on Rs 1,407 crore order win - Moneycontrol.com\n- KEC Forecast — Price Target — Prediction for 2027 - TradingView\n- KEC International (NSEI:KEC) Stock Forecast & Analyst Predictions - Simply Wall St\n- KEC International vs Nifty 50: Share Price Performance - Univest\n\n## Fundamentals\n\n- Market cap: Rs 8,293 crore\n- Trailing P/E: 19.619017\n- Forward P/E: 11.013738\n- Price/Book: 1.358114\n- Return on equity: 7.2%\n- Debt/Equity: 103.505\n- Revenue growth (yoy): -10.2%\n- Earnings growth (yoy): -81.5%\n- Operating margin: 5.24%\n- Net margin: 1.85%\n- Promoter holding: 4.55%\n- Institutional holding: 71.53%\n- Dividend yield: 1.73%\n- Analyst count: 24\n- Mean target price: 410.875\n\n### Sector medians (Construction, 12 Nifty 500 peers)\n\n- Trailing P/E: 22.17\n- Price/Book: 2.94\n- Return on equity: 13.5%\n- Debt/Equity: 38.91\n- Revenue growth: 10.95%\n- Net margin: 5.79%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     },
     {
       "symbol": "AAVAS",
@@ -851,48 +841,38 @@
         }
       ],
       "attribution": {
-        "verdict": "company_catalyst",
-        "headline": "Company-specific - investor communication disclosed to the exchange",
+        "verdict": "unexplained",
+        "headline": "Company-specific, but nothing disclosed to explain it",
         "explanation": [
           "The stock gained +6.0% over the session 2026-12-10.",
-          "Its sector (Financial Services) moved -0.5% over the same window, with 29% of its 76 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 326 Nifty 500 names) moved -0.8% over the window, with 30% advancing on the last session.",
-          "The stock outpaced its sector by 6.4 percentage points, so the move is company-specific rather than sector-wide.",
-          "NSE filing 2026-12-10 12:26 - Investor communication: Analysts/Institutional Investor Meet/Con. Call Updates.",
+          "Its sector (Financial Services) moved -0.5% over the same window, with 28% of its 98 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved -0.7% over the window, with 29% advancing on the last session.",
+          "The stock outpaced its sector by 6.4 percentage points, yet filed no disclosure in the window that would account for it.",
+          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
           "Volume ran 3.4x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
         ],
         "stock_streak_pct": 5.97,
-        "sector_streak_pct": -0.45,
-        "market_streak_pct": -0.75,
-        "excess_vs_sector_pct": 6.42,
-        "sector_breadth_pct": 29.0,
+        "sector_streak_pct": -0.46,
+        "market_streak_pct": -0.7,
+        "excess_vs_sector_pct": 6.43,
+        "sector_breadth_pct": 28.0,
         "volume_ratio": 3.43,
         "cautions": [
           "Thin liquidity - median daily turnover is only Rs 21 crore"
         ],
-        "filings": [
-          {
-            "date": "2026-12-10",
-            "time": "12:26",
-            "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-            "summary": "Aavas Financiers Limited has informed the Exchange about Schedule of Investor(s)/Analyst(s) Meet to be held on December 15, 2026 and December 18, 2026.",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/AAVAS_10122026122300_Investor_Meet_Intimation_.pdf",
-            "bucket": "catalyst",
-            "label": "Investor communication"
-          }
-        ],
+        "filings": [],
         "headlines": [
-          {
-            "title": "AAVAS Financiers Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-            "source": "NDTV Profit",
-            "published": "Wed, 20 May 2026 17:05:35 GMT",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84aUc4T1Q1N1NINUgwLXdEdk1jVnFzQ3I1UGQwR0NONV9sRHB3UjNDVENFLVREZ0gtZXJNTG1ZbDVBbDVXTFJJVGZhVDRuN24yU0ZPeTF2OG44NGlrTVpzbVZONmVTazZrX3VSRlQ4TW1SeTFTbVh5STFyQXU?oc=5"
-          },
           {
             "title": "AAVAS Forecast — Price Target — Prediction for 2027 - TradingView",
             "source": "TradingView",
             "published": "Thu, 25 Jun 2026 15:06:44 GMT",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91UmY2WFVlMmFNQVZjT0h2b0thQVdHLVphZUR5Si13RlhrZktISWQ3VnpxUmJxTXljQXppbEJ5TloyZk5maWZMM2RYUzFZUUZ1MEtIZE5hNFJnMmw2bW9kYjU3VGpCeUc1bUNnSGpjSVdUYUJpM2Nj?oc=5"
+          },
+          {
+            "title": "AAVAS Financiers Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+            "source": "NDTV Profit",
+            "published": "Wed, 20 May 2026 17:05:35 GMT",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84aUc4T1Q1N1NINUgwLXdEdk1jVnFzQ3I1UGQwR0NONV9sRHB3UjNDVENFLVREZ0gtZXJNTG1ZbDVBbDVXTFJJVGZhVDRuN24yU0ZPeTF2OG44NGlrTVpzbVZONmVTazZrX3VSRlQ4TW1SeTFTbVh5STFyQXU?oc=5"
           },
           {
             "title": "AAVAS Financiers Ltd Share Price Today NSE/BSE Charts - Alice Blue",
@@ -907,25 +887,25 @@
             "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uREhNU3JxOTM2NEVSeExKUlZXUmRhZVJ5OTZ1RWxGZHBsYVplaUtIc2RGYmtfZDNYUG84WDBGTGRUYm5lN0FtS05taG91Mzl5UUdVeThuNWxHLXNBWFhrRUtmUVo3WW5IMXdVTkF3ZlFTTDg?oc=5"
           },
           {
-            "title": "AAVAS Financiers Ltd - Equitypandit",
-            "source": "Equitypandit",
-            "published": "Mon, 05 Jan 2026 02:17:46 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nbjNqWGFza2tyR3MzUWdzQjVVTmluNHRQVnVsVGZ3R3hsN3hzM042V1JCaDJDbEdNckN6ZURpbm15clphczVBd1p4UFllaVQ3QkZXM2RqS0lESzFWQTA4?oc=5"
-          },
-          {
             "title": "Aavas Financiers pares losses after clarification on NHB inspection; stock down less than 1% - Moneycontrol.com",
             "source": "Moneycontrol.com",
             "published": "Mon, 22 Jun 2026 07:00:00 GMT",
             "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLUdCQnF5M0xub3lWa3ZwVENnZ3lHeEFvOGhYcGo5aHJoSU16eE9yRjBVb2tETVVFTTdlMndwNGFVU2IwMTlvT2t5T1RMbzRNcHkwOTJzU3BoYm1NMVBRcF9rRTZ0Y1U3Q3lKcG0xZzdCckY4N1JqYUpqWm92SHhoSnVZRklFVkU4NjJUcTZXdnBZa0ZTQWJnZ2NnMUN4V0xaT1pIa1FNLWxlSkNzVERrVVNVUkpHWE9kNlZXRWVBYkhtMUJNNlJjSWN6U1hlVnA2TVpLRWd2UlBjRXhFMlHSAeMBQVVfeXFMT0Vrdmt2X0dZZGhSMWdqeVp5UGlIbkRrV0gwbG81cW5IRXpMNk1Ld3A3SXBib2o3dTU2dkdTSUE0Q0ZGejVmUy1jU1o4b3lVSUl0NnNQaXpnWVpjTVhhTl94U25BcTVyaDhwbFdmczJkTzJmM1lfR2lRZXhud0taZUtfTjNFSDF3TUNqbXA1VDJScEdjeXRFZFJQRG1RNHdRZEFZcURlSnQzbnlrWHFSMXdvT2hWOFl1MTNwVXV0NWxTQ19BaVVFSDZqSE9zaGpIWEZrUjVHN2RKRDNyTVp3R25XZFU?oc=5"
+          },
+          {
+            "title": "AAVAS Financiers Ltd - Equitypandit",
+            "source": "Equitypandit",
+            "published": "Mon, 05 Jan 2026 02:17:46 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nbjNqWGFza2tyR3MzUWdzQjVVTmluNHRQVnVsVGZ3R3hsN3hzM042V1JCaDJDbEdNckN6ZURpbm15clphczVBd1p4UFllaVQ3QkZXM2RqS0lESzFWQTA4?oc=5"
           }
         ]
       },
       "fundamentals": {
         "symbol": "AAVAS",
-        "market_cap_cr": 8888.0,
-        "trailing_pe": 12.860913,
-        "forward_pe": 9.965261,
-        "price_to_book": 1.646258,
+        "market_cap_cr": 8772.0,
+        "trailing_pe": 12.693367,
+        "forward_pe": 9.835439,
+        "price_to_book": 1.6248113,
         "roe_pct": 13.98,
         "debt_to_equity": 305.373,
         "revenue_growth_pct": 8.9,
@@ -933,7 +913,7 @@
         "operating_margin_pct": 54.93,
         "profit_margin_pct": 42.74,
         "promoter_holding_pct": 50.76,
-        "institutional_holding_pct": 31.24,
+        "institutional_holding_pct": 31.25,
         "dividend_yield_pct": 0.0,
         "current_ratio": 630.789,
         "beta": 0.585,
@@ -941,14 +921,14 @@
         "target_low": 1166.0,
         "target_high": 2456.0,
         "analyst_count": 21,
-        "current_price": 1120.7,
+        "current_price": 1106.1,
         "business_summary": "Aavas Financiers Limited provides housing finance services to low- and middle-income customers in semi-urban and rural areas in India. The company offers home loans for flats, houses, and bungalows; home construction loans for residential houses; resale property purchase loans, and home improvement loans, including loans for tiling or flooring, plaster or painting, etc. It also provides loans against property; micro, small, and medium enterprise loans; and home loan balance transfer, as well as cash salaried plus loans and small ticket size loans. The company was formerly known as AU Housing Finance Limited and changed its name to Aavas Financiers Limited in May 2017. Aavas Financiers Limited was incorporated in 2011 and is based in Jaipur, India."
       },
       "benchmark": {
         "industry": "Financial Services",
         "peers": 97,
-        "trailing_pe": 20.32,
-        "price_to_book": 2.17,
+        "trailing_pe": 20.51,
+        "price_to_book": 2.2,
         "roe_pct": 14.29,
         "debt_to_equity": 169.82,
         "revenue_growth_pct": 17.6,
@@ -958,8 +938,8 @@
         "factors": [
           {
             "name": "Trailing P/E",
-            "value": "12.9",
-            "peer_value": "20.3",
+            "value": "12.7",
+            "peer_value": "20.5",
             "stance": "bull",
             "note": "Cheaper than the typical peer on trailing earnings."
           },
@@ -1000,11 +980,11 @@
           }
         ],
         "bull_case": [
-          "Trailing P/E 12.9 vs sector 20.3. Cheaper than the typical peer on trailing earnings.",
+          "Trailing P/E 12.7 vs sector 20.5. Cheaper than the typical peer on trailing earnings.",
           "Price / Book 1.6 vs sector 2.2. Trades at a lower multiple of book value than peers.",
           "Net margin 42.7% vs sector 33.2%. Keeps more of every rupee of revenue than peers.",
           "Promoters hold 51%, so their interests stay tied to the share price.",
-          "21 analysts publish a mean target of 1569, 40% above the current price."
+          "21 analysts publish a mean target of 1569, 42% above the current price."
         ],
         "bear_case": [
           "Debt / Equity 305.4 vs sector 169.8. More leveraged than peers, which amplifies any downturn.",
@@ -1019,7 +999,7 @@
         "bull_count": 3,
         "bear_count": 2
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Aavas Financiers Ltd. (AAVAS) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, +6.0% cumulative\n- Daily gains: 2026-12-10 +5.97%\n- Last close: Rs 1,120.70\n- Sector: Financial Services\n- Median 20-day turnover: Rs 21.4 crore\n- Volume vs 20-day median: 3.43x\n- Distance from 52-week high: -28.6%\n- Return 1M / 3M / 1Y: -1.4% / -14.2% / None%\n\n## Attribution my engine computed\n\n- Verdict: company_catalyst - Company-specific - investor communication disclosed to the exchange\n- Stock over the window: +6.0%\n- Sector median over the same window: -0.5%\n- Excess vs sector: +6.4 pp\n- Broad market median: -0.8%\n\n### NSE filings in the window\n\n- 2026-12-10 [catalyst] Analysts/Institutional Investor Meet/Con. Call Updates - Investor communication\n  Aavas Financiers Limited has informed the Exchange about Schedule of Investor(s)/Analyst(s) Meet to be held on December 15, 2026 and December 18, 2026.\n\n### Caution flags my engine raised\n\n- Thin liquidity - median daily turnover is only Rs 21 crore\n\n### Recent headlines (unverified, from Google News)\n\n- AAVAS Financiers Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- AAVAS Forecast — Price Target — Prediction for 2027 - TradingView\n- AAVAS Financiers Ltd Share Price Today NSE/BSE Charts - Alice Blue\n- Aavas Financiers Share Price Target 2026: Analyst Forecast - Univest\n- AAVAS Financiers Ltd - Equitypandit\n- Aavas Financiers pares losses after clarification on NHB inspection; stock down less than 1% - Moneycontrol.com\n\n## Fundamentals\n\n- Market cap: Rs 8,888 crore\n- Trailing P/E: 12.860913\n- Forward P/E: 9.965261\n- Price/Book: 1.646258\n- Return on equity: 13.98%\n- Debt/Equity: 305.373\n- Revenue growth (yoy): 8.9%\n- Earnings growth (yoy): 10.9%\n- Operating margin: 54.93%\n- Net margin: 42.74%\n- Promoter holding: 50.76%\n- Institutional holding: 31.24%\n- Dividend yield: 0.0%\n- Analyst count: 21\n- Mean target price: 1568.7142\n\n### Sector medians (Financial Services, 97 Nifty 500 peers)\n\n- Trailing P/E: 20.32\n- Price/Book: 2.17\n- Return on equity: 14.29%\n- Debt/Equity: 169.82\n- Revenue growth: 17.6%\n- Net margin: 33.2%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Aavas Financiers Ltd. (AAVAS) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, +6.0% cumulative\n- Daily gains: 2026-12-10 +5.97%\n- Last close: Rs 1,120.70\n- Sector: Financial Services\n- Median 20-day turnover: Rs 21.4 crore\n- Volume vs 20-day median: 3.43x\n- Distance from 52-week high: -28.6%\n- Return 1M / 3M / 1Y: -1.4% / -14.2% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +6.0%\n- Sector median over the same window: -0.5%\n- Excess vs sector: +6.4 pp\n- Broad market median: -0.7%\n\n- No NSE corporate filings in the window.\n\n### Caution flags my engine raised\n\n- Thin liquidity - median daily turnover is only Rs 21 crore\n\n### Recent headlines (unverified, from Google News)\n\n- AAVAS Forecast — Price Target — Prediction for 2027 - TradingView\n- AAVAS Financiers Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- AAVAS Financiers Ltd Share Price Today NSE/BSE Charts - Alice Blue\n- Aavas Financiers Share Price Target 2026: Analyst Forecast - Univest\n- Aavas Financiers pares losses after clarification on NHB inspection; stock down less than 1% - Moneycontrol.com\n- AAVAS Financiers Ltd - Equitypandit\n\n## Fundamentals\n\n- Market cap: Rs 8,772 crore\n- Trailing P/E: 12.693367\n- Forward P/E: 9.835439\n- Price/Book: 1.6248113\n- Return on equity: 13.98%\n- Debt/Equity: 305.373\n- Revenue growth (yoy): 8.9%\n- Earnings growth (yoy): 10.9%\n- Operating margin: 54.93%\n- Net margin: 42.74%\n- Promoter holding: 50.76%\n- Institutional holding: 31.25%\n- Dividend yield: 0.0%\n- Analyst count: 21\n- Mean target price: 1568.7142\n\n### Sector medians (Financial Services, 97 Nifty 500 peers)\n\n- Trailing P/E: 20.51\n- Price/Book: 2.2\n- Return on equity: 14.29%\n- Debt/Equity: 169.82\n- Revenue growth: 17.6%\n- Net margin: 33.2%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     }
   ],
   "top_losers": [
@@ -1054,19 +1034,28 @@
         "headline": "Company-specific, but nothing disclosed to explain it",
         "explanation": [
           "The stock fell -5.9% over the session 2026-12-10.",
-          "Its sector (Services) moved -1.6% over the same window, with 17% of its 12 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 326 Nifty 500 names) moved -0.8% over the window, with 30% advancing on the last session.",
-          "The stock lagged its sector by 4.3 percentage points, yet filed no disclosure in the window that would account for it.",
+          "Its sector (Services) moved -1.5% over the same window, with 14% of its 14 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved -0.7% over the window, with 29% advancing on the last session.",
+          "The stock lagged its sector by 4.4 percentage points, yet filed no disclosure in the window that would account for it.",
           "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move."
         ],
         "stock_streak_pct": -5.9,
-        "sector_streak_pct": -1.63,
-        "market_streak_pct": -0.75,
-        "excess_vs_sector_pct": -4.27,
-        "sector_breadth_pct": 17.0,
+        "sector_streak_pct": -1.51,
+        "market_streak_pct": -0.7,
+        "excess_vs_sector_pct": -4.39,
+        "sector_breadth_pct": 14.0,
         "volume_ratio": 1.2,
         "cautions": [],
         "filings": [
+          {
+            "date": "2026-12-11",
+            "time": "17:08",
+            "category": "Closure of Buy Back",
+            "summary": "The Great Eastern Shipping Company Limited has informed the Exchange regarding Closure of Buy Back with effect from December 11, 2026",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/GESHIP_11122026170843_closureletter.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
           {
             "date": "2026-12-07",
             "time": "15:50",
@@ -1097,16 +1086,16 @@
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUxmZ25JZWY0RFNrZ0VfNjZNdnpSZHhJNFlFemo1Nm9nZi12bjdZNkx2aG9NRXhDV1QwSzZibU5DQUlyUlc1dm9vQmMwLWMyYWJOaFdrNTRGV0twWVhKT3FMc0tDVGRwYnVSSjVSUWNIQkdUd3FIdXlTRS1iR29ITm9tRkE2azFhaEtZSzVqdWhibExr?oc=5"
           },
           {
-            "title": "Here's Why We Think Great Eastern Shipping (NSE:GESHIP) Is Well Worth Watching - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Fri, 04 Sep 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZTUtRnZkMy1RZ2E4TDNGdlFiaHlOcDhIQV96bXFHa0paMTA5VmZLNzVJZDkzclJ0TjliSG9YWDJKMGg4RTB6Mk03aWcweGlPV3F6LTRYXzllaWlJc0NGejMyR05RV2Zwb3h3bWlLR0dya3l2eVRYM1hQYWZCaUdvbmJuWWtUanRkT3RMdDBPeFRjQ2JoWF9yRHdKbk1EX2RPclg0NURxb2ZDakNzSjdkUHV1aDJZcUNuSUdwbFpVLThtanUzT0ZGM3NjcTJzaENsVGRVOVR1Rnd0TmkxUmo00gHkAUFVX3lxTE96MnY4NGJsN0p4Q0xRREVUWXd1b2QySG83Z0E5N0VIRUNDS1BWVkNBdlcyVHpvQ0xUd1NEbmMxTnFVcER4UjZiM0ZJeXpNbG42elBtR3BuMlJ0WE5PbnNlWjJScC1rUEM5TnhzNC1GLVlzNlgtUk5VYkh6ZVNTLUdYcXlycUptbm9zY3pOaTVhTWdXc1gtcVB4bmVFU2hYX0FUMjlCMDVmcHdmWlJFSkpBVElvSjFETXEwVzk3WVdaYk5Ba1dXUlJuT0N4eFFTUEZ6Qm5fRTVTTGF3LXhkRWhtUEVuRw?oc=5"
-          },
-          {
             "title": "GE Shipping, Manyavar, KEI Industries, Ather Energy shares surge amid spike in volumes; check full list - Upstox",
             "source": "Upstox",
             "published": "Tue, 04 Aug 2026 07:00:00 GMT",
             "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaFA1SDRQU25TYmN1OXliV2xxT1JId2t3Zld5cmlUeDJWWkpoN25lSHhLUVphb2tyUXhJMGxPdDZGMXJ5bVlPYWNlTnFxaDFNWjZuTUlmalR3QWhSbXJ2dEFfZU1DWnlPWmRzam9tZWdiaDRyR2pFOHNwWk92QWxjSEI0SWNuQm0zM2wwTkhVdFhfX0psYnI5UDRWSGFNVGd2TFJTaUVwMVVjUjhRYnhBdVRKZUhCeldwbkxnOHdKQXoxcVhNbE9Yam0zUDNVZ2RXcDI4b2xQQVEwSnMydVdvaWUzZTJUZ2JsT2FvRWRVZw?oc=5"
+          },
+          {
+            "title": "Here's Why We Think Great Eastern Shipping (NSE:GESHIP) Is Well Worth Watching - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Fri, 04 Sep 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZTUtRnZkMy1RZ2E4TDNGdlFiaHlOcDhIQV96bXFHa0paMTA5VmZLNzVJZDkzclJ0TjliSG9YWDJKMGg4RTB6Mk03aWcweGlPV3F6LTRYXzllaWlJc0NGejMyR05RV2Zwb3h3bWlLR0dya3l2eVRYM1hQYWZCaUdvbmJuWWtUanRkT3RMdDBPeFRjQ2JoWF9yRHdKbk1EX2RPclg0NURxb2ZDakNzSjdkUHV1aDJZcUNuSUdwbFpVLThtanUzT0ZGM3NjcTJzaENsVGRVOVR1Rnd0TmkxUmo00gHkAUFVX3lxTE96MnY4NGJsN0p4Q0xRREVUWXd1b2QySG83Z0E5N0VIRUNDS1BWVkNBdlcyVHpvQ0xUd1NEbmMxTnFVcER4UjZiM0ZJeXpNbG42elBtR3BuMlJ0WE5PbnNlWjJScC1rUEM5TnhzNC1GLVlzNlgtUk5VYkh6ZVNTLUdYcXlycUptbm9zY3pOaTVhTWdXc1gtcVB4bmVFU2hYX0FUMjlCMDVmcHdmWlJFSkpBVElvSjFETXEwVzk3WVdaYk5Ba1dXUlJuT0N4eFFTUEZ6Qm5fRTVTTGF3LXhkRWhtUEVuRw?oc=5"
           },
           {
             "title": "The Great Eastern Shipping Company Share Price Target 2026: Rs 1,700 Analyst Forecast - Univest",
@@ -1118,33 +1107,33 @@
       },
       "fundamentals": {
         "symbol": "GESHIP",
-        "market_cap_cr": 21559.0,
-        "trailing_pe": 5.4454613,
-        "forward_pe": 6.8321414,
-        "price_to_book": 1.221783,
+        "market_cap_cr": 21014.0,
+        "trailing_pe": 5.307648,
+        "forward_pe": 6.6592345,
+        "price_to_book": 1.1908623,
         "roe_pct": 25.97,
         "debt_to_equity": 4.399,
         "revenue_growth_pct": 46.9,
         "earnings_growth_pct": 118.8,
         "operating_margin_pct": 44.93,
         "profit_margin_pct": 65.26,
-        "promoter_holding_pct": 33.51,
-        "institutional_holding_pct": 26.15,
-        "dividend_yield_pct": 3.48,
+        "promoter_holding_pct": 33.62,
+        "institutional_holding_pct": 26.24,
+        "dividend_yield_pct": 3.55,
         "current_ratio": 8.154,
         "beta": 0.378,
         "target_mean": 2016.3334,
         "target_low": 1991.0,
         "target_high": 2063.0,
         "analyst_count": 3,
-        "current_price": 1624.0,
+        "current_price": 1582.9,
         "business_summary": "The Great Eastern Shipping Company Limited, through its subsidiaries, engages in the shipping and offshore businesses in India and internationally. The company is involved in the transportation of crude oil, petroleum products, gas, and dry bulk commodities. It also operates a fleet of 40 vessels comprising 26 tankers, including 5 crude carriers, 17 product carriers, and 4 LPG carriers; and 14 dry bulk carriers comprising 2 capesize, 9 kamsarmax, 2 supramax, and an ultramax with an aggregating 3.20 million dwt. In addition, the company offers offshore oilfield services, which include the ownership and/or operation of offshore supply vessels and mobile offshore drilling rigs. The Great Eastern Shipping Company Limited was incorporated in 1948 and is based in Mumbai, India."
       },
       "benchmark": {
         "industry": "Services",
         "peers": 13,
-        "trailing_pe": 27.37,
-        "price_to_book": 4.21,
+        "trailing_pe": 27.31,
+        "price_to_book": 4.2,
         "roe_pct": 14.98,
         "debt_to_equity": 20.96,
         "revenue_growth_pct": 19.8,
@@ -1154,8 +1143,8 @@
         "factors": [
           {
             "name": "Trailing P/E",
-            "value": "5.4",
-            "peer_value": "27.4",
+            "value": "5.3",
+            "peer_value": "27.3",
             "stance": "bull",
             "note": "Cheaper than the typical peer on trailing earnings."
           },
@@ -1196,14 +1185,14 @@
           }
         ],
         "bull_case": [
-          "Trailing P/E 5.4 vs sector 27.4. Cheaper than the typical peer on trailing earnings.",
+          "Trailing P/E 5.3 vs sector 27.3. Cheaper than the typical peer on trailing earnings.",
           "Price / Book 1.2 vs sector 4.2. Trades at a lower multiple of book value than peers.",
           "Return on Equity 26.0% vs sector 15.0%. Converts shareholder capital into profit better than peers.",
           "Debt / Equity 4.4 vs sector 21.0. Carries less leverage than peers, so less earnings risk if rates rise.",
           "Revenue growth (yoy) 46.9% vs sector 19.8%. Growing the top line faster than the sector.",
           "Net margin 65.3% vs sector 16.1%. Keeps more of every rupee of revenue than peers.",
           "Earnings grew 119% year on year, which is what has to keep happening for a re-rating to hold.",
-          "3 analysts publish a mean target of 2016, 24% above the current price."
+          "3 analysts publish a mean target of 2016, 27% above the current price."
         ],
         "bear_case": [],
         "invalidators": [
@@ -1216,7 +1205,7 @@
         "bull_count": 6,
         "bear_count": 0
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Great Eastern Shipping Co. Ltd. (GESHIP) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, -5.9% cumulative\n- Daily gains: 2026-12-10 -5.90%\n- Last close: Rs 1,624.00\n- Sector: Services\n- Median 20-day turnover: Rs 92.6 crore\n- Volume vs 20-day median: 1.2x\n- Distance from 52-week high: -5.9%\n- Return 1M / 3M / 1Y: 15.0% / 19.1% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -5.9%\n- Sector median over the same window: -1.6%\n- Excess vs sector: -4.3 pp\n- Broad market median: -0.8%\n\n### NSE filings in the window\n\n- 2026-12-07 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  The Great Eastern Shipping Company Limited has informed the Exchange about Copy of Newspaper Publication\n\n### Recent headlines (unverified, from Google News)\n\n- Great Eastern Shipping (NSEI:GESHIP) Stock Forecast & Analyst Predictions - Simply Wall St\n- Great Eastern Shipping shares surge nearly 4% as board approves buyback of up to ₹900 crore; key details - Upstox\n- Great Eastern Shipping Company Ltd. Share Price Live Today - CNBC TV18\n- Here's Why We Think Great Eastern Shipping (NSE:GESHIP) Is Well Worth Watching - Simply Wall St\n- GE Shipping, Manyavar, KEI Industries, Ather Energy shares surge amid spike in volumes; check full list - Upstox\n- The Great Eastern Shipping Company Share Price Target 2026: Rs 1,700 Analyst Forecast - Univest\n\n## Fundamentals\n\n- Market cap: Rs 21,559 crore\n- Trailing P/E: 5.4454613\n- Forward P/E: 6.8321414\n- Price/Book: 1.221783\n- Return on equity: 25.97%\n- Debt/Equity: 4.399\n- Revenue growth (yoy): 46.9%\n- Earnings growth (yoy): 118.8%\n- Operating margin: 44.93%\n- Net margin: 65.26%\n- Promoter holding: 33.51%\n- Institutional holding: 26.15%\n- Dividend yield: 3.48%\n- Analyst count: 3\n- Mean target price: 2016.3334\n\n### Sector medians (Services, 13 Nifty 500 peers)\n\n- Trailing P/E: 27.37\n- Price/Book: 4.21\n- Return on equity: 14.98%\n- Debt/Equity: 20.96\n- Revenue growth: 19.8%\n- Net margin: 16.07%\n\n### Data my engine could not get\n\n- Only 3 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Great Eastern Shipping Co. Ltd. (GESHIP) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, -5.9% cumulative\n- Daily gains: 2026-12-10 -5.90%\n- Last close: Rs 1,624.00\n- Sector: Services\n- Median 20-day turnover: Rs 92.6 crore\n- Volume vs 20-day median: 1.2x\n- Distance from 52-week high: -5.9%\n- Return 1M / 3M / 1Y: 15.0% / 19.1% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -5.9%\n- Sector median over the same window: -1.5%\n- Excess vs sector: -4.4 pp\n- Broad market median: -0.7%\n\n### NSE filings in the window\n\n- 2026-12-11 [neutral] Closure of Buy Back - Routine or administrative disclosure\n  The Great Eastern Shipping Company Limited has informed the Exchange regarding Closure of Buy Back with effect from December 11, 2026\n- 2026-12-07 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  The Great Eastern Shipping Company Limited has informed the Exchange about Copy of Newspaper Publication\n\n### Recent headlines (unverified, from Google News)\n\n- Great Eastern Shipping (NSEI:GESHIP) Stock Forecast & Analyst Predictions - Simply Wall St\n- Great Eastern Shipping shares surge nearly 4% as board approves buyback of up to ₹900 crore; key details - Upstox\n- Great Eastern Shipping Company Ltd. Share Price Live Today - CNBC TV18\n- GE Shipping, Manyavar, KEI Industries, Ather Energy shares surge amid spike in volumes; check full list - Upstox\n- Here's Why We Think Great Eastern Shipping (NSE:GESHIP) Is Well Worth Watching - Simply Wall St\n- The Great Eastern Shipping Company Share Price Target 2026: Rs 1,700 Analyst Forecast - Univest\n\n## Fundamentals\n\n- Market cap: Rs 21,014 crore\n- Trailing P/E: 5.307648\n- Forward P/E: 6.6592345\n- Price/Book: 1.1908623\n- Return on equity: 25.97%\n- Debt/Equity: 4.399\n- Revenue growth (yoy): 46.9%\n- Earnings growth (yoy): 118.8%\n- Operating margin: 44.93%\n- Net margin: 65.26%\n- Promoter holding: 33.62%\n- Institutional holding: 26.24%\n- Dividend yield: 3.55%\n- Analyst count: 3\n- Mean target price: 2016.3334\n\n### Sector medians (Services, 13 Nifty 500 peers)\n\n- Trailing P/E: 27.31\n- Price/Book: 4.2\n- Return on equity: 14.98%\n- Debt/Equity: 20.96\n- Revenue growth: 19.8%\n- Net margin: 16.07%\n\n### Data my engine could not get\n\n- Only 3 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     },
     {
       "symbol": "JSWINFRA",
@@ -1249,17 +1238,17 @@
         "headline": "Company-specific, but nothing disclosed to explain it",
         "explanation": [
           "The stock fell -5.6% over the session 2026-12-10.",
-          "Its sector (Services) moved -1.6% over the same window, with 17% of its 12 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 326 Nifty 500 names) moved -0.8% over the window, with 30% advancing on the last session.",
-          "The stock lagged its sector by 4.0 percentage points, yet filed no disclosure in the window that would account for it.",
+          "Its sector (Services) moved -1.5% over the same window, with 14% of its 14 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved -0.7% over the window, with 29% advancing on the last session.",
+          "The stock lagged its sector by 4.1 percentage points, yet filed no disclosure in the window that would account for it.",
           "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
           "Volume ran 4.3x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
         ],
         "stock_streak_pct": -5.59,
-        "sector_streak_pct": -1.63,
-        "market_streak_pct": -0.75,
-        "excess_vs_sector_pct": -3.96,
-        "sector_breadth_pct": 17.0,
+        "sector_streak_pct": -1.51,
+        "market_streak_pct": -0.7,
+        "excess_vs_sector_pct": -4.08,
+        "sector_breadth_pct": 14.0,
         "volume_ratio": 4.34,
         "cautions": [],
         "filings": [
@@ -1286,14 +1275,8 @@
           {
             "title": "JSWINFRA Share Price Today - JSW Infrastructure on NSE/BSE - scanx.trade",
             "source": "scanx.trade",
-            "published": "Thu, 10 Dec 2026 03:50:26 GMT",
+            "published": "Thu, 10 Dec 2026 06:37:15 GMT",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ROHRVWUZDaWNsWm5ORWJ5eUVKbktoWXpxcWV3OE04ZHJIeU16c19LZmRPNVNKdHVYcjFFamIxLUJqalYxRXVNSmxKajRqc3BiRFE?oc=5"
-          },
-          {
-            "title": "JSW Infrastructure (NSEI:JSWINFRA) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFZxS3pScjdEbVk4MjhQcXhNZzhGbzduQkgtdVFQNERuc25vUzJxcUlqUklFUF9wSDM4R3lmTmhUV2dBWi1aNzNwRGtkWENJdkpoUDNmM2dRLWwtcnlqdlg3eHE3SVA0QkIxcEZCUmdMQzVoYVpfVXJNVy1yT09USGlnMnZLeDdhcmZjMXE0YW5jdldhQjhV?oc=5"
           },
           {
             "title": "JSWINFRA Forecast — Price Target — Prediction for 2027 - TradingView",
@@ -1302,31 +1285,37 @@
             "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wVHhQdHpZTG9rLWNZVHZYRnZJRFAzLTlwM08yOFRVRl9vcjEtbkxKWjNoZnEyQ0tnOTNoNm1fRzlEUEZldndGS3ZzTzBuMENZYnR2SE11RDdvbTFOY01KX2NVX2FidzVjbFo1ZXNtMEFELVo5V2NIbmpBcw?oc=5"
           },
           {
-            "title": "JSW Infrastructure Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
-            "source": "Kotak Neo",
-            "published": "Sat, 17 Jan 2026 15:23:52 GMT",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ST0pZcGR3SXJsTUhHTWFESk5nOXU0cWRBZGFmMUJsNkUzNmExMmtCUkVJcklUeVJDSXdYUklfOHpkNVJqUDROR0p1NTFpZkh1dTRIY0VfUEVtSEZFcFJKaGhGdm9xcTNTSmxhWlN4RFM?oc=5"
-          },
-          {
             "title": "JSW Infrastructure Shares Gain Nearly 4% After QIP Launch at 7% Discount to Market Price - HDFC Sky",
             "source": "HDFC Sky",
             "published": "Tue, 23 Jun 2026 07:00:00 GMT",
             "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc1VnVi1wT3NuNHgtV1R3ZlVqa21ZTEJOYVVLUl9jTzZ1VkxjS3BmUUNjSGM4NmtpWTdKTHNvNTBlY0YxNElybGphamJwZ2hiSXpLaUNyR2J4QmpZMHR1aE8waTRpVFd0a3BxOXR5dEttUFlSMGNlc1RyeEJ5X1Uyb3lSQjRYM05uZmd3WXZONA?oc=5"
           },
           {
-            "title": "JSW Infra stocks rally 5% on reports of Rs 6,000-crore QIP fundraise - Moneycontrol.com",
-            "source": "Moneycontrol.com",
-            "published": "Fri, 12 Jun 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ3ZtNmYxYnNHZkFBQ0VuMmtyS2RKVlVsUk9qWkVMSjFHekdyUFoybHp4cHhXSl9nOS1LZURYZ1A5NWdNNEUzZTJEVzBQWW5vUzZscGFUSjNDTi0zWGlRN3JsRWlZYXc3WVRBbjdXdFhqd1VHcWp0eFJ5WVlrLVlfc0tLZTMtejA5bTdDbl9tLURnaGVXajBBYWJNQzBxeExtUmRfeXFhdXpvQlNKQmlBVWtCdjhXRmxnSUZ4emFialJkdUZXV2xOdzYwNUTSAdIBQVVfeXFMTVFETDFwOTRSUWw0NVNHVnhjaENDRmNidzgtdXN3ZEtoekROV0NEN0JDNmwwV2hYWEpfenFRWU02NU5lZGdhT21FRkhqQWZtT1FmRTB4bXRvek05aFRJTjg4S2tvU2l1NFp0ZGY4RXBaenEzeTBCdEl4dkJydW1iTkFpWWVkNnB1ZE9KTDBYOXpjMlFXVUZVVTE3QlpmN3k5aEtqWUp6VEtOT0I1aFhMQXNINmIwRUZZRUZLTEVXUlFjOWtHdy0wcy1YR25IWmtVSFdR?oc=5"
+            "title": "JSW Infrastructure Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
+            "source": "Kotak Neo",
+            "published": "Sat, 17 Jan 2026 15:23:52 GMT",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ST0pZcGR3SXJsTUhHTWFESk5nOXU0cWRBZGFmMUJsNkUzNmExMmtCUkVJcklUeVJDSXdYUklfOHpkNVJqUDROR0p1NTFpZkh1dTRIY0VfUEVtSEZFcFJKaGhGdm9xcTNTSmxhWlN4RFM?oc=5"
+          },
+          {
+            "title": "JSW Infrastructure Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+            "source": "NDTV Profit",
+            "published": "Wed, 20 May 2026 17:14:22 GMT",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTElCeFphcTFIUkVHZzNySGg4Q3dLN0wyLUhyQVAyWDlTZ254SjlTNjJ6dzJmTFMxM0dUczA2cWg0a25rNU9yS1RLckllZGR3SHR6SGpZYmpWM002U3QtRHJYdldXUXIwNWhNQ0Y4TTBmektONlJERGdQMDVoelp1NUZaRQ?oc=5"
+          },
+          {
+            "title": "JSW Infrastructure's (NSE:JSWINFRA) Profits May Not Reveal Underlying Issues - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Mon, 06 Jul 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT0dQOVJyQjdfZFZTcG1kR2FhYlY4ZlVmMnV3N18zMVpoai1zMUg4VFVrc1B3eXJ3dWtTUkMtaHI4ekQ4MUxySFlzTkFiTk1OdS1INV9nMkU3X1JhV0hGTktUZXRwVWd0dTYzV3dkcURpOGwzTHFmSnVQMDNQZFJ1dnhMaDRsWEpDTkZOSUpWSUJJSFV6c3BTemRkTERFanNyam5qb1RFQU9pT29NX2hfUlgtRW05MW1VVjdkVHJiQ09FLUdza1U0N0tZYmRPc3l0RVU1ZVVmUk5zak43eGd2N1hHX3p5Z9IB6wFBVV95cUxNRzZiQzM3LUduWTc5cEdEeU5CSWNYckoyZFgyUW9NTmhETjJFY1F4eEVZRUU5OTZRWTZVTy1KOTVBTVlNMm9MSnExUlB6cF8ycmZUckw4bGpFaWR6d2ItbUp3TTFVVlJuVkRpMU1ud0hLMUstTnBDbEpRRHlYQk9LQi1ZMmpaLUhjbzVHZmxhS1loNmxjblNfMWRuZFhBMzhqcTlOX2VadEZ1RTBjd2RIcjFlWGlQdXExRGs0ajBYMmRiU3RxdjkzLU56T2djc085Sm1rMlQ3Q0p4MjVwTzlFS09fWENVWkJNRldZ?oc=5"
           }
         ]
       },
       "fundamentals": {
         "symbol": "JSWINFRA",
-        "market_cap_cr": 76552.0,
-        "trailing_pe": 48.397057,
-        "forward_pe": 30.070145,
-        "price_to_book": 4.3043804,
+        "market_cap_cr": 77192.0,
+        "trailing_pe": 49.382442,
+        "forward_pe": 30.321415,
+        "price_to_book": 4.3403482,
         "roe_pct": 9.88,
         "debt_to_equity": 44.645,
         "revenue_growth_pct": 17.0,
@@ -1334,22 +1323,22 @@
         "operating_margin_pct": 36.32,
         "profit_margin_pct": 24.85,
         "promoter_holding_pct": 74.06,
-        "institutional_holding_pct": 16.32,
-        "dividend_yield_pct": 0.26,
+        "institutional_holding_pct": 16.37,
+        "dividend_yield_pct": 0.27,
         "current_ratio": 4.526,
         "beta": 0.578,
-        "target_mean": 373.88235,
+        "target_mean": 375.35294,
         "target_low": 280.0,
         "target_high": 430.0,
         "analyst_count": 17,
-        "current_price": 329.1,
+        "current_price": 331.85,
         "business_summary": "JSW Infrastructure Limited, an infrastructure development company, operates commercial ports in India and internationally. It operates in two segments, Port Operations and Logistic Operation. The company's activities include developing, operating, and maintaining port services; ports related infrastructure development activities; and developing infrastructure projects. It also provides terminal-related, cargo handling, storage, logistics, transportation, and other value-added services. In addition, the company develops and operates ports and port terminals. JSW Infrastructure Limited was formerly known as JSW Infrastructure & Logistics Limited and changed its name to JSW Infrastructure Limited in March 2008. The company was founded in 1999 and is based in Mumbai, India. JSW Infrastructure Limited is a subsidiary of Sajjan Jindal Family Trust."
       },
       "benchmark": {
         "industry": "Services",
         "peers": 13,
-        "trailing_pe": 25.93,
-        "price_to_book": 3.86,
+        "trailing_pe": 25.58,
+        "price_to_book": 3.88,
         "roe_pct": 15.59,
         "debt_to_equity": 16.21,
         "revenue_growth_pct": 22.2,
@@ -1359,8 +1348,8 @@
         "factors": [
           {
             "name": "Trailing P/E",
-            "value": "48.4",
-            "peer_value": "25.9",
+            "value": "49.4",
+            "peer_value": "25.6",
             "stance": "bear",
             "note": "More expensive than the typical peer, so more of the growth is already priced in."
           },
@@ -1403,10 +1392,10 @@
         "bull_case": [
           "Net margin 24.9% vs sector 16.1%. Keeps more of every rupee of revenue than peers.",
           "Promoters hold 74%, so their interests stay tied to the share price.",
-          "17 analysts publish a mean target of 374, 14% above the current price."
+          "17 analysts publish a mean target of 375, 13% above the current price."
         ],
         "bear_case": [
-          "Trailing P/E 48.4 vs sector 25.9. More expensive than the typical peer, so more of the growth is already priced in.",
+          "Trailing P/E 49.4 vs sector 25.6. More expensive than the typical peer, so more of the growth is already priced in.",
           "Price / Book 4.3 vs sector 3.9. Trades at a premium to peer book value.",
           "Return on Equity 9.9% vs sector 15.6%. Earns less on shareholder capital than peers do.",
           "Debt / Equity 44.6 vs sector 16.2. More leveraged than peers, which amplifies any downturn.",
@@ -1422,7 +1411,7 @@
         "bull_count": 1,
         "bear_count": 5
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged JSW Infrastructure Ltd. (JSWINFRA) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, -5.6% cumulative\n- Daily gains: 2026-12-10 -5.59%\n- Last close: Rs 329.10\n- Sector: Services\n- Median 20-day turnover: Rs 61.6 crore\n- Volume vs 20-day median: 4.34x\n- Distance from 52-week high: -10.5%\n- Return 1M / 3M / 1Y: -3.0% / -0.5% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -5.6%\n- Sector median over the same window: -1.6%\n- Excess vs sector: -4.0 pp\n- Broad market median: -0.8%\n\n### NSE filings in the window\n\n- 2026-12-09 [neutral] Arrangements for strategic, technical, manufacturing, or marketing tie up - Routine or administrative disclosure\n  JSW Infrastructure Limited has informed the Exchange about Arrangements for strategic, technical, manufacturing, or marketing tie up\n- 2026-12-09 [neutral] Bagging/Receiving of orders/contracts - Routine or administrative disclosure\n  JSW Infrastructure Limited has informed the Exchange about Bagging/Receiving of orders/contracts\n\n### Recent headlines (unverified, from Google News)\n\n- JSWINFRA Share Price Today - JSW Infrastructure on NSE/BSE - scanx.trade\n- JSW Infrastructure (NSEI:JSWINFRA) Stock Forecast & Analyst Predictions - Simply Wall St\n- JSWINFRA Forecast — Price Target — Prediction for 2027 - TradingView\n- JSW Infrastructure Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo\n- JSW Infrastructure Shares Gain Nearly 4% After QIP Launch at 7% Discount to Market Price - HDFC Sky\n- JSW Infra stocks rally 5% on reports of Rs 6,000-crore QIP fundraise - Moneycontrol.com\n\n## Fundamentals\n\n- Market cap: Rs 76,552 crore\n- Trailing P/E: 48.397057\n- Forward P/E: 30.070145\n- Price/Book: 4.3043804\n- Return on equity: 9.88%\n- Debt/Equity: 44.645\n- Revenue growth (yoy): 17.0%\n- Earnings growth (yoy): -21.5%\n- Operating margin: 36.32%\n- Net margin: 24.85%\n- Promoter holding: 74.06%\n- Institutional holding: 16.32%\n- Dividend yield: 0.26%\n- Analyst count: 17\n- Mean target price: 373.88235\n\n### Sector medians (Services, 13 Nifty 500 peers)\n\n- Trailing P/E: 25.93\n- Price/Book: 3.86\n- Return on equity: 15.59%\n- Debt/Equity: 16.21\n- Revenue growth: 22.2%\n- Net margin: 16.07%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged JSW Infrastructure Ltd. (JSWINFRA) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, -5.6% cumulative\n- Daily gains: 2026-12-10 -5.59%\n- Last close: Rs 329.10\n- Sector: Services\n- Median 20-day turnover: Rs 61.6 crore\n- Volume vs 20-day median: 4.34x\n- Distance from 52-week high: -10.5%\n- Return 1M / 3M / 1Y: -3.0% / -0.5% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -5.6%\n- Sector median over the same window: -1.5%\n- Excess vs sector: -4.1 pp\n- Broad market median: -0.7%\n\n### NSE filings in the window\n\n- 2026-12-09 [neutral] Arrangements for strategic, technical, manufacturing, or marketing tie up - Routine or administrative disclosure\n  JSW Infrastructure Limited has informed the Exchange about Arrangements for strategic, technical, manufacturing, or marketing tie up\n- 2026-12-09 [neutral] Bagging/Receiving of orders/contracts - Routine or administrative disclosure\n  JSW Infrastructure Limited has informed the Exchange about Bagging/Receiving of orders/contracts\n\n### Recent headlines (unverified, from Google News)\n\n- JSWINFRA Share Price Today - JSW Infrastructure on NSE/BSE - scanx.trade\n- JSWINFRA Forecast — Price Target — Prediction for 2027 - TradingView\n- JSW Infrastructure Shares Gain Nearly 4% After QIP Launch at 7% Discount to Market Price - HDFC Sky\n- JSW Infrastructure Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo\n- JSW Infrastructure Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- JSW Infrastructure's (NSE:JSWINFRA) Profits May Not Reveal Underlying Issues - Simply Wall St\n\n## Fundamentals\n\n- Market cap: Rs 77,192 crore\n- Trailing P/E: 49.382442\n- Forward P/E: 30.321415\n- Price/Book: 4.3403482\n- Return on equity: 9.88%\n- Debt/Equity: 44.645\n- Revenue growth (yoy): 17.0%\n- Earnings growth (yoy): -21.5%\n- Operating margin: 36.32%\n- Net margin: 24.85%\n- Promoter holding: 74.06%\n- Institutional holding: 16.37%\n- Dividend yield: 0.27%\n- Analyst count: 17\n- Mean target price: 375.35294\n\n### Sector medians (Services, 13 Nifty 500 peers)\n\n- Trailing P/E: 25.58\n- Price/Book: 3.88\n- Return on equity: 15.59%\n- Debt/Equity: 16.21\n- Revenue growth: 22.2%\n- Net margin: 16.07%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     },
     {
       "symbol": "BSOFT",
@@ -1455,20 +1444,38 @@
         "headline": "Company-specific, but nothing disclosed to explain it",
         "explanation": [
           "The stock fell -5.1% over the session 2026-12-10.",
-          "Its sector (Information Technology) moved -2.0% over the same window, with 12% of its 16 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 326 Nifty 500 names) moved -0.8% over the window, with 30% advancing on the last session.",
+          "Its sector (Information Technology) moved -2.1% over the same window, with 8% of its 25 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 499 Nifty 500 names) moved -0.7% over the window, with 29% advancing on the last session.",
           "The stock lagged its sector by 3.0 percentage points, yet filed no disclosure in the window that would account for it.",
           "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
           "Volume ran 4.1x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
         ],
         "stock_streak_pct": -5.07,
-        "sector_streak_pct": -2.04,
-        "market_streak_pct": -0.75,
-        "excess_vs_sector_pct": -3.03,
-        "sector_breadth_pct": 12.0,
+        "sector_streak_pct": -2.06,
+        "market_streak_pct": -0.7,
+        "excess_vs_sector_pct": -3.01,
+        "sector_breadth_pct": 8.0,
         "volume_ratio": 4.09,
         "cautions": [],
         "filings": [
+          {
+            "date": "2026-12-11",
+            "time": "14:09",
+            "category": "Copy of Newspaper Publication",
+            "summary": "BIRLASOFT LIMITED has informed the Exchange about Copy of Newspaper Publication - Notice of transfer of equity shares to the Investor Education and Protection Fund ( IEPF ).",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/BSOFT_11122026140613_SEIntimationNPnoticeIEPF.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "13:59",
+            "category": "ESOP/ESOS/ESPS",
+            "summary": "BIRLASOFT LIMITED has informed the Exchange regarding Grant of options under the  Birlasoft Share Incentive Plan 2022.",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/BSOFT_11122026135821_SEIntimation.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
           {
             "date": "2026-12-08",
             "time": "17:03",
@@ -1493,12 +1500,6 @@
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TalhPZnNLUWRqdEItbWh6ZkdFX3k3ckY3WFJ6cWMxck1VRzE4Q3Qwa0tydElOVlFxd2FGTm1ET3lSeHE3d1E0SGxza3ZHblFLQThUYjdWOG9zNWFHY3hGZ2lyb2N0c0dRMUZQT1Y0aWRrQjVjWktj?oc=5"
           },
           {
-            "title": "Birlasoft Ltd. Share Price Today - Birlasoft Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-            "source": "CNBC TV18",
-            "published": "Sat, 03 Jan 2026 15:39:37 GMT",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MNEtZd0tTNER1d1ZqY2tURThGanIwb0pzRi1uVE1IV3UxUHpjRzFyQlVuWjZFelRpSGhhdzJOVVFnN2sxdnBBTXU2LVN1ZllhbXc3RThRdWRvRmxmSGFFLXZmVkNzaWVpck5Db1dnLTIweGZUZ1EzMmdOZw?oc=5"
-          },
-          {
             "title": "Birlasoft Limited (NSE:BSOFT) Looks Like A Good Stock, And It's Going Ex-Dividend Soon - Webull",
             "source": "Webull",
             "published": "Sun, 05 Jul 2026 07:00:00 GMT",
@@ -1515,15 +1516,21 @@
             "source": "Value Research",
             "published": "Fri, 25 Mar 2022 08:26:40 GMT",
             "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EMFhWOXd4T1dlc3VnVGpIMUo0alhzc25MREpRSUZfVnJuM043ODFQNUpOOFJnX0xfM1djdVVyTjJ3RFVUQWw2bW9zWVBZVlNYMHpsZmF5TmpPOUduVFBPTHpfeEpWUkRsdmNLMWs1Z3M?oc=5"
+          },
+          {
+            "title": "Birlasoft Ltd. (BSOFT) Share Price Rises 5.29% Amid Mid Cap Rally - Univest",
+            "source": "Univest",
+            "published": "Mon, 03 Aug 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoTzJVd3B2REswUU1NemNxTWF3Sm1INU9WMGZ5NUFIX1hHWUpDekJlOUExWlBhUlF6V0M2OUpWbUNQeDFqb19kdHZJc2JZWHcwd0hjcFNNdXpLejNibUdtb0xjTlNwNThnUDlVVHFQQTR3b0JZ?oc=5"
           }
         ]
       },
       "fundamentals": {
         "symbol": "BSOFT",
-        "market_cap_cr": 8250.0,
-        "trailing_pe": 13.035793,
-        "forward_pe": 11.9944935,
-        "price_to_book": 1.9031522,
+        "market_cap_cr": 8098.0,
+        "trailing_pe": 13.473708,
+        "forward_pe": 11.7729,
+        "price_to_book": 1.8679922,
         "roe_pct": 15.29,
         "debt_to_equity": 3.903,
         "revenue_growth_pct": 6.6,
@@ -1532,21 +1539,21 @@
         "profit_margin_pct": 11.22,
         "promoter_holding_pct": 40.9,
         "institutional_holding_pct": 26.83,
-        "dividend_yield_pct": 2.33,
+        "dividend_yield_pct": 2.37,
         "current_ratio": 4.746,
         "beta": 0.327,
         "target_mean": 353.14285,
         "target_low": 255.0,
         "target_high": 420.0,
         "analyst_count": 14,
-        "current_price": 295.0,
+        "current_price": 289.55,
         "business_summary": "Birlasoft Limited provides software development and global IT consulting services in India, the Americas, Europe, the United Kingdom, and internationally. The company operates through Manufacturing; Banking, Financial Services and Insurance; Energy and Utilities; and Life Sciences segments. It offers digital solutions, including data analytics, connected products, intelligent automation, cloud, customer experience, enterprise integration, and generative AI; and enterprise technologies and services, such as customer relationship management, manufacturing execution systems, product lifecycle management, supply chain management, IT transformation, applications management, testing, and environmental, social and governance through Oracle and JD Edwards, SAP, Infor, Microsoft, and PTC, AWS, and google cloud technologies. The company also offers solutions, such as intelliBridge, a one-stop-shop platform for channel partners to provide information on the OEMs/products; Birlasoft LynX, a GenAI-powered test automation platform; intelliOpen, an intelligent system for contactless screening of people, social distancing monitoring, and contact tracing; intelliAsset, a platform for asset visualization, analytics, and actions; TruView CLM, a cloud based contract lifecycle management solution; TruServ FSM, a cloud based touchless automation solution for field services; TruLens, a tool that provides insights into the existing Salesforce implementation; iLink, a PLM adapter for ERP systems; Akoya, an engineering analytics solution; Supplier Risk Radar, an AI-powered preventive risk mitigation solution; and Intelligent Document Intake. In addition, it offers cloud and infrastructure services, such as one cloud, service integration, anywhere workplace, and cyber security. The company was incorporated in 1990 and is based in Pune, India."
       },
       "benchmark": {
         "industry": "Information Technology",
         "peers": 24,
-        "trailing_pe": 29.2,
-        "price_to_book": 5.21,
+        "trailing_pe": 29.17,
+        "price_to_book": 5.13,
         "roe_pct": 19.91,
         "debt_to_equity": 8.93,
         "revenue_growth_pct": 15.3,
@@ -1556,7 +1563,7 @@
         "factors": [
           {
             "name": "Trailing P/E",
-            "value": "13.0",
+            "value": "13.5",
             "peer_value": "29.2",
             "stance": "bull",
             "note": "Cheaper than the typical peer on trailing earnings."
@@ -1564,7 +1571,7 @@
           {
             "name": "Price / Book",
             "value": "1.9",
-            "peer_value": "5.2",
+            "peer_value": "5.1",
             "stance": "bull",
             "note": "Trades at a lower multiple of book value than peers."
           },
@@ -1598,11 +1605,11 @@
           }
         ],
         "bull_case": [
-          "Trailing P/E 13.0 vs sector 29.2. Cheaper than the typical peer on trailing earnings.",
-          "Price / Book 1.9 vs sector 5.2. Trades at a lower multiple of book value than peers.",
+          "Trailing P/E 13.5 vs sector 29.2. Cheaper than the typical peer on trailing earnings.",
+          "Price / Book 1.9 vs sector 5.1. Trades at a lower multiple of book value than peers.",
           "Debt / Equity 3.9 vs sector 8.9. Carries less leverage than peers, so less earnings risk if rates rise.",
           "Earnings grew 37% year on year, which is what has to keep happening for a re-rating to hold.",
-          "14 analysts publish a mean target of 353, 20% above the current price.",
+          "14 analysts publish a mean target of 353, 22% above the current price.",
           "Still 35% below its 52-week high, leaving recovery room if the business itself is intact."
         ],
         "bear_case": [
@@ -1617,7 +1624,7 @@
         "bull_count": 3,
         "bear_count": 2
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Birlasoft Ltd. (BSOFT) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, -5.1% cumulative\n- Daily gains: 2026-12-10 -5.07%\n- Last close: Rs 295.00\n- Sector: Information Technology\n- Median 20-day turnover: Rs 47.7 crore\n- Volume vs 20-day median: 4.09x\n- Distance from 52-week high: -35.1%\n- Return 1M / 3M / 1Y: -11.2% / 5.4% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -5.1%\n- Sector median over the same window: -2.0%\n- Excess vs sector: -3.0 pp\n- Broad market median: -0.8%\n\n### NSE filings in the window\n\n- 2026-12-08 [neutral] General Updates - Routine or administrative disclosure\n  BIRLASOFT LIMITED has informed the Exchange about Intimation under Regulation 30(5) of the SEBI (LODR) Regulations, 2015\n\n### Recent headlines (unverified, from Google News)\n\n- Birlasoft (NSEI:BSOFT) Stock Forecast & Analyst Predictions - Simply Wall St\n- BSOFT Forecast — Price Target — Prediction for 2027 - TradingView\n- Birlasoft Ltd. Share Price Today - Birlasoft Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- Birlasoft Limited (NSE:BSOFT) Looks Like A Good Stock, And It's Going Ex-Dividend Soon - Webull\n- Birlasoft Ltd Share Price Today NSE/BSE Charts - Alice Blue\n- Birlasoft Ltd. Share Price Today | Birlasoft Live NSE/BSE - Value Research\n\n## Fundamentals\n\n- Market cap: Rs 8,250 crore\n- Trailing P/E: 13.035793\n- Forward P/E: 11.9944935\n- Price/Book: 1.9031522\n- Return on equity: 15.29%\n- Debt/Equity: 3.903\n- Revenue growth (yoy): 6.6%\n- Earnings growth (yoy): 36.8%\n- Operating margin: 15.45%\n- Net margin: 11.22%\n- Promoter holding: 40.9%\n- Institutional holding: 26.83%\n- Dividend yield: 2.33%\n- Analyst count: 14\n- Mean target price: 353.14285\n\n### Sector medians (Information Technology, 24 Nifty 500 peers)\n\n- Trailing P/E: 29.2\n- Price/Book: 5.21\n- Return on equity: 19.91%\n- Debt/Equity: 8.93\n- Revenue growth: 15.3%\n- Net margin: 11.56%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Birlasoft Ltd. (BSOFT) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-10 to 2026-12-10, -5.1% cumulative\n- Daily gains: 2026-12-10 -5.07%\n- Last close: Rs 295.00\n- Sector: Information Technology\n- Median 20-day turnover: Rs 47.7 crore\n- Volume vs 20-day median: 4.09x\n- Distance from 52-week high: -35.1%\n- Return 1M / 3M / 1Y: -11.2% / 5.4% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -5.1%\n- Sector median over the same window: -2.1%\n- Excess vs sector: -3.0 pp\n- Broad market median: -0.7%\n\n### NSE filings in the window\n\n- 2026-12-11 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  BIRLASOFT LIMITED has informed the Exchange about Copy of Newspaper Publication - Notice of transfer of equity shares to the Investor Education and Protection Fund ( IEPF ).\n- 2026-12-11 [neutral] ESOP/ESOS/ESPS - Routine or administrative disclosure\n  BIRLASOFT LIMITED has informed the Exchange regarding Grant of options under the  Birlasoft Share Incentive Plan 2022.\n- 2026-12-08 [neutral] General Updates - Routine or administrative disclosure\n  BIRLASOFT LIMITED has informed the Exchange about Intimation under Regulation 30(5) of the SEBI (LODR) Regulations, 2015\n\n### Recent headlines (unverified, from Google News)\n\n- Birlasoft (NSEI:BSOFT) Stock Forecast & Analyst Predictions - Simply Wall St\n- BSOFT Forecast — Price Target — Prediction for 2027 - TradingView\n- Birlasoft Limited (NSE:BSOFT) Looks Like A Good Stock, And It's Going Ex-Dividend Soon - Webull\n- Birlasoft Ltd Share Price Today NSE/BSE Charts - Alice Blue\n- Birlasoft Ltd. Share Price Today | Birlasoft Live NSE/BSE - Value Research\n- Birlasoft Ltd. (BSOFT) Share Price Rises 5.29% Amid Mid Cap Rally - Univest\n\n## Fundamentals\n\n- Market cap: Rs 8,098 crore\n- Trailing P/E: 13.473708\n- Forward P/E: 11.7729\n- Price/Book: 1.8679922\n- Return on equity: 15.29%\n- Debt/Equity: 3.903\n- Revenue growth (yoy): 6.6%\n- Earnings growth (yoy): 36.8%\n- Operating margin: 15.45%\n- Net margin: 11.22%\n- Promoter holding: 40.9%\n- Institutional holding: 26.83%\n- Dividend yield: 2.37%\n- Analyst count: 14\n- Mean target price: 353.14285\n\n### Sector medians (Information Technology, 24 Nifty 500 peers)\n\n- Trailing P/E: 29.17\n- Price/Book: 5.13\n- Return on equity: 19.91%\n- Debt/Equity: 8.93\n- Revenue growth: 15.3%\n- Net margin: 11.56%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     }
   ],
   "stats": {
@@ -1628,7 +1635,5 @@
     "losers": 3,
     "enriched": 1
   },
-  "new_alerts": [
-    "CGCL@2026-12-10"
-  ]
+  "new_alerts": []
 }
