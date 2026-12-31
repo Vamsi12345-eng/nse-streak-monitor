@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:39:00+05:30",
-  "session": "2026-12-29",
+  "generated_at": "2026-12-31T23:08:13+05:30",
+  "session": "2026-12-31",
   "config": {
     "daily_gain_pct": 3.0,
     "streak_days": 3,
@@ -12,675 +12,513 @@
     "max_lag_days": 5
   },
   "market": {
-    "median_day_pct": -0.38,
-    "median_streak_pct": -0.92,
-    "breadth_pct": 36.9,
-    "names": 499
+    "median_day_pct": 0.94,
+    "median_streak_pct": -0.59,
+    "breadth_pct": 70.6,
+    "names": 497
   },
   "sectors": [
     {
+      "industry": "Metals & Mining",
+      "median_day_pct": 2.09,
+      "median_streak_pct": -0.82,
+      "breadth_pct": 85.0,
+      "members": 20,
+      "reliable": true
+    },
+    {
+      "industry": "Realty",
+      "median_day_pct": 1.92,
+      "median_streak_pct": -0.29,
+      "breadth_pct": 81.8,
+      "members": 11,
+      "reliable": true
+    },
+    {
+      "industry": "Capital Goods",
+      "median_day_pct": 1.27,
+      "median_streak_pct": -1.22,
+      "breadth_pct": 69.1,
+      "members": 68,
+      "reliable": true
+    },
+    {
+      "industry": "Power",
+      "median_day_pct": 1.24,
+      "median_streak_pct": -0.81,
+      "breadth_pct": 68.4,
+      "members": 19,
+      "reliable": true
+    },
+    {
+      "industry": "Fast Moving Consumer Goods",
+      "median_day_pct": 1.19,
+      "median_streak_pct": -0.86,
+      "breadth_pct": 78.6,
+      "members": 28,
+      "reliable": true
+    },
+    {
+      "industry": "Consumer Services",
+      "median_day_pct": 1.09,
+      "median_streak_pct": 1.21,
+      "breadth_pct": 78.3,
+      "members": 23,
+      "reliable": true
+    },
+    {
+      "industry": "Information Technology",
+      "median_day_pct": 0.96,
+      "median_streak_pct": 1.06,
+      "breadth_pct": 72.0,
+      "members": 25,
+      "reliable": true
+    },
+    {
+      "industry": "Financial Services",
+      "median_day_pct": 0.93,
+      "median_streak_pct": -0.5,
+      "breadth_pct": 72.4,
+      "members": 98,
+      "reliable": true
+    },
+    {
+      "industry": "Construction",
+      "median_day_pct": 0.92,
+      "median_streak_pct": -2.06,
+      "breadth_pct": 92.3,
+      "members": 13,
+      "reliable": true
+    },
+    {
+      "industry": "Telecommunication",
+      "median_day_pct": 0.89,
+      "median_streak_pct": -2.98,
+      "breadth_pct": 90.9,
+      "members": 11,
+      "reliable": true
+    },
+    {
+      "industry": "Textiles",
+      "median_day_pct": 0.76,
+      "median_streak_pct": 0.42,
+      "breadth_pct": 60.0,
+      "members": 5,
+      "reliable": true
+    },
+    {
+      "industry": "Automobile and Auto Components",
+      "median_day_pct": 0.69,
+      "median_streak_pct": -0.27,
+      "breadth_pct": 70.7,
+      "members": 41,
+      "reliable": true
+    },
+    {
+      "industry": "Chemicals",
+      "median_day_pct": 0.61,
+      "median_streak_pct": -1.67,
+      "breadth_pct": 65.4,
+      "members": 26,
+      "reliable": true
+    },
+    {
+      "industry": "Consumer Durables",
+      "median_day_pct": 0.6,
+      "median_streak_pct": -1.74,
+      "breadth_pct": 56.2,
+      "members": 16,
+      "reliable": true
+    },
+    {
+      "industry": "Oil Gas & Consumable Fuels",
+      "median_day_pct": 0.55,
+      "median_streak_pct": 0.38,
+      "breadth_pct": 73.7,
+      "members": 19,
+      "reliable": true
+    },
+    {
+      "industry": "Services",
+      "median_day_pct": 0.52,
+      "median_streak_pct": -1.29,
+      "breadth_pct": 78.6,
+      "members": 14,
+      "reliable": true
+    },
+    {
+      "industry": "Healthcare",
+      "median_day_pct": 0.18,
+      "median_streak_pct": -0.25,
+      "breadth_pct": 52.3,
+      "members": 44,
+      "reliable": true
+    },
+    {
+      "industry": "Media Entertainment & Publication",
+      "median_day_pct": 0.05,
+      "median_streak_pct": -0.42,
+      "breadth_pct": 50.0,
+      "members": 4,
+      "reliable": false
+    },
+    {
       "industry": "Diversified",
-      "median_day_pct": 0.25,
+      "median_day_pct": 0.04,
       "median_streak_pct": -1.03,
       "breadth_pct": 100.0,
       "members": 1,
       "reliable": false
     },
     {
-      "industry": "Automobile and Auto Components",
-      "median_day_pct": -0.0,
-      "median_streak_pct": 0.24,
-      "breadth_pct": 47.5,
-      "members": 40,
-      "reliable": true
-    },
-    {
-      "industry": "Textiles",
-      "median_day_pct": 0.0,
-      "median_streak_pct": -1.46,
-      "breadth_pct": 40.0,
-      "members": 5,
-      "reliable": true
-    },
-    {
-      "industry": "Healthcare",
-      "median_day_pct": -0.13,
-      "median_streak_pct": -0.44,
-      "breadth_pct": 38.6,
-      "members": 44,
-      "reliable": true
-    },
-    {
-      "industry": "Consumer Services",
-      "median_day_pct": -0.2,
-      "median_streak_pct": -1.0,
-      "breadth_pct": 39.1,
-      "members": 23,
-      "reliable": true
-    },
-    {
-      "industry": "Consumer Durables",
-      "median_day_pct": -0.22,
-      "median_streak_pct": -0.69,
-      "breadth_pct": 25.0,
-      "members": 16,
-      "reliable": true
-    },
-    {
-      "industry": "Fast Moving Consumer Goods",
-      "median_day_pct": -0.28,
-      "median_streak_pct": -1.62,
-      "breadth_pct": 35.7,
-      "members": 28,
-      "reliable": true
-    },
-    {
-      "industry": "Information Technology",
-      "median_day_pct": -0.28,
-      "median_streak_pct": -2.07,
-      "breadth_pct": 32.0,
-      "members": 25,
-      "reliable": true
-    },
-    {
-      "industry": "Financial Services",
-      "median_day_pct": -0.38,
-      "median_streak_pct": -0.46,
-      "breadth_pct": 40.8,
-      "members": 98,
-      "reliable": true
-    },
-    {
-      "industry": "Services",
-      "median_day_pct": -0.42,
-      "median_streak_pct": -1.51,
-      "breadth_pct": 35.7,
-      "members": 14,
-      "reliable": true
-    },
-    {
-      "industry": "Power",
-      "median_day_pct": -0.46,
-      "median_streak_pct": -0.75,
-      "breadth_pct": 42.1,
-      "members": 19,
-      "reliable": true
-    },
-    {
-      "industry": "Oil Gas & Consumable Fuels",
-      "median_day_pct": -0.46,
-      "median_streak_pct": -0.73,
-      "breadth_pct": 42.1,
-      "members": 19,
-      "reliable": true
-    },
-    {
-      "industry": "Metals & Mining",
-      "median_day_pct": -0.46,
-      "median_streak_pct": -1.46,
-      "breadth_pct": 30.0,
-      "members": 20,
-      "reliable": true
-    },
-    {
-      "industry": "Telecommunication",
-      "median_day_pct": -0.52,
-      "median_streak_pct": -1.81,
-      "breadth_pct": 36.4,
-      "members": 11,
-      "reliable": true
-    },
-    {
-      "industry": "Chemicals",
-      "median_day_pct": -0.56,
-      "median_streak_pct": -1.21,
-      "breadth_pct": 34.6,
-      "members": 26,
-      "reliable": true
-    },
-    {
-      "industry": "Capital Goods",
-      "median_day_pct": -0.62,
-      "median_streak_pct": -1.11,
-      "breadth_pct": 37.7,
-      "members": 69,
-      "reliable": true
-    },
-    {
       "industry": "Construction Materials",
-      "median_day_pct": -0.65,
-      "median_streak_pct": -0.15,
-      "breadth_pct": 36.4,
+      "median_day_pct": 0.0,
+      "median_streak_pct": -1.35,
+      "breadth_pct": 45.5,
       "members": 11,
-      "reliable": true
-    },
-    {
-      "industry": "Media Entertainment & Publication",
-      "median_day_pct": -0.72,
-      "median_streak_pct": -3.29,
-      "breadth_pct": 0.0,
-      "members": 4,
-      "reliable": false
-    },
-    {
-      "industry": "Realty",
-      "median_day_pct": -0.87,
-      "median_streak_pct": -3.19,
-      "breadth_pct": 7.7,
-      "members": 13,
-      "reliable": true
-    },
-    {
-      "industry": "Construction",
-      "median_day_pct": -1.22,
-      "median_streak_pct": -2.33,
-      "breadth_pct": 23.1,
-      "members": 13,
       "reliable": true
     }
   ],
   "hits": [],
   "top_gainers": [
     {
-      "symbol": "EMAMILTD",
-      "name": "Emami Ltd.",
+      "symbol": "PATANJALI",
+      "name": "Patanjali Foods Ltd.",
       "industry": "Fast Moving Consumer Goods",
-      "isin": "INE548C01032",
-      "last_close": 432.8,
-      "cumulative_pct": 6.29,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
+      "isin": "INE619A01035",
+      "last_close": 254.0,
+      "cumulative_pct": 11.18,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
       "is_current": true,
-      "median_turnover_cr": 13.4,
-      "volume_ratio": 50.65,
-      "pct_from_52w_high": -16.1,
+      "median_turnover_cr": 323.6,
+      "volume_ratio": 4.72,
+      "pct_from_52w_high": -55.3,
       "returns": {
-        "m1": 4.5,
-        "m3": 12.2,
+        "m1": -36.3,
+        "m3": -34.8,
         "y1": null
       },
       "days": [
         {
-          "date": "2026-12-29",
-          "close": 432.79998779296875,
-          "gain_pct": 6.29,
-          "volume": 16641048
+          "date": "2026-12-31",
+          "close": 254.0,
+          "gain_pct": 11.18,
+          "volume": 44345144
         }
       ],
       "attribution": {
         "verdict": "unexplained",
         "headline": "Company-specific, but nothing disclosed to explain it",
         "explanation": [
-          "The stock gained +6.3% over the session 2026-12-29.",
-          "Its sector (Fast Moving Consumer Goods) moved -0.3% over the same window, with 36% of its 28 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 37% advancing on the last session.",
-          "The stock outpaced its sector by 6.6 percentage points, yet filed no disclosure in the window that would account for it.",
+          "The stock gained +11.2% over the session 2026-12-31.",
+          "Its sector (Fast Moving Consumer Goods) moved +1.2% over the same window, with 79% of its 28 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 497 Nifty 500 names) moved +0.9% over the window, with 71% advancing on the last session.",
+          "The stock outpaced its sector by 10.0 percentage points, yet filed no disclosure in the window that would account for it.",
           "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
-          "Volume ran 50.6x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
+          "Volume ran 4.7x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
         ],
-        "stock_streak_pct": 6.29,
-        "sector_streak_pct": -0.28,
-        "market_streak_pct": -0.38,
-        "excess_vs_sector_pct": 6.57,
-        "sector_breadth_pct": 36.0,
-        "volume_ratio": 50.65,
-        "cautions": [
-          "Thin liquidity - median daily turnover is only Rs 13 crore"
-        ],
-        "filings": [],
-        "headlines": [
-          {
-            "title": "Emami Limited (EMAMILTD.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-            "source": "Yahoo Finance Singapore",
-            "published": "Thu, 24 Dec 2026 10:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42WWxYSTlKaGV6ZEpYMEQ0X0RKdl83U3QzYUN6M1R3N09OREFrc09YTGg4Y0VnU2o5VGtaaTludU9wdTBwcy1zQXN2TkJYMTl3dDlqUVZwQ1MxLU0?oc=5"
-          },
-          {
-            "title": "Emami Limited Market Cap – NSE:EMAMILTD - TradingView",
-            "source": "TradingView",
-            "published": "Tue, 22 Dec 2026 23:20:57 GMT",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iTk4yalZzbnI3R0NVWVNfa1ctYWV1ZHlMMnVpRTFRN2Rva1Y5M0JfLVdJU2lBbldfTHZ2RkpkajdDZ1p1MTBqT0pzZTdKX0QwRExpdktnNzYyY2xMV05EY1pxSndpYkl3RmJxVjBUbjJJX2RXRmlyc21MTQ?oc=5"
-          },
-          {
-            "title": "Emami Limited (NSE:EMAMILTD) Stock Goes Ex-Dividend In Just Two Days - Webull",
-            "source": "Webull",
-            "published": "Mon, 09 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIcTFfekNVSVhqdi05b21YQmdmVmFZRVlONUNBMVd4TGdEY2xqaDVXN2FCazNGckRJVHVDQ0J1Y0dyQnIxekdlMG1MUkhZR0hZYlBVM3ZKTlk?oc=5"
-          },
-          {
-            "title": "Emami Q4 results: Net profit declines 12% to ₹143 crore, revenue falls 4% - Upstox",
-            "source": "Upstox",
-            "published": "Thu, 21 May 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2hQY1RBam5sX1lLdHFZbTc1TE1mWVNiRTNCdWpORDRaOWg4b095VU93ellKRjN1dzRhUjhKUEhSaXk3cDNyblJEQUtTb1ZIczVWVUVUR0FkVVdVU2ViV2FsODZvZ1ZnRzhxa3U5UEszNGFySzFnRGd6Z2Q5b1lUdTN2cnlSZk9fQTBRV2RHVzhQWVdNYWd2Zk9Xa280RnNQVWJxN3NmSkZ3Nk55OUVORVk0bUM0UmVheDJCelh2WF9GOVJ4bUlkUQ?oc=5"
-          },
-          {
-            "title": "Emami Ltd. Share Price Today - Emami Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-            "source": "CNBC TV18",
-            "published": "Sat, 03 Jan 2026 08:38:21 GMT",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3LVhMZmp2cTFSQXFzLXRUQ0JIak5oVHZVaS0wMVNnN1d3ZmFiMnM3Qjg1bDhnUWhDcm5uMVlCTWNKbzJUM3UwNlVKWUxmVVZmbF81YkZsaWl6TEstUUdrLUJIWExfMnR5TlFfY04wY2N1aDg?oc=5"
-          },
-          {
-            "title": "Emami (NSE:EMAMILTD) Approves ₹282 Crore Share Buyback at Maximum Price of ₹475 - Kalkine India",
-            "source": "Kalkine India",
-            "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjdQZktrcWxxNVRzSkFjMnBSa0tzcmZSU3R3OFBuUjVJZFpDdWR5Z19aQVhYS2phRnczdFJna3RSdXNFMnZGbGllR2N5MHA5QnNLX21URjR3T1dheG15VTFEZUxybnlRdXh0Mm5hR2ExY1AwdVNMQmxQVVBlSlNEQlNKNHJvNktVWEpQZlVxZ3dqb2Q2Sm5qOHJCRTJWOTVua1d6MlhocVJiU1FDeW95UnlwODNDY1VGdkE3cFFUQkU4U3R6bXlFQg?oc=5"
-          }
-        ]
-      },
-      "fundamentals": {
-        "symbol": "EMAMILTD",
-        "market_cap_cr": 18537.0,
-        "trailing_pe": 25.331379,
-        "forward_pe": 21.615307,
-        "price_to_book": 6.449541,
-        "roe_pct": 25.53,
-        "debt_to_equity": 7.895,
-        "revenue_growth_pct": 36.2,
-        "earnings_growth_pct": -2.9,
-        "operating_margin_pct": 20.24,
-        "profit_margin_pct": 17.7,
-        "promoter_holding_pct": 58.97,
-        "institutional_holding_pct": 29.71,
-        "dividend_yield_pct": 2.54,
-        "current_ratio": 1.739,
-        "beta": 0.119,
-        "target_mean": 504.0909,
-        "target_low": 404.0,
-        "target_high": 625.0,
-        "analyst_count": 22,
-        "current_price": 431.9,
-        "business_summary": "Emami Limited, together with its subsidiaries, manufactures and markets personal and healthcare products in India and internationally. The company offers antiseptic creams, body lotions, soaps, aloe vera gels, petroleum jellies, prickly heat powders, and all-season creams under the BoroPlus brand; cool oils and talcs under the Navratna brand; ayurvedic products for pain management, immunity, digestive health, and bone and joint health, as well as pain balms, healthcare, generics, and ethical products under the Zandu brand; ayurvedic medicinal oils, shampoos, and conditioners under the Kesh King brand; and brightening creams, brightening face washes, and oil clear face washes for men under the Smart And Handsome brand. It also provides pain balms under the Emami Mentho Plus brand; light hair oils under the Emami 7 Oils in One brand; prickly heat powders and sprays, soaps, and shower gels under the Dermicool brand; German skincare products under the Creme 21 brand; deodorants, eau de toilettes, shampoos, face and body washes, and shower gels under the HE brand; body sprays and perfumes, as well as face, hair, body, beard, and shaving products under The Man Company brand; and face serums, oil shots, powder face washes, and hair and pure oils under the Brillare brand. In addition, the company offers brightening creams under the Emami Pure Glow brand; cold creams under the Emami Malai Kesar Cold Cream brand; talcs under the Emami Golden Beauty Talc brand; fairness creams under the Emami Naturally Fair brand; hair colors under the Emami Diamond Shine brand; ayurvedic and science-led personalized hair and skin products under the Vedix brand; and aloe-based fruit beverages under the Alo Frut brand. It exports its products. The company was founded in 1974 and is headquartered in Kolkata, India."
-      },
-      "benchmark": {
-        "industry": "Fast Moving Consumer Goods",
-        "peers": 27,
-        "trailing_pe": 43.34,
-        "price_to_book": 6.81,
-        "roe_pct": 18.24,
-        "debt_to_equity": 15.87,
-        "revenue_growth_pct": 15.4,
-        "profit_margin_pct": 11.96
-      },
-      "scorecard": {
-        "factors": [
-          {
-            "name": "Trailing P/E",
-            "value": "25.3",
-            "peer_value": "43.3",
-            "stance": "bull",
-            "note": "Cheaper than the typical peer on trailing earnings."
-          },
-          {
-            "name": "Price / Book",
-            "value": "6.4",
-            "peer_value": "6.8",
-            "stance": "neutral",
-            "note": "In line with the sector."
-          },
-          {
-            "name": "Return on Equity",
-            "value": "25.5%",
-            "peer_value": "18.2%",
-            "stance": "bull",
-            "note": "Converts shareholder capital into profit better than peers."
-          },
-          {
-            "name": "Debt / Equity",
-            "value": "7.9",
-            "peer_value": "15.9",
-            "stance": "bull",
-            "note": "Carries less leverage than peers, so less earnings risk if rates rise."
-          },
-          {
-            "name": "Revenue growth (yoy)",
-            "value": "36.2%",
-            "peer_value": "15.4%",
-            "stance": "bull",
-            "note": "Growing the top line faster than the sector."
-          },
-          {
-            "name": "Net margin",
-            "value": "17.7%",
-            "peer_value": "12.0%",
-            "stance": "bull",
-            "note": "Keeps more of every rupee of revenue than peers."
-          }
-        ],
-        "bull_case": [
-          "Trailing P/E 25.3 vs sector 43.3. Cheaper than the typical peer on trailing earnings.",
-          "Return on Equity 25.5% vs sector 18.2%. Converts shareholder capital into profit better than peers.",
-          "Debt / Equity 7.9 vs sector 15.9. Carries less leverage than peers, so less earnings risk if rates rise.",
-          "Revenue growth (yoy) 36.2% vs sector 15.4%. Growing the top line faster than the sector.",
-          "Net margin 17.7% vs sector 12.0%. Keeps more of every rupee of revenue than peers.",
-          "Promoters hold 59%, so their interests stay tied to the share price.",
-          "22 analysts publish a mean target of 504, 17% above the current price."
-        ],
-        "bear_case": [
-          "Earnings fell 3% year on year, so the price move is running ahead of profits."
-        ],
-        "invalidators": [
-          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
-          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
-        ],
-        "data_gaps": [],
-        "bull_count": 5,
-        "bear_count": 0
-      },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Emami Ltd. (EMAMILTD) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-29 to 2026-12-29, +6.3% cumulative\n- Daily gains: 2026-12-29 +6.29%\n- Last close: Rs 432.80\n- Sector: Fast Moving Consumer Goods\n- Median 20-day turnover: Rs 13.4 crore\n- Volume vs 20-day median: 50.65x\n- Distance from 52-week high: -16.1%\n- Return 1M / 3M / 1Y: 4.5% / 12.2% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +6.3%\n- Sector median over the same window: -0.3%\n- Excess vs sector: +6.6 pp\n- Broad market median: -0.4%\n\n- No NSE corporate filings in the window.\n\n### Caution flags my engine raised\n\n- Thin liquidity - median daily turnover is only Rs 13 crore\n\n### Recent headlines (unverified, from Google News)\n\n- Emami Limited (EMAMILTD.NS) stock price, news, quote and history - Yahoo Finance Singapore\n- Emami Limited Market Cap – NSE:EMAMILTD - TradingView\n- Emami Limited (NSE:EMAMILTD) Stock Goes Ex-Dividend In Just Two Days - Webull\n- Emami Q4 results: Net profit declines 12% to ₹143 crore, revenue falls 4% - Upstox\n- Emami Ltd. Share Price Today - Emami Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- Emami (NSE:EMAMILTD) Approves ₹282 Crore Share Buyback at Maximum Price of ₹475 - Kalkine India\n\n## Fundamentals\n\n- Market cap: Rs 18,537 crore\n- Trailing P/E: 25.331379\n- Forward P/E: 21.615307\n- Price/Book: 6.449541\n- Return on equity: 25.53%\n- Debt/Equity: 7.895\n- Revenue growth (yoy): 36.2%\n- Earnings growth (yoy): -2.9%\n- Operating margin: 20.24%\n- Net margin: 17.7%\n- Promoter holding: 58.97%\n- Institutional holding: 29.71%\n- Dividend yield: 2.54%\n- Analyst count: 22\n- Mean target price: 504.0909\n\n### Sector medians (Fast Moving Consumer Goods, 27 Nifty 500 peers)\n\n- Trailing P/E: 43.34\n- Price/Book: 6.81\n- Return on equity: 18.24%\n- Debt/Equity: 15.87\n- Revenue growth: 15.4%\n- Net margin: 11.96%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
-    },
-    {
-      "symbol": "FRACTAL",
-      "name": "Fractal Analytics Ltd.",
-      "industry": "Information Technology",
-      "isin": "INE212S01015",
-      "last_close": 851.5,
-      "cumulative_pct": 6.15,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "is_current": true,
-      "median_turnover_cr": 24.9,
-      "volume_ratio": 9.89,
-      "pct_from_52w_high": -22.7,
-      "returns": {
-        "m1": 5.2,
-        "m3": 13.6,
-        "y1": null
-      },
-      "days": [
-        {
-          "date": "2026-12-29",
-          "close": 851.5,
-          "gain_pct": 6.15,
-          "volume": 2923764
-        }
-      ],
-      "attribution": {
-        "verdict": "unexplained",
-        "headline": "Company-specific, but nothing disclosed to explain it",
-        "explanation": [
-          "The stock gained +6.2% over the session 2026-12-29.",
-          "Its sector (Information Technology) moved -0.3% over the same window, with 32% of its 25 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 37% advancing on the last session.",
-          "The stock outpaced its sector by 6.4 percentage points, yet filed no disclosure in the window that would account for it.",
-          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
-          "Volume ran 9.9x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
-        ],
-        "stock_streak_pct": 6.15,
-        "sector_streak_pct": -0.28,
-        "market_streak_pct": -0.38,
-        "excess_vs_sector_pct": 6.43,
-        "sector_breadth_pct": 32.0,
-        "volume_ratio": 9.89,
-        "cautions": [
-          "Thin liquidity - median daily turnover is only Rs 25 crore"
-        ],
-        "filings": [],
-        "headlines": [
-          {
-            "title": "Fractal Analytics Share Price Jumps 6% Today: CFO Appointment, Technical Signals And 11% YTD Fall - Kotak Neo",
-            "source": "Kotak Neo",
-            "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3puSHoxR1hlSm1LcHMzU1E3a0FGMjJENmdMbTZfMGRTOElKVER5QnEtY25LY3FvSDQtZzFkbjd5eHFXYmVENXhTTDFacXRtWkVTcDg1Wmh2N3BtRFZtRTlldzFBMURMVE82V3ZPWnJNLTZYbUhxNjJUQlRGTUd5VTJuRXV3NjdDZ2FPMHZlMXhOdGM?oc=5"
-          },
-          {
-            "title": "FRACTAL ANALYTICS LIMITED Share Price - Upstox",
-            "source": "Upstox",
-            "published": "Tue, 05 May 2026 11:35:39 GMT",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBZnMyZHIyNm4zdlhvWGJNVXJYN0tZN3dmc25sSFYxOExvYzRQWFhVSkdBbnBBT3ByUEluVE9xWWg4NVFOWFU3cHhiSTBaZkZpSlZWbUkwYUV4bzA4X2hZYXF0dDJsUFFjalJyQ2xQNFZRQQ?oc=5"
-          },
-          {
-            "title": "Fractal Analytics shares: 6% jump today after 11% YTD fall - Here's why | What should investors do? - Livemint",
-            "source": "Livemint",
-            "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLTJnWGN2OURCMnYtZjF4RXg2V1lGLTdRY1JpbkFBdDN0aF9jM0xlUFk3Y0tteDlKd3RPbzR2c21reWlwbThqY3ByWlZ3QUVTOHNyU3BMWTkybzc2OXpSbXF0VWFScnhoZ3lwQzFYMnVoWnE0cW03MmJuNXlhc01fMFJNQVZqNDZTc2M4WndNYjhaM0JTdzlLNUpMZVdfU0lfczR5eVluOWZ3RjV0TmZBczcxT3drX1RhVk9MdHc0T0d6NlVGamNINVE2TWJJREMwbnRsVldwSURGQUI0V1VqTURCT2t0SXU1ZWwteTlzYjF5UdIB9wFBVV95cUxNeGw2bWF2b3VqcEV4QWlkWjBPVzV2WnluTEo1bUY1OG1EcVJwbks3MHdOamNJMW9VN0xKMWZjNTIyUDZaVEhhTDZqd1otVDlMN203ZVpkZVBWVWttSHE5eGFTSnpfaElnNDhTeVNRdE9aTy01NW9JUThzS2p6YkJ5cF9qM25sZ0x6NE5CWEN0QUZELUI4UXB6WkhLNU52eVBfM3loSVZyU0lYQkp5MEMxRjhOSlZWQ25yY3hQei1IdTBGNDJneXBHYWhJa3l5eTlydHozaXpubkxmaUMtWGE2aVN3eVM5UmlNV2lUV1pjVERIMmtzSlhZ?oc=5"
-          },
-          {
-            "title": "Fractal Analytics Ltd Share Price Today | Fractal Analytics Live NSE/BSE - Value Research",
-            "source": "Value Research",
-            "published": "Wed, 18 Feb 2026 01:49:04 GMT",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lMWtkOHJGeGpKd2pxZGZhbjFrZGd5RlhuVUpqVUgzN25ScThCVWE2Z1VQV3U0ck5EVjdLckZhczZJU1ZjWTJCekx3Q1hRdThnQkFTcUQ4SWllaFVnLVlTRWF5V1JoUzdwVktzdnM5ZGFoQkVtTHViRzQwTmc?oc=5"
-          },
-          {
-            "title": "Fractal Analytics' Stock Soars More Than 11% After Q2 Zooms Over 2X - NDTV Profit",
-            "source": "NDTV Profit",
-            "published": "Wed, 04 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXM5LWVFc1NSMURySDJJbkRpaWZITXl4MXNVZ2RUdmVVN0hFb2hhNng4VXhJOE0ybkRyczNpRDhFNEN0UmdmWmJRellvUXFqV3JzT3hGajRGdEprMGItS1IwQ0pXYy05eDVKeU5nbDdybmM2NDQzY2hjQWJDZTg0dGNxUEpBaHgzY2tWQnJMOGt2NWhDNjA3N1ZBMHNENWM2dUxON2RrR285VG5EdEptaHQ0MNIBuwFBVV95cUxNZTRsV0dqTWRQT3AxRFR5SnhtczZlNEMyVE5jVTlpaXB5N0UzVHpyaF9zZk1iYVp2LUVSb0t1S1B2ZmZrWUxvMHAzTElKdXJNZ2FZelNOanFpb1FvVTc2WkY4WEdCSk1BMGYzMThSTUd3MkdvQllnTzB3cjdia1FJUzREalFfSTZWeW51bHNhaEdLSU9ocEVicE1JMHZHaHdnRzRBdkNCaW1laHNGS2NwbHJUU2hxUDRONktF?oc=5"
-          },
-          {
-            "title": "FRACTAL Stock Price and Chart — NSE:FRACTAL - TradingView",
-            "source": "TradingView",
-            "published": "Mon, 16 Feb 2026 07:21:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CaTJBTnEyWGNPb1Q5dVA3OFQ5R0hOajBIUUFhYmpnQVFoQTMzNlZKNXl0Yk5yUktVSkxPMkEwM0h1eHFwY0U1OE1wckF4NEJjRm9SUmZvZTByazRM?oc=5"
-          }
-        ]
-      },
-      "fundamentals": {
-        "symbol": "FRACTAL",
-        "market_cap_cr": 15024.0,
-        "trailing_pe": 40.517403,
-        "forward_pe": 31.19063,
-        "price_to_book": 4.3298397,
-        "roe_pct": 13.59,
-        "debt_to_equity": 3.819,
-        "revenue_growth_pct": 19.8,
-        "earnings_growth_pct": 132.1,
-        "operating_margin_pct": 12.26,
-        "profit_margin_pct": 10.41,
-        "promoter_holding_pct": 63.45,
-        "institutional_holding_pct": 11.09,
-        "dividend_yield_pct": 0.0,
-        "current_ratio": 5.281,
-        "beta": null,
-        "target_mean": 981.5,
-        "target_low": 705.0,
-        "target_high": 1280.0,
-        "analyst_count": 10,
-        "current_price": 861.4,
-        "business_summary": "Fractal Analytics Limited provides artificial intelligence (AI) and analytics solutions to automate business workflows, extract insights from data, and optimize enterprise operations. The company offers agentic products for enterprises, including Cogentiq platform, Cogentiq CX, Cogentiq E-commerce, Cogentiq Innovation, Cogentiq invoice to cash, Cogentiq underwriting for financial services, and Cogentiq underwriting for insurances; Al health assistant; Text to image generator; and Al powered executive coach. It also provides Al for medical imaging, and revenue growth; Al foundational solutions, such as data operations, enterprise migration, software delivery, enterprise outcomes, campaign optimization, data science, custom LLMs, network operations, and process automation; and Al business solutions comprising reconciliation assist, trade ops assist, sales assist, procure assist, consumer insights platform, catalyst for growth, route to market digital sales platform, better business decisions, ai skilling solutions, edtech, and gen-ai-powered recruiting platform. In addition, the company is involved in generative AI, computer vision, machine learning operations, cognitive automation, conversational AI, and quantum computing; and finance analytics; and supply chain, ESG (environmental, social, governance), finance analytics, and integrated marketing effectiveness (IME) activities. The company serves consumer packaged goods, retail, technology media and telecom, healthcare and life sciences, financial services, insurance, industrials manufacturing and energy. The company was incorporated in 2000 and is based in Mumbai, India."
-      },
-      "benchmark": {
-        "industry": "Information Technology",
-        "peers": 24,
-        "trailing_pe": 25.48,
-        "price_to_book": 4.87,
-        "roe_pct": 19.91,
-        "debt_to_equity": 8.93,
-        "revenue_growth_pct": 14.3,
-        "profit_margin_pct": 11.56
-      },
-      "scorecard": {
-        "factors": [
-          {
-            "name": "Trailing P/E",
-            "value": "40.5",
-            "peer_value": "25.5",
-            "stance": "bear",
-            "note": "More expensive than the typical peer, so more of the growth is already priced in."
-          },
-          {
-            "name": "Price / Book",
-            "value": "4.3",
-            "peer_value": "4.9",
-            "stance": "bull",
-            "note": "Trades at a lower multiple of book value than peers."
-          },
-          {
-            "name": "Return on Equity",
-            "value": "13.6%",
-            "peer_value": "19.9%",
-            "stance": "bear",
-            "note": "Earns less on shareholder capital than peers do."
-          },
-          {
-            "name": "Debt / Equity",
-            "value": "3.8",
-            "peer_value": "8.9",
-            "stance": "bull",
-            "note": "Carries less leverage than peers, so less earnings risk if rates rise."
-          },
-          {
-            "name": "Revenue growth (yoy)",
-            "value": "19.8%",
-            "peer_value": "14.3%",
-            "stance": "bull",
-            "note": "Growing the top line faster than the sector."
-          },
-          {
-            "name": "Net margin",
-            "value": "10.4%",
-            "peer_value": "11.6%",
-            "stance": "neutral",
-            "note": "In line with the sector."
-          }
-        ],
-        "bull_case": [
-          "Price / Book 4.3 vs sector 4.9. Trades at a lower multiple of book value than peers.",
-          "Debt / Equity 3.8 vs sector 8.9. Carries less leverage than peers, so less earnings risk if rates rise.",
-          "Revenue growth (yoy) 19.8% vs sector 14.3%. Growing the top line faster than the sector.",
-          "Earnings grew 132% year on year, which is what has to keep happening for a re-rating to hold.",
-          "Promoters hold 63%, so their interests stay tied to the share price.",
-          "10 analysts publish a mean target of 982, 14% above the current price."
-        ],
-        "bear_case": [
-          "Trailing P/E 40.5 vs sector 25.5. More expensive than the typical peer, so more of the growth is already priced in.",
-          "Return on Equity 13.6% vs sector 19.9%. Earns less on shareholder capital than peers do."
-        ],
-        "invalidators": [
-          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
-          "Trading at a large premium to the sector - any earnings miss tends to be punished harder from a premium multiple.",
-          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
-        ],
-        "data_gaps": [],
-        "bull_count": 3,
-        "bear_count": 2
-      },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Fractal Analytics Ltd. (FRACTAL) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-29 to 2026-12-29, +6.2% cumulative\n- Daily gains: 2026-12-29 +6.15%\n- Last close: Rs 851.50\n- Sector: Information Technology\n- Median 20-day turnover: Rs 24.9 crore\n- Volume vs 20-day median: 9.89x\n- Distance from 52-week high: -22.7%\n- Return 1M / 3M / 1Y: 5.2% / 13.6% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +6.2%\n- Sector median over the same window: -0.3%\n- Excess vs sector: +6.4 pp\n- Broad market median: -0.4%\n\n- No NSE corporate filings in the window.\n\n### Caution flags my engine raised\n\n- Thin liquidity - median daily turnover is only Rs 25 crore\n\n### Recent headlines (unverified, from Google News)\n\n- Fractal Analytics Share Price Jumps 6% Today: CFO Appointment, Technical Signals And 11% YTD Fall - Kotak Neo\n- FRACTAL ANALYTICS LIMITED Share Price - Upstox\n- Fractal Analytics shares: 6% jump today after 11% YTD fall - Here's why | What should investors do? - Livemint\n- Fractal Analytics Ltd Share Price Today | Fractal Analytics Live NSE/BSE - Value Research\n- Fractal Analytics' Stock Soars More Than 11% After Q2 Zooms Over 2X - NDTV Profit\n- FRACTAL Stock Price and Chart — NSE:FRACTAL - TradingView\n\n## Fundamentals\n\n- Market cap: Rs 15,024 crore\n- Trailing P/E: 40.517403\n- Forward P/E: 31.19063\n- Price/Book: 4.3298397\n- Return on equity: 13.59%\n- Debt/Equity: 3.819\n- Revenue growth (yoy): 19.8%\n- Earnings growth (yoy): 132.1%\n- Operating margin: 12.26%\n- Net margin: 10.41%\n- Promoter holding: 63.45%\n- Institutional holding: 11.09%\n- Dividend yield: 0.0%\n- Analyst count: 10\n- Mean target price: 981.5\n\n### Sector medians (Information Technology, 24 Nifty 500 peers)\n\n- Trailing P/E: 25.48\n- Price/Book: 4.87\n- Return on equity: 19.91%\n- Debt/Equity: 8.93\n- Revenue growth: 14.3%\n- Net margin: 11.56%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
-    },
-    {
-      "symbol": "HUDCO",
-      "name": "Housing & Urban Development Corporation Ltd.",
-      "industry": "Financial Services",
-      "isin": "INE031A01017",
-      "last_close": 153.96,
-      "cumulative_pct": 5.63,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "is_current": true,
-      "median_turnover_cr": 22.2,
-      "volume_ratio": 17.13,
-      "pct_from_52w_high": -32.1,
-      "returns": {
-        "m1": -1.1,
-        "m3": -11.0,
-        "y1": null
-      },
-      "days": [
-        {
-          "date": "2026-12-29",
-          "close": 153.9600067138672,
-          "gain_pct": 5.63,
-          "volume": 25439568
-        }
-      ],
-      "attribution": {
-        "verdict": "unexplained",
-        "headline": "Company-specific, but nothing disclosed to explain it",
-        "explanation": [
-          "The stock gained +5.6% over the session 2026-12-29.",
-          "Its sector (Financial Services) moved -0.4% over the same window, with 41% of its 98 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 37% advancing on the last session.",
-          "The stock outpaced its sector by 6.0 percentage points, yet filed no disclosure in the window that would account for it.",
-          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
-          "Volume ran 17.1x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
-        ],
-        "stock_streak_pct": 5.63,
-        "sector_streak_pct": -0.38,
-        "market_streak_pct": -0.38,
-        "excess_vs_sector_pct": 6.01,
-        "sector_breadth_pct": 41.0,
-        "volume_ratio": 17.13,
-        "cautions": [
-          "Thin liquidity - median daily turnover is only Rs 22 crore"
-        ],
+        "stock_streak_pct": 11.18,
+        "sector_streak_pct": 1.19,
+        "market_streak_pct": 0.94,
+        "excess_vs_sector_pct": 9.99,
+        "sector_breadth_pct": 79.0,
+        "volume_ratio": 4.72,
+        "cautions": [],
         "filings": [
           {
-            "date": "2026-12-29",
-            "time": "15:51",
-            "category": "Copy of Newspaper Publication",
-            "summary": "Housing & Urban Development Corporation Limited has informed the Exchange about Copy of Newspaper Publication- Opening of special window for transfer anddematerialisation requests of physical securities",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/HUDCO_29122026155043_SE_DISCLOSURE.pdf",
+            "date": "2026-12-31",
+            "time": "16:22",
+            "category": "General Updates",
+            "summary": "Patanjali Foods Limited has informed the Exchange about General Updates",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/RUCHI_31122026162136_Letter_ESG_Rating.pdf",
             "bucket": "neutral",
             "label": "Routine or administrative disclosure"
           }
         ],
         "headlines": [
           {
-            "title": "HUDCO Share Price Gains as Company Commits ₹5,000 Crore for Dharavi Redevelopment Project’s Phase-1 Housing and Commercial Development - Kotak Neo",
+            "title": "Patanjali Foods Share Price Crashes 18% in Record Intraday Fall as Buyback Uncertainty Triggers Heavy Selling - Kotak Neo",
             "source": "Kotak Neo",
-            "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMU1zZE4wc3NJSmJkVGpPbHlmbkdKeEZodlNfNGpIWVN6VnBHV0p3UGlNckFUcDZUdjZZMDN0ek4wbDJ3TEM0SVRrS3U5ZmQ2WE1nZ3NHeWl3VTlnX1B1WlowNDZEa3ZyU1hsVVJGX1hVbnBDMzBscG5UTTRVRGJwMXE5aWlMSXBvNmhTWEVzQnZKbENoVHNjMzRfZUFuWlU0ME02RzRsMGw0WEk5Nk1uZk03c2ZZUDRfbWtyaGJjSEMzN2syYmxfVjRIQXozZXh4d3MyVEUtZw?oc=5"
+            "published": "Wed, 30 Dec 2026 08:15:49 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcXRwYTlQNmg4NU5ZUzVNU2VVNk1YZTMzVWY0X2NvcmhrM0dBOVJ1ZkpJaFBKME5CZHJZYjhpWVpKbGtUa2NMdkR2N2kxb24wTjR3UTlyTkNzZVlPanU1Tnl3eDFOU05Yb1E4XzV1azI3WXQwVUdnUW9VSThHN051bnlwSFRxQndWbEVUelFPQU9wN25FeXR1MzM0WmlWaFBTZnplUXZJeDNzQU1KMEFLczdSSTVHeEVHYmF5UFVKbnlvU3UzV3BIdlZ5V25VR2NVVHpZaktrazFWVUlRRHpiXzBPRnRfZTlrbXpv?oc=5"
           },
           {
-            "title": "HUDCO Share Price Jumps 7%: Relief Rally or New Uptrend? - Univest",
-            "source": "Univest",
-            "published": "Tue, 29 Dec 2026 10:21:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOC1nZmdZVE4xQnN6alVZN3pjRFpveWlwTmxWaGxPSUFmZWFENXJld1R1ZEQzYjB0aU9zb1p4SFRUTFpDaUhqMEQ4YWtyTnZTZ0t6OVR3eExIWFdJLVhEc1AzcGNJR2tmWXRQYzBZbElneTdwNkdGTXp3emFyU2hXa1FqalB1bzlMa1BMSEhsZl9GcnNJeGRnX1huQThUSmNNdEUzNURQMmU?oc=5"
+            "title": "Patanjali Foods shares: What's behind mega 27% stock crash? At 52-week low ahead of board meeting for buyback - Livemint",
+            "source": "Livemint",
+            "published": "Wed, 30 Dec 2026 08:39:10 GMT",
+            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMmc0RHNIdjhwZ1Eyb1RrWnltQlNOeWVydWJzMVhWZHRrSEMtbXdXcWFzbzZrbTZLSjVmWXlVOUdhV2hSYk5HVDc0S1k0S0hEOG10bVBuUzh4VGZ0bWRKVmotbzdaLUZBcEVpV2ptMFBFV3l4VGpOQzY3cEo0TjBRZ0I5MnZxcGhhaVBjTFJ3RVN6a0xqYjlSa0kyWWVrcVdYVG52dEZRc2NtM2FuOUdkNjk5NldTTy0wdVpNb2ZVY2JxYzRDSkhjcURNMS0xMHo0SnpxcEp1NUNlMVNUMWhSVjV4Z1AzcGZvaU5KVGhhd2ZGUEVOOEc0UHpVMUQ2QjFkS0F1dFpB0gGLAkFVX3lxTE85ZGlDblZxaVJrWi1Sam93TkZHc1d2QjVqOU5LTzVBWVQwQ2toUlVtamczVEVMRDh3bHoxZlJ5LUpjZ3E1R1BQNE5zSTladVNMUUNHMjFXbU5yalBHYkZlNnZrRGVPY1J6OTNpaVRWZWNrRDA2cXJacm1XR1VrNlZVWWZRclozTFdDUHdCWGRfS0M4aWpRdmdaSXlsZlZQb2VFbnZTRms1RXc1Rm91UXc2RFNWYTFiOUJXdUJkQTR1bmtjSU5HMlJvR0s3WDMwOG1Pd1ZCajFkVWd3cC1ja0JudTRDSEVuajA1Ri1yR3plZFp1dDZScm90NVlsemIzR2NMX213b2dBa1FzVQ?oc=5"
           },
           {
-            "title": "Housing & Urban Development Corporation Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-            "source": "NDTV Profit",
-            "published": "Tue, 25 Aug 2026 08:25:02 GMT",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT3VJTVE1SDRsaWR1NnZKM1cxVGpaSl9wRTNONDFRcl9sOWtJXzlQbXRlMEgzN2VRVHU5NkY4T3phRWtoVkdzQ01fZXZ1R1lzV0ZNellRVVhwd2ItcldNSFk0RlJuLUtiLWZaR09CdURpR2l5di1QYno5d2dTMkpHc1psbzVkdnh3SjhZZmYyejFJeC1lXzZoYQ?oc=5"
+            "title": "Patanjali Foods shares crash 26% after nearly 6 crore shares worth Rs 1,480 crore change hands. Buy this d - The Economic Times",
+            "source": "The Economic Times",
+            "published": "Wed, 30 Dec 2026 07:25:20 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZXB2YnZPeEtuSF9PM0tzWjl4Nk1fbElBbUw0WlJ1ZmlJMWpuUFZkQXhDYmhQSkpFaFlUVDRydGl2Y1FRSnpGdTBNalA2S1VhQjVRdXhtQm9hQm0ycWdRb2hiMnJzZTRPaThKU1BzNklfUm5iSjNhVlk1X3NGSlN5UDZJLWprRnFrbC0yQkxVX2RpZzNwd0VqX3hSNTBKSVlQNThZMUtaYzRrVnlablVSMnRLYmhaRHI5c012N05SbzUyZWZvTmpUSHBUY01ZVXM2cXotYS1iNWhSWVhoN0VjNjM0alBUZ2RraVhMZGR3VkxHNXhHakI0Wnd6bUhhLTFKck5tR2d5dWvSAY4CQVVfeXFMTXNwMWNmdXYxMWFyeWRpN3ZVc09iOE9aMEY4WVNZZXhfVjREYWQtQ0Y2Q2hFNEc3N1h1Vkdjd1NrcnQyaEdaMFNBYkprUnA2S3JXbDQzdmdHdy1adE9tejBLYlBtVS1qa3lualJqVGdBNnZBbDFhR3VhRk1vU1hUekhqczZ0Rk40TkQwWXNzVUY5OUZ2Q3l3NTJJWFJEcDF6QWsxXzFEVHFMa2M4LWt3NTJVS2NENTF0QWhrZ2VrVjJnbDdkVXNCZnJFWFdsYkJrUFdYZnQ1OVE4TTIxTE1ybkFJbWsyWXczeGxId2x0NHpneXZKYXgwSWxlRlNIODRWUTl4RGhyZmhRR1NzamZn?oc=5"
           },
           {
-            "title": "Hudco shares tumble 8% after mixed Q4 results; analyst suggests caution - Business Standard",
+            "title": "Patanjali Foods shares crash 26% ahead of board meeting on Jan 4; here’s what investors should do - Moneycontrol.com",
+            "source": "Moneycontrol.com",
+            "published": "Wed, 30 Dec 2026 08:10:26 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPajFXeVJLdFpGYV95Y3N2ZG5nYkh6YS1WZlpzVkhqVDFWNG5PRkkwaW55TlI3RzRBblNXOUZHNm93UkZzSTRUZkhmRGlLak5ocUdBaVRibkF6X3hQbHJUMklKQXBfU1FPc1dIMnY1dzE3V2JKdFRpR2RuLVpqTl9JbFUwVkxxQVMydTFncUw0ZjQ1RHNFcTN0RVZ2SWtiYXhOaFprQkNYb092emljS2VnbHo2bEVWT2FMU2psYnNMNjF5WG85NWdoRlBnbFJYdGJJb3pObldJczVmZWl5SGdzMi1IYzAydEwyM0phdUpPSWp1Mi1qT2lKcnBwVdIBgAJBVV95cUxOb3dDQlJaOHRxcWlvQS15b01tSVg1eTNsdG15SC15OXNXQXJHR2FkV0M4NHhGVkZLdUVJdEhpakROYzBKazVuTDRkNDl4Tmd4ZjBxdkxpSzVDQV90ZFNOTUhtWWo3Z0hWX0RqMnBNWDlXX0x3WmtiTlR3VE5iZE5mQmFobC1SeUlnV0hUT3lZeDREVHNsOWwzVlBxSHh4MjltaHFDcmNnWGNhd0FJUjRGWmg3bF8zczg3U0F4TWF0alZtRkpHZGJhS3lEY1I2c1hQNm9nZnZlM0wwN2J5NHh0Z3BBU1Nvak1YTW1VblV3UTlBeXF5dF9qZ29Oa3NEdU9r?oc=5"
+          },
+          {
+            "title": "Patanjali Foods Shares Plunge 23% Intraday to Fresh 52-Week Low; ₹965-Crore Buyback in Focus - NiftyTrader",
+            "source": "NiftyTrader",
+            "published": "Wed, 30 Dec 2026 08:36:59 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSlVTQV8zbE1xYlZ4VjNJSHNXYk1VbGdqSjMwU2dhd3dkYmczSWVYdVE4SU5rcXA1NklIN09oVFZIdHlrYWhnQS11aDFtd3FLMWxkQmhoMmxWQl85cl9ra3U5VUdDSDNXZXNXTE40c294NGFOdEp4SVRkWWN2cUxvYkZB?oc=5"
+          },
+          {
+            "title": "Patanjali Foods dips 4% as Q2 profit slips but analysts upbeat; here's why - Business Standard",
             "source": "Business Standard",
-            "published": "Fri, 15 May 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOajVHNEdSX1RHLU9ELU9XSm00T3NHXzRBR19ydnZleDVzUmZ4M1R6WlFGcWJydUVydlhXNzI0eG5rbnliQmN6RGFYLTl3TzBjdzVPUHNyemFxTFJzdHRpcHcwSi1TcldtRGtxVWtTOUFrUUktZzJURmxGWURhUmJESUxxSl85dXNaTUZKbHpyYUw5Zjk3eFc4Qmk4a2dGM3FtTEdYcUZKMTRtcmZQTXFYNGJjbmExTUdkelpPb0NVdmMwSFZNVWJFZldNTHFpTWloOVHSAdcBQVVfeXFMUGJwUEc1dmZFXzFvMk5RcHA5VU1hZ0NBV01pNG5WTFJQMFo1N2dKTmZIR3h0VDR5U0NjTHNqOVktX0U0eWFvQUhfS3l0dVhqWVBHRTRzZW1TeFRDX3A2aXpLdVFWN3J6enJoOXJSSlR6RDl2RzBCV0JxVlg1bjBWTmtrU0xwOThuWTNKNVE1MklOdFh0dGNrOHBoTUNEMVpvY3hXMmtxVHJXZUFtVVk4bERFbGJidUNGdE5GcnI4WTl6VWZlY3RGR0o4TmVGckNsd2xUb1p3V1k?oc=5"
-          },
-          {
-            "title": "HUDCO board to consider September results, interim dividend - Multibagg AI",
-            "source": "Multibagg AI",
-            "published": "Wed, 04 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdWc4UjhZb2d6LXJOalV6b0Utd1hjVlpZRHdyQkZrTm4wWVdsS29EejViVmlLMVlZZ1hxYzVZM21XcFJxQkFuZE1Yd0tvblgyMTFiQXJlWUNCcVJqZU5vcTFUYXdNcHRyeE1zSWgtVUlYNzR6TXlJYnR2VUk0ZGZTNDdTcWUtWnc0bXNzVkpLSGVnNVpTeXhnbnJSRi03dEQwWmhPM2dhUGF2eWwtcXZIbVhKWQ?oc=5"
-          },
-          {
-            "title": "HUDCO shares jump over 3% as loan sanctions soar 93% YoY to ₹65,485 crore in Q1; check business updates - Upstox",
-            "source": "Upstox",
-            "published": "Tue, 30 Jun 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcFNfcGdlUWc0OThjdE1GNFFtOUlNNWpCZlNfSkU0MkxHZmVrU2JpUDN4NmdKR3lVbGVnamVtb2toakN5amdTc2hHRm9iS01FYVlhRUE3RnJRT24yZnFpZXRIMVJwbHR1dEdJQ3BxMnoxZFo2NlVTWGs5bWczd0U5UUdRQWMyQUVpa1VrR2ZQSDNzbUhHNE1FVFJKaEtJWGQzeF9UcFFnUnZNODFiODdjTkhnZGwyZG1fUFhlYU0zU2JCZld1N2tJVkZUMEd2eVpMVjRWX19Xc1VnTFhRMWNLbEpWeHgwLWUycVEwT2hFY1g?oc=5"
+            "published": "Mon, 16 Nov 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYnI2QWtraGVLSm1VQlJ1TFFLdXRiM2xKWEpud3FVNjhoUjRSTzBHaGwxVEdrVEZ0M3JUNFlUQWlxUWpPMnZKWnotWk1VaDFVYWVHNDQtRlNhLWwwMlZweC1hOWxxRGNjY0tsNVIwT2pEMjl4X1JlVVFWd3VDVm9Cam5kQlZGWDJWeWFqRUxOaF82cEZDS2FEOVVRSHRzbU52SkZMWFR0bzFrUTZJM3dpZFZZV01qZTRnNWsybnJKUjQzal9LRWc4MlpvZXJMRGxZQ09jR04wVzYtOHdPWW9JMUVGTjFwZ9IB6wFBVV95cUxQTUlDTERla19vYzAxRkJFam85Zy1nWnFONGhxdmNLTWgtWTZOQThCM285ZjJFTFoyYnVQRXpsRlRSRC1yU1lXeGhMOFhnOXV0b1NUVnJyMEtkcGJVZ2gzYVc3UzY4empEOV9IbGVPVlZ4Z2pXbUNYWVVJd2RCWEpXVzNFbnZRUVd6Q1l2LXF5WklheElJanF3clhFQWZmc29GcVBIa21nUmpDU0c0ZU5ZSDZwc0NQUkJXZ2ItNWFIWl9vUy15dU1wOWFySDh2NEN1LWd1UFEzVzNpemtuN1FNOGhmREFJb0QyTXRZ?oc=5"
           }
         ]
       },
       "fundamentals": {
-        "symbol": "HUDCO",
-        "market_cap_cr": 29552.0,
-        "trailing_pe": 6.631626,
-        "forward_pe": 6.150833,
-        "price_to_book": 1.2875035,
-        "roe_pct": 21.74,
-        "debt_to_equity": 720.522,
-        "revenue_growth_pct": 10.5,
-        "earnings_growth_pct": 28.2,
-        "operating_margin_pct": 74.3,
-        "profit_margin_pct": 93.08,
-        "promoter_holding_pct": 75.0,
-        "institutional_holding_pct": 9.67,
-        "dividend_yield_pct": 3.51,
-        "current_ratio": 731.566,
-        "beta": 0.857,
-        "target_mean": 214.0,
-        "target_low": 214.0,
-        "target_high": 214.0,
-        "analyst_count": 1,
-        "current_price": 147.62,
-        "business_summary": "Housing and Urban Development Corporation Limited provides financing and credit for housing and infrastructure development projects in India. The company offers housing finance loans for social housing, residential real estate, and HUDCO Niwas; urban infrastructure finance loans for water supply, roads and transport, power, emerging sector, commercial infrastructure and others, social infrastructure and area development, and sewerage and drainage; and take-out finance loans. It also provides consultancy services, including government program services; and advisory on urban and regional planning, design and development, environmental engineering, and social development. The company was incorporated in 1970 and is headquartered in New Delhi, India."
+        "symbol": "PATANJALI",
+        "market_cap_cr": 27638.0,
+        "trailing_pe": 14.758862,
+        "forward_pe": 14.493581,
+        "price_to_book": 2.0543845,
+        "roe_pct": 14.66,
+        "debt_to_equity": 22.17,
+        "revenue_growth_pct": 15.6,
+        "earnings_growth_pct": -18.7,
+        "operating_margin_pct": 3.68,
+        "profit_margin_pct": 4.23,
+        "promoter_holding_pct": 69.5,
+        "institutional_holding_pct": 15.56,
+        "dividend_yield_pct": 1.55,
+        "current_ratio": 2.04,
+        "beta": -0.195,
+        "target_mean": 503.25,
+        "target_low": 450.0,
+        "target_high": 550.0,
+        "analyst_count": 4,
+        "current_price": 254.0,
+        "business_summary": "Patanjali Foods Limited engages in the processing of oil seeds and refining crude oil for edible use in India, Africa, Europe, Australia, and internationally. The company operates through three segments: FMCG; Edible Oils; and Wind Turbine Power Generation. The company offers crude and refined oil; vanaspati, bakery fats, seed extractions, and other related products; mustard, soyabean, sunflower, rice bran, sesame, groundnut, and roasted/virgin coconut oil; palm, castor, and soya derivatives, as well as refined glycerine; and soya value-added products, such as soya flakes, lecithin, textured vegetable protein, grits, flour, TSP, and meal. It also provides crude palm oil; palm kernel oil; palm kernel cake for animal feed and renewable by-products, including shells and fibres; food products comprising dry fruits, ghee, honey, flour, kesar, sugar, salt, juices, fruit beverages/drinks, sharbat, roasted diet, herbal products, rice, pulses, spices, and namkeen products; nutraceuticals, biscuits and confectionery, breakfast cereals, candy, jam, murabba, ketchup, chawanprash, badam and musli pak, noodles, pickles, sauces, sweets, tea products; home, skin, dental, and hair care products; soya chunks and granules, nutrela maxxs millet and nuts. In addition, the company generates electricity from windmills; sports nutrition, nutritional drinks, health supplements, healthy aging, plant-based, and weight gainer products, and trading of various products. It sells its products under the Patanjali, Tulsi, Ruchi No. 1, Dant Kanti, Kesh Kanti, Neem Kanti, Neem Tulsi, Saundarya, Nutrela, Mahakosh, Doodh, Sunrich, Patanjali, Soyumm, Ruchi star, and Ruchi Gold brands. Additionally, it engages in oil palm plantation activities. The company was formerly known as Ruchi Soya Industries Limited and changed its name to Patanjali Foods Limited in June 2022. Patanjali Foods Limited was incorporated in 1986 and is based in Indore, India."
+      },
+      "benchmark": {
+        "industry": "Fast Moving Consumer Goods",
+        "peers": 27,
+        "trailing_pe": 43.09,
+        "price_to_book": 6.77,
+        "roe_pct": 19.34,
+        "debt_to_equity": 15.7,
+        "revenue_growth_pct": 15.4,
+        "profit_margin_pct": 12.29
+      },
+      "scorecard": {
+        "factors": [
+          {
+            "name": "Trailing P/E",
+            "value": "14.8",
+            "peer_value": "43.1",
+            "stance": "bull",
+            "note": "Cheaper than the typical peer on trailing earnings."
+          },
+          {
+            "name": "Price / Book",
+            "value": "2.1",
+            "peer_value": "6.8",
+            "stance": "bull",
+            "note": "Trades at a lower multiple of book value than peers."
+          },
+          {
+            "name": "Return on Equity",
+            "value": "14.7%",
+            "peer_value": "19.3%",
+            "stance": "bear",
+            "note": "Earns less on shareholder capital than peers do."
+          },
+          {
+            "name": "Debt / Equity",
+            "value": "22.2",
+            "peer_value": "15.7",
+            "stance": "bear",
+            "note": "More leveraged than peers, which amplifies any downturn."
+          },
+          {
+            "name": "Revenue growth (yoy)",
+            "value": "15.6%",
+            "peer_value": "15.4%",
+            "stance": "neutral",
+            "note": "In line with the sector."
+          },
+          {
+            "name": "Net margin",
+            "value": "4.2%",
+            "peer_value": "12.3%",
+            "stance": "bear",
+            "note": "Thinner margins than peers."
+          }
+        ],
+        "bull_case": [
+          "Trailing P/E 14.8 vs sector 43.1. Cheaper than the typical peer on trailing earnings.",
+          "Price / Book 2.1 vs sector 6.8. Trades at a lower multiple of book value than peers.",
+          "Promoters hold 70%, so their interests stay tied to the share price.",
+          "4 analysts publish a mean target of 503, 98% above the current price.",
+          "Still 55% below its 52-week high, leaving recovery room if the business itself is intact."
+        ],
+        "bear_case": [
+          "Return on Equity 14.7% vs sector 19.3%. Earns less on shareholder capital than peers do.",
+          "Debt / Equity 22.2 vs sector 15.7. More leveraged than peers, which amplifies any downturn.",
+          "Net margin 4.2% vs sector 12.3%. Thinner margins than peers.",
+          "Earnings fell 19% year on year, so the price move is running ahead of profits."
+        ],
+        "invalidators": [
+          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
+          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
+        ],
+        "data_gaps": [
+          "Only 4 analysts cover this name, so the consensus target is thin and moves easily."
+        ],
+        "bull_count": 2,
+        "bear_count": 3
+      },
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Patanjali Foods Ltd. (PATANJALI) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-31 to 2026-12-31, +11.2% cumulative\n- Daily gains: 2026-12-31 +11.18%\n- Last close: Rs 254.00\n- Sector: Fast Moving Consumer Goods\n- Median 20-day turnover: Rs 323.6 crore\n- Volume vs 20-day median: 4.72x\n- Distance from 52-week high: -55.3%\n- Return 1M / 3M / 1Y: -36.3% / -34.8% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +11.2%\n- Sector median over the same window: +1.2%\n- Excess vs sector: +10.0 pp\n- Broad market median: +0.9%\n\n### NSE filings in the window\n\n- 2026-12-31 [neutral] General Updates - Routine or administrative disclosure\n  Patanjali Foods Limited has informed the Exchange about General Updates\n\n### Recent headlines (unverified, from Google News)\n\n- Patanjali Foods Share Price Crashes 18% in Record Intraday Fall as Buyback Uncertainty Triggers Heavy Selling - Kotak Neo\n- Patanjali Foods shares: What's behind mega 27% stock crash? At 52-week low ahead of board meeting for buyback - Livemint\n- Patanjali Foods shares crash 26% after nearly 6 crore shares worth Rs 1,480 crore change hands. Buy this d - The Economic Times\n- Patanjali Foods shares crash 26% ahead of board meeting on Jan 4; here’s what investors should do - Moneycontrol.com\n- Patanjali Foods Shares Plunge 23% Intraday to Fresh 52-Week Low; ₹965-Crore Buyback in Focus - NiftyTrader\n- Patanjali Foods dips 4% as Q2 profit slips but analysts upbeat; here's why - Business Standard\n\n## Fundamentals\n\n- Market cap: Rs 27,638 crore\n- Trailing P/E: 14.758862\n- Forward P/E: 14.493581\n- Price/Book: 2.0543845\n- Return on equity: 14.66%\n- Debt/Equity: 22.17\n- Revenue growth (yoy): 15.6%\n- Earnings growth (yoy): -18.7%\n- Operating margin: 3.68%\n- Net margin: 4.23%\n- Promoter holding: 69.5%\n- Institutional holding: 15.56%\n- Dividend yield: 1.55%\n- Analyst count: 4\n- Mean target price: 503.25\n\n### Sector medians (Fast Moving Consumer Goods, 27 Nifty 500 peers)\n\n- Trailing P/E: 43.09\n- Price/Book: 6.77\n- Return on equity: 19.34%\n- Debt/Equity: 15.7\n- Revenue growth: 15.4%\n- Net margin: 12.29%\n\n### Data my engine could not get\n\n- Only 4 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+    },
+    {
+      "symbol": "CGCL",
+      "name": "Capri Global Capital Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE180C01042",
+      "last_close": 232.78,
+      "cumulative_pct": 8.24,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "is_current": true,
+      "median_turnover_cr": 188.4,
+      "volume_ratio": 1.96,
+      "pct_from_52w_high": -16.8,
+      "returns": {
+        "m1": 3.7,
+        "m3": -6.5,
+        "y1": null
+      },
+      "days": [
+        {
+          "date": "2026-12-31",
+          "close": 232.77999877929688,
+          "gain_pct": 8.24,
+          "volume": 14280771
+        }
+      ],
+      "attribution": {
+        "verdict": "unexplained",
+        "headline": "Company-specific, but nothing disclosed to explain it",
+        "explanation": [
+          "The stock gained +8.2% over the session 2026-12-31.",
+          "Its sector (Financial Services) moved +0.9% over the same window, with 72% of its 98 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 497 Nifty 500 names) moved +0.9% over the window, with 71% advancing on the last session.",
+          "The stock outpaced its sector by 7.3 percentage points, yet filed no disclosure in the window that would account for it.",
+          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move."
+        ],
+        "stock_streak_pct": 8.24,
+        "sector_streak_pct": 0.93,
+        "market_streak_pct": 0.94,
+        "excess_vs_sector_pct": 7.31,
+        "sector_breadth_pct": 72.0,
+        "volume_ratio": 1.96,
+        "cautions": [],
+        "filings": [
+          {
+            "date": "2026-12-30",
+            "time": "20:10",
+            "category": "General Updates",
+            "summary": "Capri Global Capital Limited has informed the Exchange about General Updates - Certificate for Payment of Interest (BSE Listed)",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_30122026201017_Interest_Payment_Certificate_30122026.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "20:30",
+            "category": "Change in Management",
+            "summary": "Capri Global Capital Limited has informed the Exchange about Change in Senior Management Personnel pursuant to change in roles and organisational & reporting structure",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_29122026203032_Intimation_of_ChangeinSMP.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "16:42",
+            "category": "Trading Window",
+            "summary": "Capri Global Capital Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/CGCL_29122026164207_IntimationClosureoftradingWindow.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          }
+        ],
+        "headlines": [
+          {
+            "title": "CGCL Forecast — Price Target — Prediction for 2027 - TradingView",
+            "source": "TradingView",
+            "published": "Fri, 26 Jun 2026 09:28:17 GMT",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LRFVhbFU2cnc0ZGF5eUxXbWdhUU54bHVOX2xOVlptZTFZNmlvbm1YQUpjQno5TUpiZHJZT096Y21jVVQ3NE5FTFQyNXZEQmhXdS1IRGxLM3htRnpHdVZybVotOGt4b196Mk0xM1FqUThGVmpDMXc?oc=5"
+          },
+          {
+            "title": "Capri Global Capital Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+            "source": "NDTV Profit",
+            "published": "Wed, 27 May 2026 09:37:27 GMT",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjX1V5b0FRZjRiRkVvTDhGaTBNZlFCejNTdklVZTRCcldMOWpaS2VsYjFxMWtQTFRPN3VUNkd3OGpiUFNqVU5EdzhwNmRRTWFJYVlFaXJYUmlud2IzTWdtd2tPQXJnVXBZQkR4aW9GXzQ?oc=5"
+          },
+          {
+            "title": "Capri Global Capital Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+            "source": "Alice Blue",
+            "published": "Thu, 27 Aug 2026 09:16:58 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfT1pYWEJXZllGT21ENDFGc3k5OFFxNnY2WUVac0YxWUlhenl0eWw5eERMVnhZLWgzTkhmUEtmS3lPeFVwU1dvdDQtLU9IeERZbk9FMXRkZFZnZ0FwVl9UQzNVRGV5UDUzUDZaS0xyMFVzQnJEbVBqOV9R?oc=5"
+          },
+          {
+            "title": "Capri Global Capital (NSEI:CGCL) Stock Forecast & Analyst Predictions - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVpUUW5KaHNlYnZIZjhydzczbEJuTUZGekFDa3ZQQjNIZkE4c29SOGl0Q3BWNkxlZnRfeElLbEhTSmRBLXl3Y1RVeS1LQTVUTk8xaWlwUkhlbjBsX01HWHpZT3RKNTl2ck9wVVN4LXhyakpWQnloRG1ndWkzcDlLOG41Wmk1MG1TTDRmc0NudExZUFJMLS13Sm1XWWV4NHc?oc=5"
+          },
+          {
+            "title": "Capri Global Capital Ltd. Share Price Today - Capri Global Capital Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+            "source": "CNBC TV18",
+            "published": "Sat, 03 Jan 2026 16:26:38 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGxLNUVlRzg2SUk1ampLMGJPWHA5ZWFxWFBVbGpZZVVjNWlTRjBUWkg3R09nanBDT0FGaWV3Ti1HU0VDWVdrU2w1b0NzU1hIM2FsanJ2WmVTQlRhWXhDbEhWRHRLaGt3b3VRZndTbGhtU1ljZE9fUnEzWWpxejdRNjZUMVBzRDBWUlE?oc=5"
+          },
+          {
+            "title": "Capri Global Capital CGCL QIP Closure and Price December 2026 - Kalkine India",
+            "source": "Kalkine India",
+            "published": "Thu, 17 Dec 2026 16:53:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWZULW9mQUs3YU9scXU0MDI2d2lyWVlWS1FnRUJET0dYNlRSb2p6VVFWcGdmcjVLUkJZY3lFLUo5dm05N1hVdjZsRHZWOEgxbHY3UkYyN21RcWFqajV1U1ZIaGVfSzcxYWxMWldTZGh0WUMyekVCRm1YM2JMQTJHUWNrTTNfWHVfQXc5MDNZWVNqM1gyLXRNZDl1aHB4WnJoVXBiSDRtVHYteGhrV2hEZ1c0cG9nRk12bS1qeU1CQnlfb05CdmVQTWRB?oc=5"
+          }
+        ]
+      },
+      "fundamentals": {
+        "symbol": "CGCL",
+        "market_cap_cr": 26124.0,
+        "trailing_pe": 17.154016,
+        "forward_pe": 10.661681,
+        "price_to_book": 2.8145478,
+        "roe_pct": 17.91,
+        "debt_to_equity": 387.631,
+        "revenue_growth_pct": 47.8,
+        "earnings_growth_pct": 77.5,
+        "operating_margin_pct": 48.25,
+        "profit_margin_pct": 36.36,
+        "promoter_holding_pct": 53.37,
+        "institutional_holding_pct": 24.48,
+        "dividend_yield_pct": 0.09,
+        "current_ratio": 28.8,
+        "beta": 0.015,
+        "target_mean": 261.42856,
+        "target_low": 225.0,
+        "target_high": 320.0,
+        "analyst_count": 7,
+        "current_price": 232.78,
+        "business_summary": "Capri Global Capital Limited, a non-banking financial company, provides financial services in India. It offers home loans; micro, small, and medium enterprises (MSME) loans; construction finance; small business loans; loans against property; and gold loans, as well as indirect lending, car loan distribution, and insurance distribution services. The company was formerly known as Money Matters Financial Services Limited and changed its name to Capri Global Capital Limited in July 2013. The company was incorporated in 1994 and is based in Mumbai, India."
       },
       "benchmark": {
         "industry": "Financial Services",
         "peers": 97,
-        "trailing_pe": 19.0,
-        "price_to_book": 2.08,
+        "trailing_pe": 19.2,
+        "price_to_book": 2.07,
         "roe_pct": 14.27,
         "debt_to_equity": 169.82,
         "revenue_growth_pct": 17.6,
@@ -690,650 +528,461 @@
         "factors": [
           {
             "name": "Trailing P/E",
-            "value": "6.6",
-            "peer_value": "19.0",
+            "value": "17.2",
+            "peer_value": "19.2",
             "stance": "bull",
             "note": "Cheaper than the typical peer on trailing earnings."
           },
           {
             "name": "Price / Book",
-            "value": "1.3",
+            "value": "2.8",
             "peer_value": "2.1",
-            "stance": "bull",
-            "note": "Trades at a lower multiple of book value than peers."
+            "stance": "bear",
+            "note": "Trades at a premium to peer book value."
           },
           {
             "name": "Return on Equity",
-            "value": "21.7%",
+            "value": "17.9%",
             "peer_value": "14.3%",
             "stance": "bull",
             "note": "Converts shareholder capital into profit better than peers."
           },
           {
             "name": "Debt / Equity",
-            "value": "720.5",
+            "value": "387.6",
             "peer_value": "169.8",
             "stance": "bear",
             "note": "More leveraged than peers, which amplifies any downturn."
           },
           {
             "name": "Revenue growth (yoy)",
-            "value": "10.5%",
+            "value": "47.8%",
             "peer_value": "17.6%",
-            "stance": "bear",
-            "note": "Growing more slowly than the sector."
-          },
-          {
-            "name": "Net margin",
-            "value": "93.1%",
-            "peer_value": "33.2%",
-            "stance": "bull",
-            "note": "Keeps more of every rupee of revenue than peers."
-          }
-        ],
-        "bull_case": [
-          "Trailing P/E 6.6 vs sector 19.0. Cheaper than the typical peer on trailing earnings.",
-          "Price / Book 1.3 vs sector 2.1. Trades at a lower multiple of book value than peers.",
-          "Return on Equity 21.7% vs sector 14.3%. Converts shareholder capital into profit better than peers.",
-          "Net margin 93.1% vs sector 33.2%. Keeps more of every rupee of revenue than peers.",
-          "Earnings grew 28% year on year, which is what has to keep happening for a re-rating to hold.",
-          "Promoters hold 75%, so their interests stay tied to the share price.",
-          "1 analysts publish a mean target of 214, 45% above the current price.",
-          "Still 32% below its 52-week high, leaving recovery room if the business itself is intact."
-        ],
-        "bear_case": [
-          "Debt / Equity 720.5 vs sector 169.8. More leveraged than peers, which amplifies any downturn.",
-          "Revenue growth (yoy) 10.5% vs sector 17.6%. Growing more slowly than the sector."
-        ],
-        "invalidators": [
-          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
-          "Debt/equity of 721 means a rate rise or a refinancing squeeze hits earnings before it hits peers.",
-          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
-        ],
-        "data_gaps": [
-          "Only 1 analysts cover this name, so the consensus target is thin and moves easily."
-        ],
-        "bull_count": 4,
-        "bear_count": 2
-      },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Housing & Urban Development Corporation Ltd. (HUDCO) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-29 to 2026-12-29, +5.6% cumulative\n- Daily gains: 2026-12-29 +5.63%\n- Last close: Rs 153.96\n- Sector: Financial Services\n- Median 20-day turnover: Rs 22.2 crore\n- Volume vs 20-day median: 17.13x\n- Distance from 52-week high: -32.1%\n- Return 1M / 3M / 1Y: -1.1% / -11.0% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +5.6%\n- Sector median over the same window: -0.4%\n- Excess vs sector: +6.0 pp\n- Broad market median: -0.4%\n\n### NSE filings in the window\n\n- 2026-12-29 [neutral] Copy of Newspaper Publication - Routine or administrative disclosure\n  Housing & Urban Development Corporation Limited has informed the Exchange about Copy of Newspaper Publication- Opening of special window for transfer anddematerialisation requests \n\n### Caution flags my engine raised\n\n- Thin liquidity - median daily turnover is only Rs 22 crore\n\n### Recent headlines (unverified, from Google News)\n\n- HUDCO Share Price Gains as Company Commits ₹5,000 Crore for Dharavi Redevelopment Project’s Phase-1 Housing and Commercial Development - Kotak Neo\n- HUDCO Share Price Jumps 7%: Relief Rally or New Uptrend? - Univest\n- Housing & Urban Development Corporation Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- Hudco shares tumble 8% after mixed Q4 results; analyst suggests caution - Business Standard\n- HUDCO board to consider September results, interim dividend - Multibagg AI\n- HUDCO shares jump over 3% as loan sanctions soar 93% YoY to ₹65,485 crore in Q1; check business updates - Upstox\n\n## Fundamentals\n\n- Market cap: Rs 29,552 crore\n- Trailing P/E: 6.631626\n- Forward P/E: 6.150833\n- Price/Book: 1.2875035\n- Return on equity: 21.74%\n- Debt/Equity: 720.522\n- Revenue growth (yoy): 10.5%\n- Earnings growth (yoy): 28.2%\n- Operating margin: 74.3%\n- Net margin: 93.08%\n- Promoter holding: 75.0%\n- Institutional holding: 9.67%\n- Dividend yield: 3.51%\n- Analyst count: 1\n- Mean target price: 214.0\n\n### Sector medians (Financial Services, 97 Nifty 500 peers)\n\n- Trailing P/E: 19.0\n- Price/Book: 2.08\n- Return on equity: 14.27%\n- Debt/Equity: 169.82\n- Revenue growth: 17.6%\n- Net margin: 33.2%\n\n### Data my engine could not get\n\n- Only 1 analysts cover this name, so the consensus target is thin and moves easily.\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
-    }
-  ],
-  "top_losers": [
-    {
-      "symbol": "INOXWIND",
-      "name": "Inox Wind Ltd.",
-      "industry": "Capital Goods",
-      "isin": "INE066P01011",
-      "last_close": 49.5,
-      "cumulative_pct": -8.16,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "is_current": true,
-      "median_turnover_cr": 69.3,
-      "volume_ratio": 5.76,
-      "pct_from_52w_high": -61.3,
-      "returns": {
-        "m1": -7.2,
-        "m3": -32.3,
-        "y1": null
-      },
-      "days": [
-        {
-          "date": "2026-12-29",
-          "close": 49.5,
-          "gain_pct": -8.16,
-          "volume": 74521922
-        }
-      ],
-      "attribution": {
-        "verdict": "unexplained",
-        "headline": "Company-specific, but nothing disclosed to explain it",
-        "explanation": [
-          "The stock fell -8.2% over the session 2026-12-29.",
-          "Its sector (Capital Goods) moved -0.6% over the same window, with 38% of its 69 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 37% advancing on the last session.",
-          "The stock lagged its sector by 7.5 percentage points, yet filed no disclosure in the window that would account for it.",
-          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
-          "Volume ran 5.8x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
-        ],
-        "stock_streak_pct": -8.16,
-        "sector_streak_pct": -0.62,
-        "market_streak_pct": -0.38,
-        "excess_vs_sector_pct": -7.54,
-        "sector_breadth_pct": 38.0,
-        "volume_ratio": 5.76,
-        "cautions": [],
-        "filings": [
-          {
-            "date": "2026-12-30",
-            "time": "15:39",
-            "category": "Trading Window",
-            "summary": "Inox Wind Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/INOXWIND_30122026153842_Closure_of_Trading_Window-_Q3.pdf",
-            "bucket": "neutral",
-            "label": "Routine or administrative disclosure"
-          }
-        ],
-        "headlines": [
-          {
-            "title": "Inox Wind Share Price Falling: Why It Is 61% Below High - Univest",
-            "source": "Univest",
-            "published": "Tue, 29 Dec 2026 07:03:17 GMT",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcTBtNDZVXzVsc1pRZ215SFdmOFJMQTVwSS1RM0p0WmNNcGZ4YUNWS2lWMDVCeGNKcnhCRklCS2czbDM0UGgtRnIzekU4MkFCZElWdV9UWGFSMC1xTXdyUkpKb1BlNE85dS1vbjkycUN1OTFJNzlQbk54S2JqZjFLaGVraw?oc=5"
-          },
-          {
-            "title": "Inox Wind Ltd. Market Cap – NSE:INOXWIND - TradingView",
-            "source": "TradingView",
-            "published": "Wed, 23 Dec 2026 15:41:19 GMT",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GajI5dG5JZVEtQVhFOTQ1SmVFQ3BxaGlvaHVLVVdtMXdTdmtlYVFQX0FjTmZrc21KempHRWtFUVUzYXdEVjI0OVRvQ1RBc0x2RDZuZHNoaUIyanFRaG1SSm5GZEZwVkMwMnM2dVJSakdEUXd0TThXZF9xdw?oc=5"
-          },
-          {
-            "title": "Inox Wind Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-            "source": "NDTV Profit",
-            "published": "Wed, 20 May 2026 17:25:59 GMT",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fdTdGT1RRUmdoOVN4X0hXcE9Yc2dEcF82aHBtYmlSSnNVNDZCRkJobTNDTTF5alkzMkQ0Znc5a0dBUlZlc3FPMFhPWG5xRDM5YkJsQm5Wdjd1amNKMDB6cVV0N3hMcjg3bGdELW9odmdsUEJza2JJ?oc=5"
-          },
-          {
-            "title": "Inox Wind Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-            "source": "Alice Blue",
-            "published": "Tue, 25 Aug 2026 20:37:26 GMT",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yQTRSVEx1YzNCNWROUEJGRzA3S1UxVDlmUHJSOGpIOHlCWVcwREs4al9td01HVFZ1cXo2U2s2SlNlVmdzay12RlpBaE1obUxGbjNTRmlRSUdlYk5PQ09QLURVOGFKd245NFlF?oc=5"
-          },
-          {
-            "title": "Inox Wind Limited (NSE:INOXWIND) Analysts Just Slashed This Year's Estimates - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Thu, 13 Aug 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMnhPSzVlcDNlc1JsVk81eDFrTzlMdEhybTBNX0RMaWNjaGNxeXBiZV9ReUVQNy0tZ2c3c0Z2bk1pUmpuWEtQX01ZbWxzcUFpaWIyQTJfRXg4ZnVqQ0tiME9YbXpvWVRRZnk0SVRGazNFM2tUcC1IZ3VScktRbHl4cUpfMWlxM09hUGRVSTlXUTRaeFByckJMbnBfNTNEV29KLVEteE04bDMyTlRXMk5BUkhjb1ZpYkZnZU03SHBVN3prWTU2dkdWM2owU1paZ3VLV0RZUFpfV3U?oc=5"
-          },
-          {
-            "title": "INOXWIND Forecast — Price Target — Prediction for 2027 - TradingView",
-            "source": "TradingView",
-            "published": "Fri, 26 Jun 2026 02:31:53 GMT",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LYXNKek5VdzV4bkh5OVBYV0oxRWtsdkNfWWdyX2hybEpLcTJlUHd2YkstUTAxQmpsRWN5anBkZVFLUS02Wk1nZzlvRWxKYU5QOVY2cGJ3MUtiNlBlV0dlWF9ja0dNM2p3dFVZSDFSZEVJQzA3b01KcUJnRQ?oc=5"
-          }
-        ]
-      },
-      "fundamentals": {
-        "symbol": "INOXWIND",
-        "market_cap_cr": 8029.0,
-        "trailing_pe": 24.072538,
-        "forward_pe": 12.12001,
-        "price_to_book": 1.1833324,
-        "roe_pct": 4.84,
-        "debt_to_equity": 30.773,
-        "revenue_growth_pct": 21.0,
-        "earnings_growth_pct": -51.4,
-        "operating_margin_pct": 13.42,
-        "profit_margin_pct": 6.72,
-        "promoter_holding_pct": 47.23,
-        "institutional_holding_pct": 16.86,
-        "dividend_yield_pct": 0.0,
-        "current_ratio": 2.149,
-        "beta": 0.527,
-        "target_mean": 100.16667,
-        "target_low": 72.0,
-        "target_high": 138.0,
-        "analyst_count": 6,
-        "current_price": 46.46,
-        "business_summary": "Inox Wind Limited engages in the manufacture and sale of wind turbine generators and components for independent power producers, utilities, public sector undertakings, businesses, and private investors in India. It provides rotor, generator, braking system, gear box, and towers. The company also offers infrastructure services, such as wind resource assessment and site screening, land acquisition and infra development, development and construction of power evacuation infrastructure, commissioning and stabilization; and operations and maintenance services; and value-added services. Inox Wind Limited was incorporated in 2009 and is based in Noida, India."
-      },
-      "benchmark": {
-        "industry": "Capital Goods",
-        "peers": 68,
-        "trailing_pe": 43.14,
-        "price_to_book": 6.54,
-        "roe_pct": 15.8,
-        "debt_to_equity": 10.73,
-        "revenue_growth_pct": 24.05,
-        "profit_margin_pct": 11.15
-      },
-      "scorecard": {
-        "factors": [
-          {
-            "name": "Trailing P/E",
-            "value": "24.1",
-            "peer_value": "43.1",
-            "stance": "bull",
-            "note": "Cheaper than the typical peer on trailing earnings."
-          },
-          {
-            "name": "Price / Book",
-            "value": "1.2",
-            "peer_value": "6.5",
-            "stance": "bull",
-            "note": "Trades at a lower multiple of book value than peers."
-          },
-          {
-            "name": "Return on Equity",
-            "value": "4.8%",
-            "peer_value": "15.8%",
-            "stance": "bear",
-            "note": "Earns less on shareholder capital than peers do."
-          },
-          {
-            "name": "Debt / Equity",
-            "value": "30.8",
-            "peer_value": "10.7",
-            "stance": "bear",
-            "note": "More leveraged than peers, which amplifies any downturn."
-          },
-          {
-            "name": "Revenue growth (yoy)",
-            "value": "21.0%",
-            "peer_value": "24.1%",
-            "stance": "bear",
-            "note": "Growing more slowly than the sector."
-          },
-          {
-            "name": "Net margin",
-            "value": "6.7%",
-            "peer_value": "11.2%",
-            "stance": "bear",
-            "note": "Thinner margins than peers."
-          }
-        ],
-        "bull_case": [
-          "Trailing P/E 24.1 vs sector 43.1. Cheaper than the typical peer on trailing earnings.",
-          "Price / Book 1.2 vs sector 6.5. Trades at a lower multiple of book value than peers.",
-          "6 analysts publish a mean target of 100, 116% above the current price.",
-          "Still 61% below its 52-week high, leaving recovery room if the business itself is intact."
-        ],
-        "bear_case": [
-          "Return on Equity 4.8% vs sector 15.8%. Earns less on shareholder capital than peers do.",
-          "Debt / Equity 30.8 vs sector 10.7. More leveraged than peers, which amplifies any downturn.",
-          "Revenue growth (yoy) 21.0% vs sector 24.1%. Growing more slowly than the sector.",
-          "Net margin 6.7% vs sector 11.2%. Thinner margins than peers.",
-          "Earnings fell 51% year on year, so the price move is running ahead of profits."
-        ],
-        "invalidators": [
-          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
-          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
-        ],
-        "data_gaps": [],
-        "bull_count": 2,
-        "bear_count": 4
-      },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Inox Wind Ltd. (INOXWIND) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-29 to 2026-12-29, -8.2% cumulative\n- Daily gains: 2026-12-29 -8.16%\n- Last close: Rs 49.50\n- Sector: Capital Goods\n- Median 20-day turnover: Rs 69.3 crore\n- Volume vs 20-day median: 5.76x\n- Distance from 52-week high: -61.3%\n- Return 1M / 3M / 1Y: -7.2% / -32.3% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -8.2%\n- Sector median over the same window: -0.6%\n- Excess vs sector: -7.5 pp\n- Broad market median: -0.4%\n\n### NSE filings in the window\n\n- 2026-12-30 [neutral] Trading Window - Routine or administrative disclosure\n  Inox Wind Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\n\n### Recent headlines (unverified, from Google News)\n\n- Inox Wind Share Price Falling: Why It Is 61% Below High - Univest\n- Inox Wind Ltd. Market Cap – NSE:INOXWIND - TradingView\n- Inox Wind Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- Inox Wind Ltd Share Price Today NSE/BSE Charts - Alice Blue\n- Inox Wind Limited (NSE:INOXWIND) Analysts Just Slashed This Year's Estimates - Simply Wall St\n- INOXWIND Forecast — Price Target — Prediction for 2027 - TradingView\n\n## Fundamentals\n\n- Market cap: Rs 8,029 crore\n- Trailing P/E: 24.072538\n- Forward P/E: 12.12001\n- Price/Book: 1.1833324\n- Return on equity: 4.84%\n- Debt/Equity: 30.773\n- Revenue growth (yoy): 21.0%\n- Earnings growth (yoy): -51.4%\n- Operating margin: 13.42%\n- Net margin: 6.72%\n- Promoter holding: 47.23%\n- Institutional holding: 16.86%\n- Dividend yield: 0.0%\n- Analyst count: 6\n- Mean target price: 100.16667\n\n### Sector medians (Capital Goods, 68 Nifty 500 peers)\n\n- Trailing P/E: 43.14\n- Price/Book: 6.54\n- Return on equity: 15.8%\n- Debt/Equity: 10.73\n- Revenue growth: 24.05%\n- Net margin: 11.15%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
-    },
-    {
-      "symbol": "KAYNES",
-      "name": "Kaynes Technology India Ltd.",
-      "industry": "Capital Goods",
-      "isin": "INE918Z01012",
-      "last_close": 2584.9,
-      "cumulative_pct": -5.11,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "is_current": true,
-      "median_turnover_cr": 175.3,
-      "volume_ratio": 2.24,
-      "pct_from_52w_high": -42.7,
-      "returns": {
-        "m1": -5.1,
-        "m3": -26.3,
-        "y1": null
-      },
-      "days": [
-        {
-          "date": "2026-12-29",
-          "close": 2584.89990234375,
-          "gain_pct": -5.11,
-          "volume": 1359067
-        }
-      ],
-      "attribution": {
-        "verdict": "unexplained",
-        "headline": "Company-specific, but nothing disclosed to explain it",
-        "explanation": [
-          "The stock fell -5.1% over the session 2026-12-29.",
-          "Its sector (Capital Goods) moved -0.6% over the same window, with 38% of its 69 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 37% advancing on the last session.",
-          "The stock lagged its sector by 4.5 percentage points, yet filed no disclosure in the window that would account for it.",
-          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move."
-        ],
-        "stock_streak_pct": -5.11,
-        "sector_streak_pct": -0.62,
-        "market_streak_pct": -0.38,
-        "excess_vs_sector_pct": -4.49,
-        "sector_breadth_pct": 38.0,
-        "volume_ratio": 2.24,
-        "cautions": [],
-        "filings": [
-          {
-            "date": "2026-12-28",
-            "time": "14:26",
-            "category": "Trading Window",
-            "summary": "Kaynes Technology India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_28122026142532_LetterTradingwindowQ327.pdf",
-            "bucket": "neutral",
-            "label": "Routine or administrative disclosure"
-          }
-        ],
-        "headlines": [
-          {
-            "title": "Kaynes Technology Share Price - Upstox",
-            "source": "Upstox",
-            "published": "Wed, 30 Dec 2026 08:31:34 GMT",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0bkxRSFNXYVhJdEU2UkhaeWFwMG1jMGcxYmNiN21rMGxkellDWTU2QWpSaktvdFh6eGpBSHlmTjdCTTE2ME9wU3JLcGN6YnoxUzFvcXBEdFoyYmpvRmRibG5YUi0tTEZMZGx1YkpVMS1QZw?oc=5"
-          },
-          {
-            "title": "Volume shocker: Kaynes tanks 10% on trades of 4 mn shares; hits 3-year low - Business Standard",
-            "source": "Business Standard",
-            "published": "Wed, 30 Dec 2026 08:33:34 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSU82bm5vVndVQVFGRzdjNkxEWHRuRU9xdGhSellaZFFOQXdwYnlVWVg2bE1NUVA4UWJPSm9EQlVEam9BNk9KdkowUlJDVWJ4SzJEZkFTRWZTVHJ4Tmsxamt5eHdFalVBRm1kek04LWZvakFoVHNTa1pRZG1rQXVzelBuay15ZTB1Q2RtbUFfMFZqaFBkQk1YMWEwTnRhZDhqZEU4RU9xYVBQODhVN3ZkUTd1Z2o3Q0hFcnY5TVgteDNleFhhcWk0NW1kUExwMHAxYnU2dNIB2gFBVV95cUxNenUyNE9qZEFIQ2UxNTQ2V21wa2NUNmZjRENkdEU1OE1YcVdVY1YxMFlpWGU1NnVsaGVaSU5LZ1RwallZWC1aRGgycy11dk5IeXNWOHJHcVVFSkhWV00yNnZxZFk3aUFjV2Q0V0pNNzNWaWFtYkhYcHF0TzBFQmFTTkRVNGRFaXd3cjFTZjVQVmtEUlNvbEVzaThCQjBES1ZFUkp3Ym1KdnBuQkNuckEzM2tlUldYVGlIRmVYZWtIWFZ4UFpBYllsTGxyZTNRdHFrajBrU1dOZlJPQQ?oc=5"
-          },
-          {
-            "title": "Kaynes Technology Shares Jump Over 9% Over Jefferies’ Positive View - Equitypandit",
-            "source": "Equitypandit",
-            "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmtHQXR6Qkx2YWN5X3ppZVJGTXdWRUFnZTNhZFJHYmVIUDZFNGNaTG5KUTFIcjRUM05qelVqN2FvVlFTUmR6djUwY1djeVYwWEtoaXlJU0tIR3o1b2FkVlhYTXFBTFdXRjZPaVFCRnA3bkJKTDJTMW1xR280WnhNcjdCdmI0Z1FvZkpib3phU2xLZkFWSWFTeUlBZw?oc=5"
-          },
-          {
-            "title": "Kaynes Technology Share Price Hits 10% Lower Circuit In Early Trading After Q2 Profit Falls 61.6% To ₹45.4 Crore - Kotak Neo",
-            "source": "Kotak Neo",
-            "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzZSWFBzMUhZQXNWV2tmaFRDbldPcFdpLXBuekMyLXhNNzQxT0p5VGttNzcxanpSNTFnZnJUb3NIaTZtbFdQamxKNnRIT1pUaVNyMG0zUXpsTjBFYm9RdmhRQWdfdGd5OU14dzhZN3UtS2JFVEFCWkJuSjdPdDVNZm1LcmxrNmg1cjZKSQ?oc=5"
-          },
-          {
-            "title": "Kaynes Technology India (NSEI:KAYNES) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Tue, 22 Dec 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3JQYmJBeVIxekxzeElJc21MNGxVRDNveWFUM2VvOTJBbmZwbHN0UkNvMHEzN2FCMXNwdUwtbGd1VWVVdEdDdS1xMzNYYVVYTGtjSFJrcGVTQWhFanZYWHNSQURNZHoycnBZaTFfVGJkTzVrN080cEVIMWxhUmZoQU95SGFEMWhxOG9hWWJn?oc=5"
-          },
-          {
-            "title": "KAYNES Forecast — Price Target — Prediction for 2027 - TradingView",
-            "source": "TradingView",
-            "published": "Thu, 25 Jun 2026 12:38:48 GMT",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xMGx0WWNWQzk2bS1LUEtPTWctMU1XSTJ0SVNWdk01b3hkR21GMzR5QnREY3VRY0ZlNzBSaVFNOVh1ZjgzVm9BTnpiNzU2TGN3bjdVOUo2VzFBbks5MUltQjJZTFNCXzY1ZF9qa3NSVVBiVngwVlE0RQ?oc=5"
-          }
-        ]
-      },
-      "fundamentals": {
-        "symbol": "KAYNES",
-        "market_cap_cr": 15649.0,
-        "trailing_pe": 60.07742,
-        "forward_pe": 32.58782,
-        "price_to_book": 3.1694427,
-        "roe_pct": 5.56,
-        "debt_to_equity": 37.385,
-        "revenue_growth_pct": 5.1,
-        "earnings_growth_pct": -63.6,
-        "operating_margin_pct": 11.36,
-        "profit_margin_pct": 7.12,
-        "promoter_holding_pct": 54.91,
-        "institutional_holding_pct": 13.99,
-        "dividend_yield_pct": 0.0,
-        "current_ratio": 1.9,
-        "beta": 0.041,
-        "target_mean": 3134.182,
-        "target_low": 2380.0,
-        "target_high": 4015.0,
-        "analyst_count": 22,
-        "current_price": 2328.0,
-        "business_summary": "Kaynes Technology India Limited designs, manufactures, and sells electronic modules and solutions in India and internationally. It provides conceptual design, process engineering, integrated manufacturing, and life cycle support for various industries including automotive, industrial, aerospace and defence, outer-space, medical, railways, internet of things, information technology, and other industries. Kaynes Technology India Limited was founded in 1988 and is based in Mysore, India."
-      },
-      "benchmark": {
-        "industry": "Capital Goods",
-        "peers": 68,
-        "trailing_pe": 41.93,
-        "price_to_book": 6.54,
-        "roe_pct": 15.8,
-        "debt_to_equity": 10.73,
-        "revenue_growth_pct": 24.05,
-        "profit_margin_pct": 11.15
-      },
-      "scorecard": {
-        "factors": [
-          {
-            "name": "Trailing P/E",
-            "value": "60.1",
-            "peer_value": "41.9",
-            "stance": "bear",
-            "note": "More expensive than the typical peer, so more of the growth is already priced in."
-          },
-          {
-            "name": "Price / Book",
-            "value": "3.2",
-            "peer_value": "6.5",
-            "stance": "bull",
-            "note": "Trades at a lower multiple of book value than peers."
-          },
-          {
-            "name": "Return on Equity",
-            "value": "5.6%",
-            "peer_value": "15.8%",
-            "stance": "bear",
-            "note": "Earns less on shareholder capital than peers do."
-          },
-          {
-            "name": "Debt / Equity",
-            "value": "37.4",
-            "peer_value": "10.7",
-            "stance": "bear",
-            "note": "More leveraged than peers, which amplifies any downturn."
-          },
-          {
-            "name": "Revenue growth (yoy)",
-            "value": "5.1%",
-            "peer_value": "24.1%",
-            "stance": "bear",
-            "note": "Growing more slowly than the sector."
-          },
-          {
-            "name": "Net margin",
-            "value": "7.1%",
-            "peer_value": "11.2%",
-            "stance": "bear",
-            "note": "Thinner margins than peers."
-          }
-        ],
-        "bull_case": [
-          "Price / Book 3.2 vs sector 6.5. Trades at a lower multiple of book value than peers.",
-          "Promoters hold 55%, so their interests stay tied to the share price.",
-          "22 analysts publish a mean target of 3134, 35% above the current price.",
-          "Still 43% below its 52-week high, leaving recovery room if the business itself is intact."
-        ],
-        "bear_case": [
-          "Trailing P/E 60.1 vs sector 41.9. More expensive than the typical peer, so more of the growth is already priced in.",
-          "Return on Equity 5.6% vs sector 15.8%. Earns less on shareholder capital than peers do.",
-          "Debt / Equity 37.4 vs sector 10.7. More leveraged than peers, which amplifies any downturn.",
-          "Revenue growth (yoy) 5.1% vs sector 24.1%. Growing more slowly than the sector.",
-          "Net margin 7.1% vs sector 11.2%. Thinner margins than peers.",
-          "Earnings fell 64% year on year, so the price move is running ahead of profits."
-        ],
-        "invalidators": [
-          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
-          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
-        ],
-        "data_gaps": [],
-        "bull_count": 1,
-        "bear_count": 5
-      },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Kaynes Technology India Ltd. (KAYNES) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-29 to 2026-12-29, -5.1% cumulative\n- Daily gains: 2026-12-29 -5.11%\n- Last close: Rs 2,584.90\n- Sector: Capital Goods\n- Median 20-day turnover: Rs 175.3 crore\n- Volume vs 20-day median: 2.24x\n- Distance from 52-week high: -42.7%\n- Return 1M / 3M / 1Y: -5.1% / -26.3% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -5.1%\n- Sector median over the same window: -0.6%\n- Excess vs sector: -4.5 pp\n- Broad market median: -0.4%\n\n### NSE filings in the window\n\n- 2026-12-28 [neutral] Trading Window - Routine or administrative disclosure\n  Kaynes Technology India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\n\n### Recent headlines (unverified, from Google News)\n\n- Kaynes Technology Share Price - Upstox\n- Volume shocker: Kaynes tanks 10% on trades of 4 mn shares; hits 3-year low - Business Standard\n- Kaynes Technology Shares Jump Over 9% Over Jefferies’ Positive View - Equitypandit\n- Kaynes Technology Share Price Hits 10% Lower Circuit In Early Trading After Q2 Profit Falls 61.6% To ₹45.4 Crore - Kotak Neo\n- Kaynes Technology India (NSEI:KAYNES) Stock Forecast & Analyst Predictions - Simply Wall St\n- KAYNES Forecast — Price Target — Prediction for 2027 - TradingView\n\n## Fundamentals\n\n- Market cap: Rs 15,649 crore\n- Trailing P/E: 60.07742\n- Forward P/E: 32.58782\n- Price/Book: 3.1694427\n- Return on equity: 5.56%\n- Debt/Equity: 37.385\n- Revenue growth (yoy): 5.1%\n- Earnings growth (yoy): -63.6%\n- Operating margin: 11.36%\n- Net margin: 7.12%\n- Promoter holding: 54.91%\n- Institutional holding: 13.99%\n- Dividend yield: 0.0%\n- Analyst count: 22\n- Mean target price: 3134.182\n\n### Sector medians (Capital Goods, 68 Nifty 500 peers)\n\n- Trailing P/E: 41.93\n- Price/Book: 6.54\n- Return on equity: 15.8%\n- Debt/Equity: 10.73\n- Revenue growth: 24.05%\n- Net margin: 11.15%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
-    },
-    {
-      "symbol": "FLUOROCHEM",
-      "name": "Gujarat Fluorochemicals Ltd.",
-      "industry": "Chemicals",
-      "isin": "INE09N301011",
-      "last_close": 5254.1,
-      "cumulative_pct": -4.82,
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "is_current": true,
-      "median_turnover_cr": 70.3,
-      "volume_ratio": 1.23,
-      "pct_from_52w_high": -7.3,
-      "returns": {
-        "m1": 8.9,
-        "m3": 17.4,
-        "y1": null
-      },
-      "days": [
-        {
-          "date": "2026-12-29",
-          "close": 5254.10009765625,
-          "gain_pct": -4.82,
-          "volume": 148456
-        }
-      ],
-      "attribution": {
-        "verdict": "unexplained",
-        "headline": "Company-specific, but nothing disclosed to explain it",
-        "explanation": [
-          "The stock fell -4.8% over the session 2026-12-29.",
-          "Its sector (Chemicals) moved -0.6% over the same window, with 35% of its 26 Nifty 500 members advancing on the last session.",
-          "The broad market (median of 499 Nifty 500 names) moved -0.4% over the window, with 37% advancing on the last session.",
-          "The stock lagged its sector by 4.3 percentage points, yet filed no disclosure in the window that would account for it.",
-          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move."
-        ],
-        "stock_streak_pct": -4.82,
-        "sector_streak_pct": -0.56,
-        "market_streak_pct": -0.38,
-        "excess_vs_sector_pct": -4.26,
-        "sector_breadth_pct": 35.0,
-        "volume_ratio": 1.23,
-        "cautions": [],
-        "filings": [
-          {
-            "date": "2026-12-28",
-            "time": "17:05",
-            "category": "Trading Window",
-            "summary": "Gujarat Fluorochemicals Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-            "pdf_url": "https://nsearchives.nseindia.in/corporate/FLUOROCHEM_28122026165912_GFCL-TradingWindowClosure-31December2026.pdf",
-            "bucket": "neutral",
-            "label": "Routine or administrative disclosure"
-          }
-        ],
-        "headlines": [
-          {
-            "title": "Supreet Chemicals Ltd. Nine Monthly results - The Economic Times",
-            "source": "The Economic Times",
-            "published": "Wed, 30 Dec 2026 18:19:58 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUGo5YTZfdWR0dW50akkzX0JHQ0FEYWNVSWkzZ21PYzhEVlZySURTN19KeE5kZ3lMSXFUeTdMWDUxTmVjUFdGQW5YQUlyT0l5YUgwS05uVUhNWjU0MEF4dmpxZW1pNExTRk1PYW9QVHBiOEljUGxvaTZWc3NPNTB3UGYxMXpQRER3R0JJ?oc=5"
-          },
-          {
-            "title": "Gujarat Fluorochemicals (NSEI:FLUOROCHEM) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa3R0cWRFRVJkVGNuZ3dqTFhLNG91TzRocm1oMHhmb290eGhlSUpaMHFQb0gtS0xVZ2g1SHZxNWhUZ1B6WHg4a2o5R3dKRDBEQldLVWtqdHp0Nkt0aEpzSEVTaExTajFqWEw2NFNhRy1yZlg1a19tSnJ2RU9NMGZJdVlBWjZzSHU1UWdLZ1pUeFJUckJzQWNNY3dB?oc=5"
-          },
-          {
-            "title": "FLUOROCHEM Forecast — Price Target — Prediction for 2027 - TradingView",
-            "source": "TradingView",
-            "published": "Thu, 25 Jun 2026 14:45:53 GMT",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wZW15dVNtczRDR0E1UVM3NGpGbDZNYXBUYy1Ha21PT3dNZnpmWGxQb1JNb1BWLS1CWlhyTEMzX3FVMnNkS0U2d0dqbVY4cjZHdDhpOTA1YUgxVnY4dzFyLVdRQ0hHN3hxdk14eFctZTVkZEluVi1rZkRQQlFiQQ?oc=5"
-          },
-          {
-            "title": "Gujarat Fluorochemicals Ltd. Share Price Today - Gujarat Fluorochemicals Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-            "source": "CNBC TV18",
-            "published": "Sat, 03 Jan 2026 16:05:12 GMT",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeURaakxZLXEyNW5OeWVLY1FFaU9MMkhwWTRuNDBUUXdFSzAyeUVBRTVpOGR4ZDBBbTR6ekRtbFQwYXF2S3EzbHFQQUhXaXFWTnk0ZnROSnRzbFdaYXQxbExfVnFjSmRac1JVVG9zWEZXdG0yRDNJSWdTajRxaTYxa0MycDNiNEVYVWpubGRhWnB5SFg0?oc=5"
-          },
-          {
-            "title": "FLUOROCHEM Share Price Today - Gujarat Fluorochemicals on NSE/BSE - scanx.trade",
-            "source": "scanx.trade",
-            "published": "Wed, 16 Oct 2024 14:07:27 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhekU2ZnNJR1R6QzV6b2RJeFBfTlhPVUdzQkdrNHlsVEFYNk96VWpsU2ZrV1JuNThaZ2Z0LUd5dkpNeUQ4NUxJZkJlckJZM2RlZ3NNTGphT2lOM3RickUxbFBNWHF0QQ?oc=5"
-          },
-          {
-            "title": "Gujarat Fluorochemicals' (NSE:FLUOROCHEM) five-year earnings growth trails the massive shareholder returns - Simply Wall St",
-            "source": "Simply Wall St",
-            "published": "Thu, 05 Feb 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUjFKNEVIY0Itdnh2a3dwNXRMbHYxLWhVM253dXdKa1FIZnNQUm5wSnRZQkozU3h3Tm9TSUh5SnpUTmJTemk3MHRyTklqa21WODg4V05VRUZfNE9RU1JMc3ZOX1EyQmJVUEdRT01iT3h1cVdZWVVYTlVnalZrYThjZGE1bXVJX0xsUUFGdE1JbDZqQ2hyQnBFOVBwUEtleUZ1QzJTWnlBOHJUbkx5R2N2c2FRejd5Zm1nZ0l2NDZSYXpjTFg0Z21Md01FazNHZ0MtWGpaTGZLQi15cmJFYVUwU0UzTVB5NkFq0gHuAUFVX3lxTE1kd3BZZkFmOE9HSXQ0NDRMTVpzSTc1Z2E5dmpsbVNlN0tOQnV5MkRqdWhUcEJMMHRMRDVJeDRFM0JtUzNGVU1CVE85bFYtc1ZxQnZ5UjRpczh4NHo5Y0xDNG5PWUVfdC1WUVRJdURCcmZ4ZlRBS3NQZ2RlcW1yaTZRcGlFU3JJTzFJaHdva0M1a0pRZ0RwNWFYWnVjMUsyemE0SW9yXzVsY013MDVSN1BrcXlfZWpxaURvWEtXVXdOWnh6SzRoaERqNkhDaURLZ1lMWmpHLUxlNkIyQndrRWxLakRmMXZMbFNBMG9ON0E?oc=5"
-          }
-        ]
-      },
-      "fundamentals": {
-        "symbol": "FLUOROCHEM",
-        "market_cap_cr": 61576.0,
-        "trailing_pe": 91.16116,
-        "forward_pe": 50.135086,
-        "price_to_book": 7.341193,
-        "roe_pct": 8.3,
-        "debt_to_equity": 26.223,
-        "revenue_growth_pct": 45.5,
-        "earnings_growth_pct": 35.6,
-        "operating_margin_pct": 17.61,
-        "profit_margin_pct": 11.88,
-        "promoter_holding_pct": 66.44,
-        "institutional_holding_pct": 14.51,
-        "dividend_yield_pct": 0.06,
-        "current_ratio": 1.622,
-        "beta": 0.049,
-        "target_mean": 5061.706,
-        "target_low": 3000.0,
-        "target_high": 8829.0,
-        "analyst_count": 17,
-        "current_price": 5605.5,
-        "business_summary": "Gujarat Fluorochemicals Limited engages in the manufacture and trading of refrigerant gases, fluorochemicals, fluoropolymers, battery chemicals, wind energy, and renewable energy solutions in India, Europe, the United States, and internationally. It provides caustic soda, carbon tetrachloride, chlorine, methylene di chloride, hydrochloric acid, sodium hydrogen sulphate, hydrogen gas, fluorspar, chloroform, and anhydrous hydrogen chloride. The company offers its products under the INOFLON, FLUONOX, INOFLAR, INOLUB, and Refron brands. It provides its products to agrochemicals, pharmaceuticals, battery materials, and other sectors. It also engages in design, develop, manufacture, export, import, assemble, fit, repair, convert, over-haul, alter, maintain, and improve all types of semiconductor devices, integrated circuits, electronic components, software, devices, technologies, equipment and appliances, and electronic devices. In addition, the company provides PTFE, micro powders, PVDF, FEP, FKM, and PPA; and battery chemicals, including lithium hexafluorophosphate, electrolyte formulations, PVDF and PTFE binders, LFP cathode active material, and additives. The company was formerly known as Inox Fluorochemicals Limited and changed its name to Gujarat Fluorochemicals Limited in July 2019. The company was incorporated in 1987 and is headquartered in Noida, India. Gujarat Fluorochemicals Limited operates as a subsidiary of Inox Leasing and Finance Limited."
-      },
-      "benchmark": {
-        "industry": "Chemicals",
-        "peers": 25,
-        "trailing_pe": 31.67,
-        "price_to_book": 3.28,
-        "roe_pct": 12.44,
-        "debt_to_equity": 27.0,
-        "revenue_growth_pct": 12.3,
-        "profit_margin_pct": 11.08
-      },
-      "scorecard": {
-        "factors": [
-          {
-            "name": "Trailing P/E",
-            "value": "91.2",
-            "peer_value": "31.7",
-            "stance": "bear",
-            "note": "More expensive than the typical peer, so more of the growth is already priced in."
-          },
-          {
-            "name": "Price / Book",
-            "value": "7.3",
-            "peer_value": "3.3",
-            "stance": "bear",
-            "note": "Trades at a premium to peer book value."
-          },
-          {
-            "name": "Return on Equity",
-            "value": "8.3%",
-            "peer_value": "12.4%",
-            "stance": "bear",
-            "note": "Earns less on shareholder capital than peers do."
-          },
-          {
-            "name": "Debt / Equity",
-            "value": "26.2",
-            "peer_value": "27.0",
-            "stance": "neutral",
-            "note": "In line with the sector."
-          },
-          {
-            "name": "Revenue growth (yoy)",
-            "value": "45.5%",
-            "peer_value": "12.3%",
             "stance": "bull",
             "note": "Growing the top line faster than the sector."
           },
           {
             "name": "Net margin",
-            "value": "11.9%",
-            "peer_value": "11.1%",
+            "value": "36.4%",
+            "peer_value": "33.2%",
             "stance": "neutral",
             "note": "In line with the sector."
           }
         ],
         "bull_case": [
-          "Revenue growth (yoy) 45.5% vs sector 12.3%. Growing the top line faster than the sector.",
-          "Earnings grew 36% year on year, which is what has to keep happening for a re-rating to hold.",
-          "Promoters hold 66%, so their interests stay tied to the share price."
+          "Trailing P/E 17.2 vs sector 19.2. Cheaper than the typical peer on trailing earnings.",
+          "Return on Equity 17.9% vs sector 14.3%. Converts shareholder capital into profit better than peers.",
+          "Revenue growth (yoy) 47.8% vs sector 17.6%. Growing the top line faster than the sector.",
+          "Earnings grew 78% year on year, which is what has to keep happening for a re-rating to hold.",
+          "Promoters hold 53%, so their interests stay tied to the share price.",
+          "7 analysts publish a mean target of 261, 12% above the current price."
         ],
         "bear_case": [
-          "Trailing P/E 91.2 vs sector 31.7. More expensive than the typical peer, so more of the growth is already priced in.",
-          "Price / Book 7.3 vs sector 3.3. Trades at a premium to peer book value.",
-          "Return on Equity 8.3% vs sector 12.4%. Earns less on shareholder capital than peers do.",
-          "17 analysts publish a mean target of 5062, 10% below the current price."
+          "Price / Book 2.8 vs sector 2.1. Trades at a premium to peer book value.",
+          "Debt / Equity 387.6 vs sector 169.8. More leveraged than peers, which amplifies any downturn."
+        ],
+        "invalidators": [
+          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
+          "Debt/equity of 388 means a rate rise or a refinancing squeeze hits earnings before it hits peers.",
+          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
+        ],
+        "data_gaps": [],
+        "bull_count": 3,
+        "bear_count": 2
+      },
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Capri Global Capital Ltd. (CGCL) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-31 to 2026-12-31, +8.2% cumulative\n- Daily gains: 2026-12-31 +8.24%\n- Last close: Rs 232.78\n- Sector: Financial Services\n- Median 20-day turnover: Rs 188.4 crore\n- Volume vs 20-day median: 1.96x\n- Distance from 52-week high: -16.8%\n- Return 1M / 3M / 1Y: 3.7% / -6.5% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +8.2%\n- Sector median over the same window: +0.9%\n- Excess vs sector: +7.3 pp\n- Broad market median: +0.9%\n\n### NSE filings in the window\n\n- 2026-12-30 [neutral] General Updates - Routine or administrative disclosure\n  Capri Global Capital Limited has informed the Exchange about General Updates - Certificate for Payment of Interest (BSE Listed)\n- 2026-12-29 [neutral] Change in Management - Routine or administrative disclosure\n  Capri Global Capital Limited has informed the Exchange about Change in Senior Management Personnel pursuant to change in roles and organisational & reporting structure\n- 2026-12-29 [neutral] Trading Window - Routine or administrative disclosure\n  Capri Global Capital Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\n\n### Recent headlines (unverified, from Google News)\n\n- CGCL Forecast — Price Target — Prediction for 2027 - TradingView\n- Capri Global Capital Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- Capri Global Capital Ltd Share Price Today NSE/BSE Charts - Alice Blue\n- Capri Global Capital (NSEI:CGCL) Stock Forecast & Analyst Predictions - Simply Wall St\n- Capri Global Capital Ltd. Share Price Today - Capri Global Capital Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- Capri Global Capital CGCL QIP Closure and Price December 2026 - Kalkine India\n\n## Fundamentals\n\n- Market cap: Rs 26,124 crore\n- Trailing P/E: 17.154016\n- Forward P/E: 10.661681\n- Price/Book: 2.8145478\n- Return on equity: 17.91%\n- Debt/Equity: 387.631\n- Revenue growth (yoy): 47.8%\n- Earnings growth (yoy): 77.5%\n- Operating margin: 48.25%\n- Net margin: 36.36%\n- Promoter holding: 53.37%\n- Institutional holding: 24.48%\n- Dividend yield: 0.09%\n- Analyst count: 7\n- Mean target price: 261.42856\n\n### Sector medians (Financial Services, 97 Nifty 500 peers)\n\n- Trailing P/E: 19.2\n- Price/Book: 2.07\n- Return on equity: 14.27%\n- Debt/Equity: 169.82\n- Revenue growth: 17.6%\n- Net margin: 33.2%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+    },
+    {
+      "symbol": "POLYCAB",
+      "name": "Polycab India Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE455K01017",
+      "last_close": 7300.0,
+      "cumulative_pct": 8.16,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "is_current": true,
+      "median_turnover_cr": 210.2,
+      "volume_ratio": 11.53,
+      "pct_from_52w_high": -27.6,
+      "returns": {
+        "m1": -3.7,
+        "m3": -10.9,
+        "y1": null
+      },
+      "days": [
+        {
+          "date": "2026-12-31",
+          "close": 7300.0,
+          "gain_pct": 8.16,
+          "volume": 3203685
+        }
+      ],
+      "attribution": {
+        "verdict": "unexplained",
+        "headline": "Company-specific, but nothing disclosed to explain it",
+        "explanation": [
+          "The stock gained +8.2% over the session 2026-12-31.",
+          "Its sector (Capital Goods) moved +1.3% over the same window, with 69% of its 68 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 497 Nifty 500 names) moved +0.9% over the window, with 71% advancing on the last session.",
+          "The stock outpaced its sector by 6.9 percentage points, yet filed no disclosure in the window that would account for it.",
+          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
+          "Volume ran 11.5x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
+        ],
+        "stock_streak_pct": 8.16,
+        "sector_streak_pct": 1.27,
+        "market_streak_pct": 0.94,
+        "excess_vs_sector_pct": 6.89,
+        "sector_breadth_pct": 69.0,
+        "volume_ratio": 11.53,
+        "cautions": [],
+        "filings": [
+          {
+            "date": "2026-12-28",
+            "time": "16:08",
+            "category": "Trading Window",
+            "summary": "Polycab India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_28122026160632_Intimation_Trading_Window_Closure.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          }
+        ],
+        "headlines": [
+          {
+            "title": "Polycab, Havells, RR Kabel, KEI shares jump up to 9%; here's why wires & cables stocks are up today - Fortune India",
+            "source": "Fortune India",
+            "published": "Thu, 31 Dec 2026 04:14:59 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnViamV0SnlHeHRvY2VyaW9OYjBpSzdDa250b3ROTTg5cEJNdlRHa0hBd0lFUkdrbExOMFFvMUY0Um5ickt4RXBham8tbjloTXpmZF9hbktMMnZPblVTR01wd3ZGVlQ5TXFrbEp4ZGxXYjJ4U3JWYnZFVU1KRXBvYzJmLXl4TC1kMjBZbGNtd2dVNVJoR2JaM2hKOWJZTjVRb3N4UE9zMUtKLWd4WHpJX2pLemNicUZHbXNMUWw2VllaTkxnWDJyc19jRlNNYUI10gHeAUFVX3lxTE55SDZKUkgwbHVYejczQmU5dlp1MkNVRXEyQXpTREV3alZuY0I1N2R1aVR5RmczQjlJaVdMRU5DcExJZS1rY2FYb3pCb1ZEZ2JBNEVBbTlIazI5SF92T2dKdTBTS0tRX2lmTVpfZ3NkTXNCMnZmNjVOWURZV3FVV0E0dG54VGZ0WTBBamNUeF9rT05ad0RiWmwzQ1JvV1Y3VUIxS0xmV1h2U19YYXgzdWlxMHFrUjhYZ1QxQ0tCNVFDSUR5VldsYUlCT28xVEo5WmlaMlpCWjZCYUoteVJjQQ?oc=5"
+          },
+          {
+            "title": "Polycab, KEI, RR Kabel and Havells Share Prices Rally up to 9% Today After Copper Prices Surge 13% on LME - Kotak Neo",
+            "source": "Kotak Neo",
+            "published": "Thu, 31 Dec 2026 05:32:44 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNTBJN3p6ZzlUZE8yMUgwMFBmSFF5N3BweE1hX0RKZm9rNjhFZGZZSjhnYzJJcm1TdHVpZWFaLTkwR2l0bHJlRG5aVE5sRGVwLXlXZENoRFVDaUt1cl9mNWsyM01PcmFCbGNqeV9yZ3JYU1VBTnl1STNSRWpsQUd6S3BiMVVXQmNaN0hJU0Y5UjVJbzlTNnhFUXpoSnRwWk9BYWZJUTQ1aUVWQ0dacjNNMm51enZfMXhVYVRkcHNrblAwWmFSdkh4NlFWb2dyeHd1NnBTMDlKNjlCOUJLMzhKV1EycTM3MVh2NC0zdQ?oc=5"
+          },
+          {
+            "title": "Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus - Moneycontrol.com",
+            "source": "Moneycontrol.com",
+            "published": "Thu, 31 Dec 2026 04:43:58 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLXNycU51U2hRVXN6ekJMSWlhdGROTlBBZHM5Z0JwZGF6UG12aXZOVzJNbWJaZzVKTURGYXBsczBUem9VMHAyNXZTQUxSallrQmFIYzVaZFRPdGhlUnBadVBiUmoxTU14LUZpVVc2bXBkNFFnWXZCdXZ5YnBLTHctZmJxeU5DNWxzSFlLTE9oLVF0MXFtNHZRbS1aWmxhWlhmYTFQYjAxb3BDa3lLRElOQWZzTmNSdjU5R3pjemRqZWtsaEJ2YXBZN0FLLUZHNW56MkgxWFZQUlJnek54V051aTE0ZXJoSWFBWHZGT0xCcELSAfYBQVVfeXFMTmlhSmRLa25LTTFfVWw4RHFTd0xGYUZoRkVEQUZHNXJVU0Z0dGFsb0o3VDRYOTFNWGFKdE1GVDNFbjVGaEM1cXl1RjEyQUxYMDZSTE1mNEFScFVESXBLTUgySDdLaUl4Q1hpenRyREpzZHJZSUJQSTJCcE5tUUpSRGM4TDh4ZmVwUU9uVVFabFVRSkJjSFZIZlJrNzdLS09uRzExUVp1eFlSSXZoWmxPdHlVdG0zQW9rRU00YmZoUjFFNDJfbzBSUF9OTV80VExXampHRU1FZG84cmEzOURPTnpEd3kwMzF0WjNfaWtaQWJpMDZQbE13?oc=5"
+          },
+          {
+            "title": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained - Livemint",
+            "source": "Livemint",
+            "published": "Thu, 31 Dec 2026 06:51:25 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM0ttU0dEVXN1TnFQUFVqT0lqaHJPVkpic0tCS2g1Z0h5NmFlRW9LZ0NFeXpnVEUzamxabUd0WGVUWEdsamp0TXJ3V3Zyc1duLWZNd182QllsczZaWGRwckRnN2pyZk9QRGs4WGoyVjFZWkN3aktVRXphcDZ5WDRUYkVKY05iZkIyS0ZEYURlVk40cHBacEwwRWpyUTdFSnN4bFBNamREZ1hLUVZWTU5CUHdfeU9OLVBfOXVIN0ZiM3ZEZVlsV3FVREc2MEdlVEQxZlE4Q3dFSXJNYWdiOUQxeFg3ajduaHha0gHuAUFVX3lxTE45S0kxSVZ3TGxSZ2pWanU2NWo0Y1QydkFqWHlYd3ViSE5Dc1NMS0I3d25KM2ZMenlYRW9xa3FTeVZkUERTY29XZlhzaDNFTzJsRkFkN2FLU1hsbFpkTmtLRHVBdngyMVMxUy1saWVMdUJ4LVRiZHFDMDJ4a1ZKUkE3ejBaaWlqcWRzLWRDUWVQQ2tYNDhkbHJLYzR1RmduaHllYzJpano1YWZTTHhHdWYwX1Q0eUhmMVY3Z2R0UkJnbVZJcHdkNHRSWVppMEF3QXhJUG5rdGt1aUFsemVoWFBKNmFtNVU2QnZYM3dibFE?oc=5"
+          },
+          {
+            "title": "F&O alert: Polycab to exit NSE's Futures & Options segment; stock dips 5% - Business Standard",
+            "source": "Business Standard",
+            "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY3A4WU9reFJtdE9sM2R3eVdrNlVHMzBSanpqVDdPTC1qN0ZuWkQ1d3JSaGFxVWIxS19lMHdmcWF0R0h2ZUo4ZmE1ZFNFdGU4MXFMVEVfcmNzSFl4dnhtUDVWanNackxkWnQ4d1M3alZvQk03UEVFTDk2NndyZURBUFc3a0V2b2lVMXVfLTdJU0ZQZllKV045Slc5cE5uNGVnZldWRURyN2x5RWtBMld0UDg1c3lRZjA4T2lmclBZNUtINlkxZ0pFa0ZpSTdvZmxX0gHWAUFVX3lxTE1vbWNtNUJER0kybndMT3RMR2MycGdQdWdxU2ZZN0pPdFV3bWFSTkdLX1NLanBxTnpkc2FUTlZid0gtLWktV09CdjFORFVWaHVTVWtrZEVueWJTN2dBNVFCcURRQ3oyV1cyUVZ6VlloNG5FVjJBS19GajZzUW9HeXdRaGVSX29mVC1CMXdQeklkZWdQZmtaMk5Gb3ZjV3ZpR05VR1NJNG5JbzRxT1YzbzkzVEw1QXJvdjdXeHAwZkctRUt3UFcxVjlBZm9iMUlnWVVzYjl3VEE?oc=5"
+          },
+          {
+            "title": "Polycab Share Price Today: Up 8% on US Copper Tariff News - Univest",
+            "source": "Univest",
+            "published": "Thu, 31 Dec 2026 06:53:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTmZhU0paalZqQ1g4VVd1NkMwYk1YQlB0ZXBoQmctSGN0U2h6bmE1dU55NWhEOTZNVFR1LWVBTnVraWhUQWJ6dUFHSk5ULTNJYzFMeThoLUk2TmxXZ3REbUtBTzc3bEVBVW85clBkMmVPVHcwVHJDWUk5UTlyM2w1R05FYlRfc1l6MGh4UHpaTGFSWm1COVJiVExBZTYwbjlaOWlLMXE3c1FRQ2U3SUFMTkZIUk9pWUZaSVpUT3d2WGtyUjFjLVVoRm4tUHJyVFE?oc=5"
+          }
+        ]
+      },
+      "fundamentals": {
+        "symbol": "POLYCAB",
+        "market_cap_cr": 110008.0,
+        "trailing_pe": 35.23336,
+        "forward_pe": 28.133982,
+        "price_to_book": 8.401127,
+        "roe_pct": 26.77,
+        "debt_to_equity": 2.054,
+        "revenue_growth_pct": 52.8,
+        "earnings_growth_pct": 42.5,
+        "operating_margin_pct": 12.59,
+        "profit_margin_pct": 9.12,
+        "promoter_holding_pct": 64.41,
+        "institutional_holding_pct": 17.09,
+        "dividend_yield_pct": 0.7,
+        "current_ratio": 1.725,
+        "beta": 0.708,
+        "target_mean": 9790.518,
+        "target_low": 7700.0,
+        "target_high": 11600.0,
+        "analyst_count": 29,
+        "current_price": 7300.0,
+        "business_summary": "Polycab India Limited manufactures and sells wires and cables under the POLYCAB brand in India and internationally. The company operates through three segments: Wires and Cables; Fast Moving Electrical Goods (FMEG); and Engineering, Procurement and Construction (EPC). The Wires and Cables segment provides wires, such as PolycabSuprema house wires, PolycabMaxima+ Green wire, PolycabPrimma house wires, ETIRA house wires, PolycabOptima+, GREENWIRE 180m, and POLYCAB LF FR 180m; and cables, such as control, rubber, defense, special, fire protection, marine offshore/onshore, domestic appliance and lighting, aerial bunched, industrial, high temperature, LV power, MV power, EHV power, communication and data, and instrumentation. The Fast Moving Electrical Goods segment offers ceiling, table, pedestal, wall, exhaust, farrata, and air circulated fans; LED lighting and luminaires, such as LED Bulb, downlight, panel light, led batten, outdoor lights, and rope and strip lights; water heaters; switches and accessories; switchgears consisting of isolators, MCB, RCCB, RCBO, distribution board, ACCL, and MCB changeover switches; solar products, including solar panel and invertors; and pumps, conduits, and domestic appliances. The EPC segment designs, engineers, and supplies materials; and engages in the survey, execution, and commissioning of turn-key power distribution, transmission, and rural electrification projects. The company provides coolers and iron appliances. It operates a distribution network through authorized dealers and distributors, and retail outlets. The company was founded in 1964 and is based in Mumbai, India."
+      },
+      "benchmark": {
+        "industry": "Capital Goods",
+        "peers": 67,
+        "trailing_pe": 43.96,
+        "price_to_book": 6.54,
+        "roe_pct": 15.77,
+        "debt_to_equity": 11.17,
+        "revenue_growth_pct": 23.9,
+        "profit_margin_pct": 10.69
+      },
+      "scorecard": {
+        "factors": [
+          {
+            "name": "Trailing P/E",
+            "value": "35.2",
+            "peer_value": "44.0",
+            "stance": "bull",
+            "note": "Cheaper than the typical peer on trailing earnings."
+          },
+          {
+            "name": "Price / Book",
+            "value": "8.4",
+            "peer_value": "6.5",
+            "stance": "bear",
+            "note": "Trades at a premium to peer book value."
+          },
+          {
+            "name": "Return on Equity",
+            "value": "26.8%",
+            "peer_value": "15.8%",
+            "stance": "bull",
+            "note": "Converts shareholder capital into profit better than peers."
+          },
+          {
+            "name": "Debt / Equity",
+            "value": "2.1",
+            "peer_value": "11.2",
+            "stance": "bull",
+            "note": "Carries less leverage than peers, so less earnings risk if rates rise."
+          },
+          {
+            "name": "Revenue growth (yoy)",
+            "value": "52.8%",
+            "peer_value": "23.9%",
+            "stance": "bull",
+            "note": "Growing the top line faster than the sector."
+          },
+          {
+            "name": "Net margin",
+            "value": "9.1%",
+            "peer_value": "10.7%",
+            "stance": "bear",
+            "note": "Thinner margins than peers."
+          }
+        ],
+        "bull_case": [
+          "Trailing P/E 35.2 vs sector 44.0. Cheaper than the typical peer on trailing earnings.",
+          "Return on Equity 26.8% vs sector 15.8%. Converts shareholder capital into profit better than peers.",
+          "Debt / Equity 2.1 vs sector 11.2. Carries less leverage than peers, so less earnings risk if rates rise.",
+          "Revenue growth (yoy) 52.8% vs sector 23.9%. Growing the top line faster than the sector.",
+          "Earnings grew 42% year on year, which is what has to keep happening for a re-rating to hold.",
+          "Promoters hold 64%, so their interests stay tied to the share price.",
+          "29 analysts publish a mean target of 9791, 34% above the current price."
+        ],
+        "bear_case": [
+          "Price / Book 8.4 vs sector 6.5. Trades at a premium to peer book value.",
+          "Net margin 9.1% vs sector 10.7%. Thinner margins than peers."
+        ],
+        "invalidators": [
+          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
+          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
+        ],
+        "data_gaps": [],
+        "bull_count": 4,
+        "bear_count": 2
+      },
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Polycab India Ltd. (POLYCAB) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-31 to 2026-12-31, +8.2% cumulative\n- Daily gains: 2026-12-31 +8.16%\n- Last close: Rs 7,300.00\n- Sector: Capital Goods\n- Median 20-day turnover: Rs 210.2 crore\n- Volume vs 20-day median: 11.53x\n- Distance from 52-week high: -27.6%\n- Return 1M / 3M / 1Y: -3.7% / -10.9% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: +8.2%\n- Sector median over the same window: +1.3%\n- Excess vs sector: +6.9 pp\n- Broad market median: +0.9%\n\n### NSE filings in the window\n\n- 2026-12-28 [neutral] Trading Window - Routine or administrative disclosure\n  Polycab India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\n\n### Recent headlines (unverified, from Google News)\n\n- Polycab, Havells, RR Kabel, KEI shares jump up to 9%; here's why wires & cables stocks are up today - Fortune India\n- Polycab, KEI, RR Kabel and Havells Share Prices Rally up to 9% Today After Copper Prices Surge 13% on LME - Kotak Neo\n- Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus - Moneycontrol.com\n- Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained - Livemint\n- F&O alert: Polycab to exit NSE's Futures & Options segment; stock dips 5% - Business Standard\n- Polycab Share Price Today: Up 8% on US Copper Tariff News - Univest\n\n## Fundamentals\n\n- Market cap: Rs 110,008 crore\n- Trailing P/E: 35.23336\n- Forward P/E: 28.133982\n- Price/Book: 8.401127\n- Return on equity: 26.77%\n- Debt/Equity: 2.054\n- Revenue growth (yoy): 52.8%\n- Earnings growth (yoy): 42.5%\n- Operating margin: 12.59%\n- Net margin: 9.12%\n- Promoter holding: 64.41%\n- Institutional holding: 17.09%\n- Dividend yield: 0.7%\n- Analyst count: 29\n- Mean target price: 9790.518\n\n### Sector medians (Capital Goods, 67 Nifty 500 peers)\n\n- Trailing P/E: 43.96\n- Price/Book: 6.54\n- Return on equity: 15.77%\n- Debt/Equity: 11.17\n- Revenue growth: 23.9%\n- Net margin: 10.69%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+    }
+  ],
+  "top_losers": [
+    {
+      "symbol": "CUPID",
+      "name": "Cupid Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE509F01029",
+      "last_close": 198.15,
+      "cumulative_pct": -32.15,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "is_current": true,
+      "median_turnover_cr": 570.0,
+      "volume_ratio": 1.23,
+      "pct_from_52w_high": -57.8,
+      "returns": {
+        "m1": -54.1,
+        "m3": -25.1,
+        "y1": null
+      },
+      "days": [
+        {
+          "date": "2026-12-31",
+          "close": 198.14999389648438,
+          "gain_pct": -32.15,
+          "volume": 16048848
+        }
+      ],
+      "attribution": {
+        "verdict": "unexplained",
+        "headline": "Company-specific, but nothing disclosed to explain it",
+        "explanation": [
+          "The stock fell -32.1% over the session 2026-12-31.",
+          "Its sector (Fast Moving Consumer Goods) moved +1.2% over the same window, with 79% of its 28 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 497 Nifty 500 names) moved +0.9% over the window, with 71% advancing on the last session.",
+          "The stock lagged its sector by 33.3 percentage points, yet filed no disclosure in the window that would account for it.",
+          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move."
+        ],
+        "stock_streak_pct": -32.15,
+        "sector_streak_pct": 1.19,
+        "market_streak_pct": 0.94,
+        "excess_vs_sector_pct": -33.34,
+        "sector_breadth_pct": 79.0,
+        "volume_ratio": 1.23,
+        "cautions": [],
+        "filings": [
+          {
+            "date": "2026-12-31",
+            "time": "16:40",
+            "category": "Press Release",
+            "summary": "Cupid Limited has informed the Exchange regarding a press release dated December 31, 2026, titled \"Press Release   Q3 FY27 Business Updates\".",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/CUPID_31122026164046_SE_Intimation_PR_Q3_FY27_Business_Updates.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-31",
+            "time": "15:59",
+            "category": "Trading Window",
+            "summary": "Cupid Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/CUPID_31122026155850_IntimationClosureofTradingWindow.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          }
+        ],
+        "headlines": [
+          {
+            "title": "Cupid shares hit 28% lower circuit on F&O debut - Moneycontrol.com",
+            "source": "Moneycontrol.com",
+            "published": "Wed, 30 Dec 2026 04:44:54 GMT",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2lIOUo3N2tVZjc4U1BOb1kyckVtejB6amtRQmZJYl9KVjlLVnBvZl8yMm9ZZGFaR1RhcTNFSVBJQWoyX2RwWXJpNml0bnlFX00yWGZuUEMxSWxqVElBazFab1RZY3dBU1Q0cFFOMXQzajNPYl9sdHR3UXpHOUVSSS1ZUEYtdDUxU1FMZFdOOUpObjFkT3VraHZjZHBoYkNlTFRLaURoMkNXRkYwWVlKc9IBtgFBVV95cUxPeTkzaVhpcUVLRUw0MFhpSUpiRUlLMEtnRVFEbFRBbGRwMTZxNnBqTkFzSjJDMHRzUzRLbl9mdUM0aUZJempFc2xTckwzUGdDN0t0TXprWG9VekQ3dlQxUmVTS1p6ZHRxMGVEZlNtcXRRZURLVE5LWE9aeUFtdFR5bWg2VWxmMWJDSkx5bDZIWktYMkNkMTUwN2psaktYVFVseG9wY19BUkpNSDUyZ3FSbTRqcHA1Zw?oc=5"
+          },
+          {
+            "title": "Cupid Share Price Crashes Around 20% After Rebound as Stock Faces Fresh Selling Pressure Despite Over 250% Gains in 2026 - Kotak Neo",
+            "source": "Kotak Neo",
+            "published": "Thu, 31 Dec 2026 16:15:28 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWFJ3S3JSeTFxTXZLcEhsa3V3bk9qNmk2eDlwWC1mczFCQV9FZVpEc2FGcGUtdVNnMklfS25RLXU5Z25UbXdWMmpFcXdOQWhVZEtFbjRrQXhDZ2FxVG9KV0tpRWU3MEoyQmJvSXRBOW4yd2hvVjBxdFI0X212Q2NsT1M5Z3lfbUVxSTFYbUxhZ0hLWjJoVzhZM0tRWTZFYUZtY2NFczBOY193OXpSczNPM09PWDRNUjJkWHFPTGY0VU1RcVd3MWl6NEVYNk5PanpNUWpyNlNnR0RZTmt0UDJhNzBxbHlaYjcxb2lJOTZ4dVpZUHEyaVFvOVlCTGVKOE4xZWc?oc=5"
+          },
+          {
+            "title": "Sharp fall: Cupid tanks 41% in 2 days; Baazar Style sheds 29% in 4 days - Business Standard",
+            "source": "Business Standard",
+            "published": "Thu, 31 Dec 2026 06:57:03 GMT",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQWlYWUJyejRaeGVLZ2trN3RoUXlOZzJfdjRlTGVLVG5ySVE3XzFibUVIckliR0JoTDlEc2NqRUVpRjh1bDJvYm04bWo0Tl92dGZLdGdpMFE3dFNjZzd3X0hoV1hqNmZpRURIN2x0S0hrM0NRN2dVdS1BRGpTMjEtY2NhQWJOdnhkTXFaVC1ERlZSQmxHTHJQN3pKaFFQdEdWT0NjcTUtMUVrSlJlOVlXbWp2aW5hUnRQdmVTWm1aMjB1c0ZFQVFKU1JvNmFTSm_SAdQBQVVfeXFMTzJtNHA2Z3VQRzMyTmM4aVU3V08zTWpNUUFWUHdDSWFHN1JVTV9MNW0xMGJwbzFSbS1ZMHVGNE04UkNQQU1SMnpHMjRiNFQtRE9KdnpkY1dFd3d0VE1CemxSZm9BaVQ4eExINVZYLXJiWEI2ZF9MZTcyWnhrY1NTTmFFXzNOZ1lIN3RLQVBxOWt0RzhrdFpWbkhxd245Q2ZobEthYTllZHpyNWRpcXM4QmhkVWNKWXlSZk92LVJHaVFlVldpZ0ppbFcwMFhHcnFIT0Y0N1M?oc=5"
+          },
+          {
+            "title": "CUPID shares crash: ₹28,550 crore gone in a month! 5 lessons for investors after a multibagger rally - Livemint",
+            "source": "Livemint",
+            "published": "Thu, 31 Dec 2026 11:58:07 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcTdnNDBITTNfeUFheXJJWlhWNDY5NlNCWDJac1VjN2Q2X2E1cVFvdDdqakZzMHJCZ0Vsb1pkRGVSdnV2NGdVNjQ4Rl93eUUxVm1qUF9qVWxsbHR6RXgtRTAwSE9LMXM1SlVHek9lQmN6QUpja0hBeWV0YS1tWlNKRDVId2FKUEZwWFVwVXY4TTh4bmVqVzJXRkhFSVJDdFY5NldLYkt4M1RDeU1venhKS1pkNFpnRlZYSXV4UF9kSHlRQVpKVHpzbkpNOHVNYmV5WEMwSzc1dE9nTld5WURDVFprRDNfRW1IQkVwZ05vaURmVi1vYUpxcnFOajlBZ1nSAYQCQVVfeXFMTkh6cW5DWVR5QmVmY19kRUc0dmFzT3FrTXpSYnFXaTFpVjdadzhYUjhmanZ5VkNVaVdGRE9qX1NVdTlrdVZJcm9oNTFaaWJfT0E0eXJpelBFNHVLUV9ONUFCVmdGMXBkdExjZDVjcURvYzNnSmpIaFZIMFNxYXRpRXhEc3dzbmwxc0V1VEhvd2hLQWtERjdvZ2phRkVpbnJ2TlFqdHJld2k5ZXBSWWRmYVdYT3lONTVOdzR5emNZbzZBTzhYaHdiNTZ0cXZHMy03cEFVNXBLMmhRdEhsdTdpLU5QWWgxNW5CYmtZTkhFZ0FWb0JKQ3U0anphZkQzOUI1NjltSGE?oc=5"
+          },
+          {
+            "title": "Cupid shares hit 30% lower circuit for second day, multibagger stock plunges 46% in just two sessions - Moneycontrol.com",
+            "source": "Moneycontrol.com",
+            "published": "Thu, 31 Dec 2026 06:02:48 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaVRTbnNBeGZZYnlaT28tWFBpLXJ3MVJSXzZYN29JTmhqVkVFQ3VXMjlfcWJram9EVWpyYXYyZl9hNGk4ZjhzSjB0VEJlMzV3dlI4VFFWRThOLWREV0ItbkRoajVrbEIxd253UUhzb0w0RjI2ZHN6THduRHJUVXkzdmZZa0RSNkVfYWJIbjdHR2tpTk1uZzk0OU14QzZSN2l1dUx6UjU3TWRYN3RJcjlFRTl5MDVpNWVSOE42bGlxUXJYZkZhWkNDWVdWS2pSWEFOb1JBajNsLVJtR2lsMUtGUmF3REZWNmFNcFNyb2JDMHRDdEFBcnfSAfsBQVVfeXFMTkhqSlYxSloyamNwd3BTYmVCTWp2SU5way1ZekZSeVVuQmEwMmZaZUNtYmZTM1pPZm5yOTRYQUotODBqbGhhUEJtcFRZNUJZTU4yTFF5VzlyRjUxS0xxMlpHbDMwME5TdnF4ejRub0JlTjgzNjRRX1NodVZTLUpxU3B4a3Ztc2NGb0x3b2tJN1Y0MkRqQm1NTTAzVWY4VzFNblJWUkhpX0dkYjg1SmNmTnFJSFQzSkNWSEVfbUdtaWVWQmZaN1YxTDFGZHFvaWtpR3VNbC1YUjhUeEthSXE1Tm9Td1E2YVZxMXl1NWdLaC12MW5vcFBPczF6ODQ?oc=5"
+          },
+          {
+            "title": "Cupid, Tourism Finance shares crash up to 22% as ASM curbs bite - The Economic Times",
+            "source": "The Economic Times",
+            "published": "Thu, 31 Dec 2026 00:59:32 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMkktZmEyS0ZQX2x6alpkcWloU3VBcG8xSWxTTDI0ajN6OFBySHdfS0tMUEZIWmpnWFFnUnhodVUtaWl0X2k2dHFEbENmbkVwWEJYOHJ0TGFDT3FhakxkV3ZVWjNKNGlvc0lsMVlTSktVd3RqdFhCMW9KUDBRQ2g3ZGtfSzlDckRucGd0Rm1BTUtTOTUyelZEWTZFaUh6U0I0MzlJUnh0N2wtSEp4Nk5BNkp3cGpwM0hFalQyUFJrVndyZnY1M3RxZEtDSnlMLTNYZEV1X01YUW1QNV9UcTgwcDN1LVRjUml0Zi1Ua3Y5ZXJGOGl0Z3VFUlZ5VlPSAYICQVVfeXFMT2tDQno3TWF3U3BlSzZ5LTZHbkJaN1gybEtBNlQ5RXk2Q09lczZjODVrN2llSjROVHVxc3pybnBfc2lrdjVQVmZUbm1qek9BUXl3U1ZuWC1idEhuYW93S0ltYXEyNFpabFg1OGpfNGR3UHRjT2xtQVQ2UEFPT0tlUHRnVXhvNnBHN3FLYnA3OGNQZ050enlLUnRkSW9wdzVfeEZkbmVsZ2JiTVZnYUdJalQ4V2Q0LWp1cVJFTDFWV2p3bGNOaHFoRDhaeklNU3dWM284QUtWTnJXT0xScnVVT2k0ME1DMUhSV0lrTWhrVV9MRHVReDJxTGJ3TEFad2F1alpB?oc=5"
+          }
+        ]
+      },
+      "fundamentals": {
+        "symbol": "CUPID",
+        "market_cap_cr": 26644.0,
+        "trailing_pe": 158.51999,
+        "forward_pe": null,
+        "price_to_book": 47.33636,
+        "roe_pct": 35.9,
+        "debt_to_equity": 20.193,
+        "revenue_growth_pct": 122.5,
+        "earnings_growth_pct": 130.3,
+        "operating_margin_pct": 32.69,
+        "profit_margin_pct": 30.48,
+        "promoter_holding_pct": 64.49,
+        "institutional_holding_pct": 0.97,
+        "dividend_yield_pct": 0.0,
+        "current_ratio": 1.864,
+        "beta": 0.221,
+        "target_mean": null,
+        "target_low": null,
+        "target_high": null,
+        "analyst_count": null,
+        "current_price": 198.15,
+        "business_summary": "Cupid Limited manufactures and supplies male and female condoms in India and internationally. The company offers water based lubricant jellies; in vitro diagnostic kits, including viral transport medium, pregnancy detection testing kit, ovulation testing kit, typhoid antibody, dengue, hepatitis b antigen, malaria antigen, syphilis antibody, hepatitis C, HIV/Syphilis Combo, rapid diagnostic, HIV 1 and 2 kit antibody testing kits, as well as COVID-19 antigen tests; and FMCG, personal care, and wellness products including deodorants, perfumes, face wash, hair-removal sprays, hair and body oils, almond hair oil, petroleum moisturizing jelly, toilet sanitizers, menstrual products, and hair removal sprays. The company was formerly known as Cupid Condom Limited and changed its name to Cupid Limited in January 2006. Cupid Limited was incorporated in 1993 and is based in Nashik, India."
+      },
+      "benchmark": {
+        "industry": "Fast Moving Consumer Goods",
+        "peers": 27,
+        "trailing_pe": 41.44,
+        "price_to_book": 6.52,
+        "roe_pct": 18.24,
+        "debt_to_equity": 15.7,
+        "revenue_growth_pct": 15.4,
+        "profit_margin_pct": 11.96
+      },
+      "scorecard": {
+        "factors": [
+          {
+            "name": "Trailing P/E",
+            "value": "158.5",
+            "peer_value": "41.4",
+            "stance": "bear",
+            "note": "More expensive than the typical peer, so more of the growth is already priced in."
+          },
+          {
+            "name": "Price / Book",
+            "value": "47.3",
+            "peer_value": "6.5",
+            "stance": "bear",
+            "note": "Trades at a premium to peer book value."
+          },
+          {
+            "name": "Return on Equity",
+            "value": "35.9%",
+            "peer_value": "18.2%",
+            "stance": "bull",
+            "note": "Converts shareholder capital into profit better than peers."
+          },
+          {
+            "name": "Debt / Equity",
+            "value": "20.2",
+            "peer_value": "15.7",
+            "stance": "bear",
+            "note": "More leveraged than peers, which amplifies any downturn."
+          },
+          {
+            "name": "Revenue growth (yoy)",
+            "value": "122.5%",
+            "peer_value": "15.4%",
+            "stance": "bull",
+            "note": "Growing the top line faster than the sector."
+          },
+          {
+            "name": "Net margin",
+            "value": "30.5%",
+            "peer_value": "12.0%",
+            "stance": "bull",
+            "note": "Keeps more of every rupee of revenue than peers."
+          }
+        ],
+        "bull_case": [
+          "Return on Equity 35.9% vs sector 18.2%. Converts shareholder capital into profit better than peers.",
+          "Revenue growth (yoy) 122.5% vs sector 15.4%. Growing the top line faster than the sector.",
+          "Net margin 30.5% vs sector 12.0%. Keeps more of every rupee of revenue than peers.",
+          "Earnings grew 130% year on year, which is what has to keep happening for a re-rating to hold.",
+          "Promoters hold 64%, so their interests stay tied to the share price.",
+          "Still 58% below its 52-week high, leaving recovery room if the business itself is intact."
+        ],
+        "bear_case": [
+          "Trailing P/E 158.5 vs sector 41.4. More expensive than the typical peer, so more of the growth is already priced in.",
+          "Price / Book 47.3 vs sector 6.5. Trades at a premium to peer book value.",
+          "Debt / Equity 20.2 vs sector 15.7. More leveraged than peers, which amplifies any downturn."
         ],
         "invalidators": [
           "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
@@ -1341,10 +990,465 @@
           "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
         ],
         "data_gaps": [],
-        "bull_count": 1,
+        "bull_count": 3,
         "bear_count": 3
       },
-      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Gujarat Fluorochemicals Ltd. (FLUOROCHEM) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-29 to 2026-12-29, -4.8% cumulative\n- Daily gains: 2026-12-29 -4.82%\n- Last close: Rs 5,254.10\n- Sector: Chemicals\n- Median 20-day turnover: Rs 70.3 crore\n- Volume vs 20-day median: 1.23x\n- Distance from 52-week high: -7.3%\n- Return 1M / 3M / 1Y: 8.9% / 17.4% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -4.8%\n- Sector median over the same window: -0.6%\n- Excess vs sector: -4.3 pp\n- Broad market median: -0.4%\n\n### NSE filings in the window\n\n- 2026-12-28 [neutral] Trading Window - Routine or administrative disclosure\n  Gujarat Fluorochemicals Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\n\n### Recent headlines (unverified, from Google News)\n\n- Supreet Chemicals Ltd. Nine Monthly results - The Economic Times\n- Gujarat Fluorochemicals (NSEI:FLUOROCHEM) Stock Forecast & Analyst Predictions - Simply Wall St\n- FLUOROCHEM Forecast — Price Target — Prediction for 2027 - TradingView\n- Gujarat Fluorochemicals Ltd. Share Price Today - Gujarat Fluorochemicals Ltd. Stock Price Live NSE/BSE - CNBC TV18\n- FLUOROCHEM Share Price Today - Gujarat Fluorochemicals on NSE/BSE - scanx.trade\n- Gujarat Fluorochemicals' (NSE:FLUOROCHEM) five-year earnings growth trails the massive shareholder returns - Simply Wall St\n\n## Fundamentals\n\n- Market cap: Rs 61,576 crore\n- Trailing P/E: 91.16116\n- Forward P/E: 50.135086\n- Price/Book: 7.341193\n- Return on equity: 8.3%\n- Debt/Equity: 26.223\n- Revenue growth (yoy): 45.5%\n- Earnings growth (yoy): 35.6%\n- Operating margin: 17.61%\n- Net margin: 11.88%\n- Promoter holding: 66.44%\n- Institutional holding: 14.51%\n- Dividend yield: 0.06%\n- Analyst count: 17\n- Mean target price: 5061.706\n\n### Sector medians (Chemicals, 25 Nifty 500 peers)\n\n- Trailing P/E: 31.67\n- Price/Book: 3.28\n- Return on equity: 12.44%\n- Debt/Equity: 27.0\n- Revenue growth: 12.3%\n- Net margin: 11.08%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Cupid Ltd. (CUPID) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-31 to 2026-12-31, -32.1% cumulative\n- Daily gains: 2026-12-31 -32.15%\n- Last close: Rs 198.15\n- Sector: Fast Moving Consumer Goods\n- Median 20-day turnover: Rs 570.0 crore\n- Volume vs 20-day median: 1.23x\n- Distance from 52-week high: -57.8%\n- Return 1M / 3M / 1Y: -54.1% / -25.1% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -32.1%\n- Sector median over the same window: +1.2%\n- Excess vs sector: -33.3 pp\n- Broad market median: +0.9%\n\n### NSE filings in the window\n\n- 2026-12-31 [neutral] Press Release - Routine or administrative disclosure\n  Cupid Limited has informed the Exchange regarding a press release dated December 31, 2026, titled \"Press Release   Q3 FY27 Business Updates\".\n- 2026-12-31 [neutral] Trading Window - Routine or administrative disclosure\n  Cupid Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\n\n### Recent headlines (unverified, from Google News)\n\n- Cupid shares hit 28% lower circuit on F&O debut - Moneycontrol.com\n- Cupid Share Price Crashes Around 20% After Rebound as Stock Faces Fresh Selling Pressure Despite Over 250% Gains in 2026 - Kotak Neo\n- Sharp fall: Cupid tanks 41% in 2 days; Baazar Style sheds 29% in 4 days - Business Standard\n- CUPID shares crash: ₹28,550 crore gone in a month! 5 lessons for investors after a multibagger rally - Livemint\n- Cupid shares hit 30% lower circuit for second day, multibagger stock plunges 46% in just two sessions - Moneycontrol.com\n- Cupid, Tourism Finance shares crash up to 22% as ASM curbs bite - The Economic Times\n\n## Fundamentals\n\n- Market cap: Rs 26,644 crore\n- Trailing P/E: 158.51999\n- Price/Book: 47.33636\n- Return on equity: 35.9%\n- Debt/Equity: 20.193\n- Revenue growth (yoy): 122.5%\n- Earnings growth (yoy): 130.3%\n- Operating margin: 32.69%\n- Net margin: 30.48%\n- Promoter holding: 64.49%\n- Institutional holding: 0.97%\n- Dividend yield: 0.0%\n\n### Sector medians (Fast Moving Consumer Goods, 27 Nifty 500 peers)\n\n- Trailing P/E: 41.44\n- Price/Book: 6.52\n- Return on equity: 18.24%\n- Debt/Equity: 15.7\n- Revenue growth: 15.4%\n- Net margin: 11.96%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+    },
+    {
+      "symbol": "MSUMI",
+      "name": "Motherson Sumi Wiring India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE0FS801015",
+      "last_close": 38.03,
+      "cumulative_pct": -6.95,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "is_current": true,
+      "median_turnover_cr": 31.6,
+      "volume_ratio": 9.88,
+      "pct_from_52w_high": -25.9,
+      "returns": {
+        "m1": -7.7,
+        "m3": 9.3,
+        "y1": null
+      },
+      "days": [
+        {
+          "date": "2026-12-31",
+          "close": 38.029998779296875,
+          "gain_pct": -6.95,
+          "volume": 72392675
+        }
+      ],
+      "attribution": {
+        "verdict": "unexplained",
+        "headline": "Company-specific, but nothing disclosed to explain it",
+        "explanation": [
+          "The stock fell -7.0% over the session 2026-12-31.",
+          "Its sector (Automobile and Auto Components) moved +0.7% over the same window, with 71% of its 41 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 497 Nifty 500 names) moved +0.9% over the window, with 71% advancing on the last session.",
+          "The stock lagged its sector by 7.6 percentage points, yet filed no disclosure in the window that would account for it.",
+          "An unexplained move away from the sector is worth more caution, not less - it can reflect speculation, a leaked development, or an operator-driven move.",
+          "Volume ran 9.9x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
+        ],
+        "stock_streak_pct": -6.95,
+        "sector_streak_pct": 0.69,
+        "market_streak_pct": 0.94,
+        "excess_vs_sector_pct": -7.64,
+        "sector_breadth_pct": 71.0,
+        "volume_ratio": 9.88,
+        "cautions": [],
+        "filings": [],
+        "headlines": [
+          {
+            "title": "Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL - Livemint",
+            "source": "Livemint",
+            "published": "Thu, 31 Dec 2026 07:36:11 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcGw5VU5Sai14ejktOHF1by1XaVdmZGZMSkJOcFVmSzRhT2N2emJfYmxiZkRyb0xZNXFDWWZiY3g0eVA3bVFqNXh2TEhfdmpuR1BjV2ttODVkME5rakM5LWItOV9lazIyazUyU1pheXA0bVV4OVI3NTduTFpEWlhRSjcyTkREOFdmWkVNZUlRcmU2dDFZWVJReWd0dHI1RVhHV0R4TDlaTXBiYnNUUWtpdDVIUmdudFJraTlwT3BrdVlXQkdscmQ2aUh5ckgxUWRpZ3JZMW9QR2ZfRHFPeDAydzI2Mk9fNzhwZmpZcUt6dDFTZXpCSk1PY3haaDbSAYICQVVfeXFMTTRkdW1OclJJazg2YVd0b08xOUZhZHIxT2U3YkVMZGpTUG92ek41enJYeGZiaF9VQlEwajY5WmR5RmV1OUkySEhSQzRLX3JTVm9lMWpNNno3T2dEVjVoc3FpcF9CTHNYVEFSWWh4cVVHSWNtV1pfQ3M1RU5RdGRmNmZrMEU3cHhMZWRvZ3dObmdzbTdSS2hYenFEMDhkRm0xZDNNRzI4U2ljMVh4SU1DTUxCWllTd1VOdVZnOFRHRkprVHo2d0gtS0dpTENVc1hvM3hkVW9uRmlZd1BfZnlqcm9FTFRvdHdwdlJxS0lTX1M5dkUtOWljTjFVWEJ3WjRYdElR?oc=5"
+          },
+          {
+            "title": "Motherson Sumi Wiring India Ltd. Share Price Live Today - CNBC TV18",
+            "source": "CNBC TV18",
+            "published": "Thu, 24 Dec 2026 10:30:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeWJGdS1SSHl3eGlhMndrdURmYng3V2hjQlV1dGZsX0M2Y2hvLXZFc3F5UzlJQnFTMXZXNXROQ2l1TjBDajJjNlNYa0pzZDRyYlRYUU1BYVNfZF90a05kZ01JLXhyTVA0VWliNktHZjhCTGJQaG9INzBvTFRLSW5hVFltY3Vic2w5eHphMXFBTlE?oc=5"
+          },
+          {
+            "title": "Motherson Sumi Wiring India Ltd Market Cap – NSE:MSUMI - TradingView",
+            "source": "TradingView",
+            "published": "Wed, 23 Dec 2026 19:54:48 GMT",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YbFMzSk1MR2hadHRSN3NUM19mbkltN1NEY1hWRi11eG1fbDRFQVdwRkVib2FidmZoWlVBenAzLWlBRXZEbXk1N0puQlNLb2hIb2JtTWdVaVhFNzFIaXZleXFKMHpPVXgtYWFMOXRFMXJ4QzdZb25r?oc=5"
+          },
+          {
+            "title": "Motherson Sumi Wiring India (NSEI:MSUMI) Stock Forecast & Analyst Predictions - Simply Wall St",
+            "source": "Simply Wall St",
+            "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObkF2a1FidENjRGdibXdiUjVFYWF2UDFURW5vMVJSTmRmSlE4SXlhTk12V3FaWHljVkQzbU1xRDZlVWZhanJYcG5OLWRERHJXaWo3aUUtWVF6SXZOM3VOV1BzbHdJcWlEdVc4QXhqaUNaeG4wdnIxdjNFZWYwWkIzT1g0bzdqZm12MXpCczVJb091SUtkU2pac0lHUQ?oc=5"
+          },
+          {
+            "title": "Motherson Sumi Wiring India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+            "source": "NDTV Profit",
+            "published": "Wed, 20 May 2026 17:07:25 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObEtFcF9TRUxZZ0JwU0FsWjJCYkpwNkd1cUlQa010QXl3bFVsRW1EZ2ZZYzNtLWh6OHR6N2NrbGNtOTV0WXlpUk16YVVwajZiRC12cUhjVXgyTEpkN3NIUDgzNzU2OGZPMGc4TkxKM3MyMkNDdTUtU1RRV014VzYwM1h0QXpuNENIOU40?oc=5"
+          },
+          {
+            "title": "Volumes jump at Motherson Sumi Wiring India Ltd counter - Business Standard",
+            "source": "Business Standard",
+            "published": "Thu, 25 Jun 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONlE0Vi04SGJnLUxaWVlldi1zUUNWb0RGaDlrcmcteGp0QmZxaURCcFd6dUphaUpjdlNkMkx5bUJ0a29kQ1pqQ3hBVmNQQjFDQ0RnNk10U1pLdW91MXVtdGdLM250NmFvbWdodTJLR0REWExPWlhyZkRTMnl1ejBkMTBCcmlzMGQ3NGswdkprUV83bW9LR216MDd2cHF6NDdzZ3NFX1h3c1AtY3lmWHRDVzJxWk1pcWRqemFGOHMyNFYwVHpfYnV2d1FnRjVuSXFtZXVn0gHYAUFVX3lxTE1sbERfUEFWNGpmeGRtZDQtTmNSNGJrWXRDMUhyeGo3VUM0ZHhqVUc5Q0oyeV9MRXdmRjJRUkJ5a2ZscXBSckh3UHVWTTBGVFNVTk9fdFFHdXlKcF9oaGt5d0dmVGNmbl9paVBwSGpkeDB3bC1GR0c0Si1RTFpYbEdub1QxaWZoLXRJVVU0bnljSGdmRkllaXloejBBNmxidk41VjkyYWpKMmZVcW1sNmY4dXFmTUNfdTN5WkV4bEhvYk1TUHhLWkJZYnR3OWNudHhLbmFBeFh4MQ?oc=5"
+          }
+        ]
+      },
+      "fundamentals": {
+        "symbol": "MSUMI",
+        "market_cap_cr": 25220.0,
+        "trailing_pe": 36.567307,
+        "forward_pe": 25.429962,
+        "price_to_book": 11.672806,
+        "roe_pct": 34.42,
+        "debt_to_equity": 13.838,
+        "revenue_growth_pct": 46.7,
+        "earnings_growth_pct": 36.0,
+        "operating_margin_pct": 6.74,
+        "profit_margin_pct": 5.03,
+        "promoter_holding_pct": 61.83,
+        "institutional_holding_pct": 20.9,
+        "dividend_yield_pct": 1.42,
+        "current_ratio": 1.591,
+        "beta": -0.008,
+        "target_mean": 48.57143,
+        "target_low": 38.0,
+        "target_high": 60.0,
+        "analyst_count": 14,
+        "current_price": 38.03,
+        "business_summary": "Motherson Sumi Wiring India Limited engages in the manufacture and sale of components to automotive original equipment manufacturers in India and internationally. The company provides wiring harness solutions to original equipment manufacturers; and manufactures, assembles, delivers integrated electrical and electronic distribution systems for power supply and data transfer across vehicle types. It also provides integrated electrification solutions for vehicles with alternative powertrains, including high-voltage wire harnesses; and develops solutions for internal combustion engine vehicles, as well as electric and hybrid vehicles. In addition, the company offers digital assembly boards, color detection systems, component presence sensors, and online work instructions. Further, it manufactures wiring harnesses products for passenger cars; two-wheelers and recreational vehicles; heavy, medium, and light-duty commercial vehicles; motorcycles and three-wheelers; multi-utility vehicles; farm and material-handling equipment; and off-highway vehicles. Additionally, the company offers specialized wiring harnesses for consumer durables, office automation equipment, medical diagnostic equipment, and other electrical and electronic equipment. Motherson Sumi Wiring India Limited was incorporated in 2020 and is headquartered in Noida, India."
+      },
+      "benchmark": {
+        "industry": "Automobile and Auto Components",
+        "peers": 40,
+        "trailing_pe": 39.02,
+        "price_to_book": 6.08,
+        "roe_pct": 12.89,
+        "debt_to_equity": 24.08,
+        "revenue_growth_pct": 32.45,
+        "profit_margin_pct": 6.32
+      },
+      "scorecard": {
+        "factors": [
+          {
+            "name": "Trailing P/E",
+            "value": "36.6",
+            "peer_value": "39.0",
+            "stance": "neutral",
+            "note": "In line with the sector."
+          },
+          {
+            "name": "Price / Book",
+            "value": "11.7",
+            "peer_value": "6.1",
+            "stance": "bear",
+            "note": "Trades at a premium to peer book value."
+          },
+          {
+            "name": "Return on Equity",
+            "value": "34.4%",
+            "peer_value": "12.9%",
+            "stance": "bull",
+            "note": "Converts shareholder capital into profit better than peers."
+          },
+          {
+            "name": "Debt / Equity",
+            "value": "13.8",
+            "peer_value": "24.1",
+            "stance": "bull",
+            "note": "Carries less leverage than peers, so less earnings risk if rates rise."
+          },
+          {
+            "name": "Revenue growth (yoy)",
+            "value": "46.7%",
+            "peer_value": "32.5%",
+            "stance": "bull",
+            "note": "Growing the top line faster than the sector."
+          },
+          {
+            "name": "Net margin",
+            "value": "5.0%",
+            "peer_value": "6.3%",
+            "stance": "bear",
+            "note": "Thinner margins than peers."
+          }
+        ],
+        "bull_case": [
+          "Return on Equity 34.4% vs sector 12.9%. Converts shareholder capital into profit better than peers.",
+          "Debt / Equity 13.8 vs sector 24.1. Carries less leverage than peers, so less earnings risk if rates rise.",
+          "Revenue growth (yoy) 46.7% vs sector 32.5%. Growing the top line faster than the sector.",
+          "Earnings grew 36% year on year, which is what has to keep happening for a re-rating to hold.",
+          "Promoters hold 62%, so their interests stay tied to the share price.",
+          "14 analysts publish a mean target of 49, 28% above the current price."
+        ],
+        "bear_case": [
+          "Price / Book 11.7 vs sector 6.1. Trades at a premium to peer book value.",
+          "Net margin 5.0% vs sector 6.3%. Thinner margins than peers."
+        ],
+        "invalidators": [
+          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
+          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
+        ],
+        "data_gaps": [],
+        "bull_count": 3,
+        "bear_count": 2
+      },
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Motherson Sumi Wiring India Ltd. (MSUMI) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-31 to 2026-12-31, -7.0% cumulative\n- Daily gains: 2026-12-31 -6.95%\n- Last close: Rs 38.03\n- Sector: Automobile and Auto Components\n- Median 20-day turnover: Rs 31.6 crore\n- Volume vs 20-day median: 9.88x\n- Distance from 52-week high: -25.9%\n- Return 1M / 3M / 1Y: -7.7% / 9.3% / None%\n\n## Attribution my engine computed\n\n- Verdict: unexplained - Company-specific, but nothing disclosed to explain it\n- Stock over the window: -7.0%\n- Sector median over the same window: +0.7%\n- Excess vs sector: -7.6 pp\n- Broad market median: +0.9%\n\n- No NSE corporate filings in the window.\n\n### Recent headlines (unverified, from Google News)\n\n- Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL - Livemint\n- Motherson Sumi Wiring India Ltd. Share Price Live Today - CNBC TV18\n- Motherson Sumi Wiring India Ltd Market Cap – NSE:MSUMI - TradingView\n- Motherson Sumi Wiring India (NSEI:MSUMI) Stock Forecast & Analyst Predictions - Simply Wall St\n- Motherson Sumi Wiring India Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- Volumes jump at Motherson Sumi Wiring India Ltd counter - Business Standard\n\n## Fundamentals\n\n- Market cap: Rs 25,220 crore\n- Trailing P/E: 36.567307\n- Forward P/E: 25.429962\n- Price/Book: 11.672806\n- Return on equity: 34.42%\n- Debt/Equity: 13.838\n- Revenue growth (yoy): 46.7%\n- Earnings growth (yoy): 36.0%\n- Operating margin: 6.74%\n- Net margin: 5.03%\n- Promoter holding: 61.83%\n- Institutional holding: 20.9%\n- Dividend yield: 1.42%\n- Analyst count: 14\n- Mean target price: 48.57143\n\n### Sector medians (Automobile and Auto Components, 40 Nifty 500 peers)\n\n- Trailing P/E: 39.02\n- Price/Book: 6.08\n- Return on equity: 12.89%\n- Debt/Equity: 24.08\n- Revenue growth: 32.45%\n- Net margin: 6.32%\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
+    },
+    {
+      "symbol": "YESBANK",
+      "name": "Yes Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE528G01035",
+      "last_close": 21.02,
+      "cumulative_pct": -4.54,
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "is_current": true,
+      "median_turnover_cr": 165.7,
+      "volume_ratio": 6.0,
+      "pct_from_52w_high": -17.5,
+      "returns": {
+        "m1": 18.6,
+        "m3": -0.8,
+        "y1": null
+      },
+      "days": [
+        {
+          "date": "2026-12-31",
+          "close": 21.020000457763672,
+          "gain_pct": -4.54,
+          "volume": 531863528
+        }
+      ],
+      "attribution": {
+        "verdict": "company_catalyst",
+        "headline": "Company-specific - credit rating action disclosed to the exchange",
+        "explanation": [
+          "The stock fell -4.5% over the session 2026-12-31.",
+          "Its sector (Financial Services) moved +0.9% over the same window, with 72% of its 98 Nifty 500 members advancing on the last session.",
+          "The broad market (median of 497 Nifty 500 names) moved +0.9% over the window, with 71% advancing on the last session.",
+          "The stock lagged its sector by 5.5 percentage points, so the move is company-specific rather than sector-wide.",
+          "NSE filing 2026-12-31 22:43 - Credit rating action: Credit Rating.",
+          "NSE filing 2026-12-28 12:28 - M&A or stake transaction: News Verification.",
+          "NSE filing 2026-12-28 10:38 - M&A or stake transaction: News Verification.",
+          "Volume ran 6.0x its 20-day median, so real institutional-scale money participated rather than thin-book drift."
+        ],
+        "stock_streak_pct": -4.54,
+        "sector_streak_pct": 0.93,
+        "market_streak_pct": 0.94,
+        "excess_vs_sector_pct": -5.47,
+        "sector_breadth_pct": 72.0,
+        "volume_ratio": 6.0,
+        "cautions": [],
+        "filings": [
+          {
+            "date": "2026-12-31",
+            "time": "22:43",
+            "category": "Credit Rating",
+            "summary": "Yes Bank Limited has informed the Exchange about Credit Rating",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/YESBANK_31122026224304_YBL_SE_Intimation_CRISIL_Rating_signed.pdf",
+            "bucket": "catalyst",
+            "label": "Credit rating action"
+          },
+          {
+            "date": "2026-12-31",
+            "time": "13:51",
+            "category": "Updates",
+            "summary": "Yes Bank Limited has informed the Exchange regarding 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/YESBANK_31122026135111_YBL_SE_Intimation_GST_-_Intimation_for_Penalty__UP-30_Dec_2026_signed.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-30",
+            "time": "17:19",
+            "category": "Updates",
+            "summary": "Yes Bank Limited has informed the Exchange regarding Disclosure under Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended  -  copy of Public announcement",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/YESBANK_30122026171856_YBL_SE_Intimation_Public_Announcement_signed.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-30",
+            "time": "16:53",
+            "category": "Public Announcement-Open Offer",
+            "summary": "J P Morgan India Private Ltd has submitted to the Exchange a copy of Public Announcement for the attention of the public shareholders of the company under regulation 3(1) and Regulation 4 Read with Regulation 13(2), Regulation 14(1) and Regulation 15(1) of the SEBI  (SAST) Regulations, 2011 and Subsequent amendments thereto.",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_30122026164949_YESBANK.zip",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-30",
+            "time": "15:18",
+            "category": "Outcome of Board Meeting",
+            "summary": "Disclosure under Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/YESBANK_30122026151815_YBLSEIntimationoutcome.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "22:14",
+            "category": "Shareholders meeting",
+            "summary": "Disclosure of Voting Results of the Postal Ballot along with the Scrutinizer s Report   Regulations 30 and 44 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/YESBANK_29122026221340_YBL_SE_Intimation_PBN_Results_signed.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          },
+          {
+            "date": "2026-12-28",
+            "time": "12:28",
+            "category": "News Verification",
+            "summary": "The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report.  The response from the Company is attached.",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/YESBANK_28122026122716_NSE_Response_signed.pdf",
+            "bucket": "catalyst",
+            "label": "M&A or stake transaction"
+          },
+          {
+            "date": "2026-12-28",
+            "time": "10:38",
+            "category": "News Verification",
+            "summary": "The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report.  The response from the Company is awaited.",
+            "pdf_url": "-",
+            "bucket": "catalyst",
+            "label": "M&A or stake transaction"
+          },
+          {
+            "date": "2026-12-27",
+            "time": "15:39",
+            "category": "Trading Window",
+            "summary": "Yes Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+            "pdf_url": "https://nsearchives.nseindia.in/corporate/YESBANK_27122026153846_SE_Intimation_Reg_29_disclosure.pdf",
+            "bucket": "neutral",
+            "label": "Routine or administrative disclosure"
+          }
+        ],
+        "headlines": [
+          {
+            "title": "Yes Bank Limited Market Cap – NSE:YESBANK - TradingView",
+            "source": "TradingView",
+            "published": "Tue, 22 Dec 2026 21:15:29 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ESW9mZkJ1UTNnNkdOV0FkTGQ2TFpNMUZQeFdBYmI0ZlhpMTljTER6NnBCbVlGSGhOWDZ5a0R0OUdoUnRKUVBpQzUzV2hUV21wN2FCcXM2NzU5SFNQNWNhZlFOZ1lvMGFwWmYxUTQ2OUI0aHBiaVNWczdB?oc=5"
+          },
+          {
+            "title": "Yes Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+            "source": "NDTV Profit",
+            "published": "Wed, 20 May 2026 15:48:20 GMT",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HTll3UVZvUTBGQjRJUmFvRWN4Z3pQeVdVX3JqSEVkeTljdURUcjB6cjRLOEMzOWI5aEJyUEVHQzhHVGRrX3I1bXBYZXNKM2NWZG5QSUxBRHREZ1AyNUV3a0lvVDVhR01PTWZLWmExcVFJZ0Zr?oc=5"
+          },
+          {
+            "title": "Yes Bank (NSE: YESBANK): Bank Funding and Loan Portfolio Quality - Kalkine India",
+            "source": "Kalkine India",
+            "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNG4xTGFSWkRDTUkzSU9tWTdsbmdoMWNTRzV4TU1WUl9lbnBRM0Q5Y1N4cHpLdWtNb1dBRTlIUDlabGlOTkp1VnEySmFITl82SDF2T294NlNsZ0RuNjU0Q1lkYUxWcVdTS1kzQ1lZU05KQ19QQUJ1ZE5IbTdPcDFrTjhhUzZ6TVdHaUVrTTc4d0podFpwX1R1a2lrS0xDR0h0RVE?oc=5"
+          },
+          {
+            "title": "YESBANK Forecast — Price Target — Prediction for 2027 - TradingView",
+            "source": "TradingView",
+            "published": "Thu, 25 Jun 2026 14:15:24 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Gb3p6Z0RZTmpyR2VEYkVTeUZTODhneVBxLXotTUg2NWwzNzVUWVExU3Eyc2g2dF9yMF95RTJENTA0N2poZmtKMUF0MzhtZHQtRHZJSHFaQnA1REFFZF9TYllib1hJN0dXNHB2WmpPZXkzV20yUVVra1ln?oc=5"
+          },
+          {
+            "title": "Yes Bank Ltd spurts 5.08%, gains for third straight session - Business Standard",
+            "source": "Business Standard",
+            "published": "Wed, 06 May 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeDl3XzRJa29zdnRHWGFDdUV2MFJnN1Mtc0tCeDVFaFBIdWlmTTVMR1l6cTRrbnFlcWJ4MVpJU1N3Z1g0MGlDTjB5SENoc2RiN092T1MxbjE2TXBLQ0VXM0M5Y2I3V0k5THpmNXJDa05vbWpXWUVFR1FDT1dZQldndDVRVHFZLXlJZGdNdER4bDdtaU9FRkpDTFJmU0pDNkdCSWYtdjFCMWVramV6cWNxckhQakJBdVJEUWxIVExpUXRtYnVIVVNSemhVSXNfZjlmZ1lsMmx30gHbAUFVX3lxTE00UFRna3FISC1lWHZjcURhbFc2RFFBamRUZmp1MGtBRnhldWZxWW1hTWpJQ3R6dkM5LV9KeDdrallyVVp4a2RTeXBTVGZTbXZPLTExbmZtTUlESFF5VGdvMkRfZkE2bHpfb2hqeVozRThDN0l2VUdLN0dJRldEVlY4SG5vMHo2RTFPc1FEdjh2RnF5VzhPeWlRZVFXVFIyOUdzX0E5M09MZ28zc1lENWU2VV9vQWZhYzhnenI3cWRiWjRCTzVOdlBLamJWdlVhR0E3NVcyWE9DLUxITQ?oc=5"
+          },
+          {
+            "title": "Trending Stocks Today, November 5, 2026: Vodafone Idea, YES Bank, PC Jeweller, DSP Gold ETF In Focus - HDFC Sky",
+            "source": "HDFC Sky",
+            "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0hMYVRRaTRUeFVqUHdiSVk4cy1oSTBkb05TWm5vVEMzaEVhUHV0RTF4TmFoQzREcm1mT05KTGdXSGFoTEdaRzhBX3dkUXJ6SU5teXdXSWFHenJzcEQ2aDV5QUwwNGFRRlByaC1pX0RldlVNY3RjUXlfYUFQTHUxcTRYVnVaZzNtTm9IM3ZIRjRNaUpqdjRHOF9UWE8wVjFjQ1lPekkwN3VTRW0xOVh1ZmtoWHp1VXUwMWc0?oc=5"
+          }
+        ]
+      },
+      "fundamentals": {
+        "symbol": "YESBANK",
+        "market_cap_cr": 65987.0,
+        "trailing_pe": 15.924242,
+        "forward_pe": 12.05856,
+        "price_to_book": 1.2198236,
+        "roe_pct": 8.17,
+        "debt_to_equity": null,
+        "revenue_growth_pct": 23.7,
+        "earnings_growth_pct": 61.9,
+        "operating_margin_pct": 31.19,
+        "profit_margin_pct": 24.48,
+        "promoter_holding_pct": 44.16,
+        "institutional_holding_pct": 18.59,
+        "dividend_yield_pct": 0.0,
+        "current_ratio": null,
+        "beta": 0.621,
+        "target_mean": 17.91667,
+        "target_low": 15.0,
+        "target_high": 23.0,
+        "analyst_count": 12,
+        "current_price": 21.02,
+        "business_summary": "Yes Bank Limited engages in the provision of various banking and financial products and services in India. It operates through Treasury, Corporate Banking /Wholesale Banking, Retail Banking, and Other Banking Operations segments. The company offers savings, salary, and current accounts; deposits; safe deposit locker; credit, debit, prepaid, and MCTC cards; and NRI products. It also provides consumer, commercial, MSME, and rural and agri loans; custom duty, GTS, direct tax, online loan, credit card, and bill payments, as well as outward remittances and forex cards; wealth management, insurance, and government schemes; and working capital finance, term lending, foreign currency loan, supply chain finance, and equipment finance. In addition, the company offers trade finance; cash management; value added services; commercial business, multinational corporate, government, emerging corporate, and corporate banking, as well as financial institutions; digital solutions; and agri and micro products. Further, it provides agri-business product management; merchant acquiring services; food and agribusiness strategic advisory and research; corporate and government advisory; project finance, real estate and loan syndication; YES Premia, YES Grandeur, YES First, Yes Private, YES CONNECT, YES Genie, YES Prosperity, and YES Powher Up products; IRIS Biz mobile app; and ATM. The company serves large corporates, small and medium enterprises, individuals, women microfinance borrowers, and others. The company was incorporated in 2003 and is headquartered in Mumbai, India."
+      },
+      "benchmark": {
+        "industry": "Financial Services",
+        "peers": 97,
+        "trailing_pe": 19.2,
+        "price_to_book": 2.12,
+        "roe_pct": 14.29,
+        "debt_to_equity": 172.27,
+        "revenue_growth_pct": 17.6,
+        "profit_margin_pct": 34.32
+      },
+      "scorecard": {
+        "factors": [
+          {
+            "name": "Trailing P/E",
+            "value": "15.9",
+            "peer_value": "19.2",
+            "stance": "bull",
+            "note": "Cheaper than the typical peer on trailing earnings."
+          },
+          {
+            "name": "Price / Book",
+            "value": "1.2",
+            "peer_value": "2.1",
+            "stance": "bull",
+            "note": "Trades at a lower multiple of book value than peers."
+          },
+          {
+            "name": "Return on Equity",
+            "value": "8.2%",
+            "peer_value": "14.3%",
+            "stance": "bear",
+            "note": "Earns less on shareholder capital than peers do."
+          },
+          {
+            "name": "Debt / Equity",
+            "value": "n/a",
+            "peer_value": "172.3",
+            "stance": "unknown",
+            "note": "Not reported by the data source."
+          },
+          {
+            "name": "Revenue growth (yoy)",
+            "value": "23.7%",
+            "peer_value": "17.6%",
+            "stance": "bull",
+            "note": "Growing the top line faster than the sector."
+          },
+          {
+            "name": "Net margin",
+            "value": "24.5%",
+            "peer_value": "34.3%",
+            "stance": "bear",
+            "note": "Thinner margins than peers."
+          }
+        ],
+        "bull_case": [
+          "Trailing P/E 15.9 vs sector 19.2. Cheaper than the typical peer on trailing earnings.",
+          "Price / Book 1.2 vs sector 2.1. Trades at a lower multiple of book value than peers.",
+          "Revenue growth (yoy) 23.7% vs sector 17.6%. Growing the top line faster than the sector.",
+          "Earnings grew 62% year on year, which is what has to keep happening for a re-rating to hold."
+        ],
+        "bear_case": [
+          "Return on Equity 8.2% vs sector 14.3%. Earns less on shareholder capital than peers do.",
+          "Net margin 24.5% vs sector 34.3%. Thinner margins than peers.",
+          "12 analysts publish a mean target of 18, 15% below the current price."
+        ],
+        "invalidators": [
+          "Two consecutive quarters of revenue or margin decline would remove the growth premise this rests on.",
+          "A promoter pledge increase or a fresh exchange surveillance action would change the risk profile regardless of the fundamentals."
+        ],
+        "data_gaps": [
+          "Debt / Equity unavailable"
+        ],
+        "bull_count": 3,
+        "bear_count": 2
+      },
+      "research_prompt": "I'm a long-term retail investor in Indian equities (NSE). My screener flagged Yes Bank Ltd. (YESBANK) because it gained at least 3% on each of 1 consecutive sessions. I want your independent read - please push back on my screener rather than agreeing with it.\n\n## What my screener measured\n\n- Streak: 2026-12-31 to 2026-12-31, -4.5% cumulative\n- Daily gains: 2026-12-31 -4.54%\n- Last close: Rs 21.02\n- Sector: Financial Services\n- Median 20-day turnover: Rs 165.7 crore\n- Volume vs 20-day median: 6.0x\n- Distance from 52-week high: -17.5%\n- Return 1M / 3M / 1Y: 18.6% / -0.8% / None%\n\n## Attribution my engine computed\n\n- Verdict: company_catalyst - Company-specific - credit rating action disclosed to the exchange\n- Stock over the window: -4.5%\n- Sector median over the same window: +0.9%\n- Excess vs sector: -5.5 pp\n- Broad market median: +0.9%\n\n### NSE filings in the window\n\n- 2026-12-31 [catalyst] Credit Rating - Credit rating action\n  Yes Bank Limited has informed the Exchange about Credit Rating\n- 2026-12-31 [neutral] Updates - Routine or administrative disclosure\n  Yes Bank Limited has informed the Exchange regarding 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.\n- 2026-12-30 [neutral] Updates - Routine or administrative disclosure\n  Yes Bank Limited has informed the Exchange regarding Disclosure under Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligatio\n- 2026-12-30 [neutral] Public Announcement-Open Offer - Routine or administrative disclosure\n  J P Morgan India Private Ltd has submitted to the Exchange a copy of Public Announcement for the attention of the public shareholders of the company under regulation 3(1) and Regul\n- 2026-12-30 [neutral] Outcome of Board Meeting - Routine or administrative disclosure\n  Disclosure under Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as\n- 2026-12-29 [neutral] Shareholders meeting - Routine or administrative disclosure\n  Disclosure of Voting Results of the Postal Ballot along with the Scrutinizer s Report   Regulations 30 and 44 of the SEBI (Listing Obligations and Disclosure Requirements) Regulati\n- 2026-12-28 [catalyst] News Verification - M&A or stake transaction\n  The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report.  The r\n- 2026-12-28 [catalyst] News Verification - M&A or stake transaction\n  The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report.  The r\n- 2026-12-27 [neutral] Trading Window - Routine or administrative disclosure\n  Yes Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015\n\n### Recent headlines (unverified, from Google News)\n\n- Yes Bank Limited Market Cap – NSE:YESBANK - TradingView\n- Yes Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\n- Yes Bank (NSE: YESBANK): Bank Funding and Loan Portfolio Quality - Kalkine India\n- YESBANK Forecast — Price Target — Prediction for 2027 - TradingView\n- Yes Bank Ltd spurts 5.08%, gains for third straight session - Business Standard\n- Trending Stocks Today, November 5, 2026: Vodafone Idea, YES Bank, PC Jeweller, DSP Gold ETF In Focus - HDFC Sky\n\n## Fundamentals\n\n- Market cap: Rs 65,987 crore\n- Trailing P/E: 15.924242\n- Forward P/E: 12.05856\n- Price/Book: 1.2198236\n- Return on equity: 8.17%\n- Revenue growth (yoy): 23.7%\n- Earnings growth (yoy): 61.9%\n- Operating margin: 31.19%\n- Net margin: 24.48%\n- Promoter holding: 44.16%\n- Institutional holding: 18.59%\n- Dividend yield: 0.0%\n- Analyst count: 12\n- Mean target price: 17.91667\n\n### Sector medians (Financial Services, 97 Nifty 500 peers)\n\n- Trailing P/E: 19.2\n- Price/Book: 2.12\n- Return on equity: 14.29%\n- Debt/Equity: 172.27\n- Revenue growth: 17.6%\n- Net margin: 34.32%\n\n### Data my engine could not get\n\n- Debt / Equity unavailable\n\n## What I want from you\n\n1. **Why did it actually move?** My engine only sees exchange filings and price action. Check whether there is a real catalyst it missed - sector news, a peer's results, a policy change, an index inclusion, a block deal.\n2. **Is my engine's attribution wrong?** Say so directly if the evidence points elsewhere.\n3. **The one-year view.** Build a bull case and a bear case from the business, not from the chart. What has to be true for this to work, and what would break it? Be concrete about which numbers to watch.\n4. **What would you check that I have not?** Name the specific filings, segments or metrics.\n\nPlease flag anything above that looks stale or wrong, and tell me plainly if this looks like a speculative move rather than an investable one. I am not asking you to tell me whether to buy - I want the reasoning so I can decide."
     }
   ],
   "stats": {
